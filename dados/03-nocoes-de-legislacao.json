@@ -1,0 +1,124 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "03-nocoes-de-legislacao",
+  "area": "Conhecimentos Gerais",
+  "disciplina": "Noções de Legislação",
+  "peso": 1,
+  "prioridade": "alta",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "03-nocoes-de-legislacao.1",
+      "titulo": "Resolução CNJ nº 400/2021",
+      "itens": [
+        {
+          "titulo": "Política de sustentabilidade no Poder Judiciário",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "A Resolução CNJ nº 400, de 16 de junho de 2021, institui a política de sustentabilidade no Poder Judiciário, estabelecendo diretrizes para que os tribunais incorporem critérios socioambientais à gestão, às contratações e à cultura organizacional. Ela revogou a Resolução CNJ nº 201/2015.",
+            "explicacao": "Eixos da norma: incorporação da sustentabilidade ao planejamento estratégico; elaboração e execução do PLANO DE LOGÍSTICA SUSTENTÁVEL (PLS) em cada órgão, instituído por ato do presidente do tribunal, com objetivos, indicadores, metas e plano de ação, acompanhado por RELATÓRIO ANUAL DE DESEMPENHO; alimentação dos dados no sistema PLS-Jud, mantido pelo CNJ, que consolida nacionalmente os indicadores; critérios de sustentabilidade nas contratações públicas; gestão de resíduos conforme a Política Nacional de Resíduos Sólidos; eficiência no consumo de água, energia, papel e combustível; acessibilidade e inclusão; e qualidade de vida no trabalho. O balanço socioambiental passou a ser denominado BALANÇO DA SUSTENTABILIDADE DO PODER JUDICIÁRIO. A resolução foi alterada por normas posteriores, entre elas a Resolução CNJ nº 550/2024, a Resolução CNJ nº 594/2024, que instituiu o Programa Justiça Carbono Zero, e a Resolução CNJ nº 641/2025, de alinhamento à Lei nº 14.133/2021. Para a prova, retenha a lógica: a sustentabilidade deixa de ser campanha pontual e passa a ser POLÍTICA com instrumento de planejamento, indicadores e prestação de contas.",
+            "exemplo": "Qual a diferença entre uma campanha de redução de consumo de papel e o Plano de Logística Sustentável exigido pela Resolução CNJ nº 400/2021?",
+            "explicacao_exemplo": "A campanha é ação isolada, sem meta mensurável, sem prazo e sem responsável formal: ela depende de adesão voluntária e se dissolve quando o estímulo cessa. O PLS é INSTRUMENTO DE PLANEJAMENTO, instituído por ato da presidência, com objetivos definidos, INDICADORES, METAS quantificadas, plano de ação com responsáveis e prazos, e relatório anual de desempenho submetido à alta administração e alimentado no sistema nacional. A diferença prática é a RESPONSABILIZAÇÃO: há compromisso formal, medição periódica e comparabilidade entre tribunais, pois os dados consolidados no PLS-Jud permitem ao CNJ acompanhar o desempenho de cada órgão. É também o que viabiliza a melhoria contínua, já que a meta não atingida fica evidente no relatório e exige justificativa — enquanto uma campanha sem indicador simplesmente desaparece sem que ninguém saiba se funcionou."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "03-nocoes-de-legislacao.2",
+      "titulo": "Código de Conduta e Valores Éticos do TRT4",
+      "itens": [
+        {
+          "titulo": "Portaria GP.TRT4 nº 4.573/2023",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Portaria da Presidência do TRT da 4ª Região, de 14 de agosto de 2023, que institui o Código de Conduta e Valores Éticos do Tribunal. O Código é o ANEXO da portaria, e é esse anexo que contém as normas de conduta propriamente ditas.",
+            "explicacao": "ABRANGÊNCIA: alcança magistrados, servidores ativos, estagiários, aprendizes, prestadores de serviço e demais colaboradores, no exercício de suas funções, tanto presencialmente quanto por meios telemáticos. ESTRUTURA do Código: disposições iniciais; capítulo de princípios e valores institucionais; deveres de conduta; vedações; conflito de interesses; uso de recursos públicos e de meios de comunicação; relacionamento com o público e com fornecedores; e disposições sobre apuração e consequências. Temas tratados: integridade, impessoalidade, transparência, cortesia, assiduidade, sigilo e proteção de dados, uso de redes sociais, recebimento de presentes e vantagens, nepotismo e conflito de interesses. ARTICULAÇÃO INSTITUCIONAL, relevante para a prova: o Código integra o sistema de integridade do Tribunal, ao lado do Plano de Integridade, instituído pela Portaria nº 1.908/2024, e da Política de Combate à Fraude e à Corrupção, instituída pela Portaria nº 2.784/2025; relaciona-se ainda ao Código de Ética da Magistratura Nacional e à Resolução CNJ nº 351/2020. Previsão de REVISÃO periódica, no máximo a cada dois anos. ATENÇÃO: os números exatos de artigos e a redação literal dos dispositivos devem ser conferidos no texto compilado publicado no portal do TRT4, pois esta síntese descreve a estrutura, não substitui a leitura do ato.",
+            "exemplo": "Por que o Código de Conduta alcança também estagiários e prestadores de serviço terceirizados, que não são servidores públicos?",
+            "explicacao_exemplo": "Porque o critério de aplicação não é o vínculo jurídico, e sim a ATUAÇÃO em nome ou no âmbito do Tribunal. Um estagiário tem acesso a autos, dados pessoais de partes e informações sob segredo de justiça; um terceirizado da limpeza circula por gabinetes e um da informática pode acessar bancos de dados. Se o Código alcançasse apenas servidores e magistrados, haveria uma lacuna justamente onde o risco é significativo e o controle hierárquico é mais tênue. Além disso, para o cidadão que é atendido, a distinção entre vínculos é invisível: quem o atende representa o Tribunal, e a conduta inadequada afeta a imagem institucional independentemente do regime contratual. O mesmo raciocínio de abrangência ampla aparece na Resolução CNJ nº 351/2020 e na Resolução CSJT nº 360/2023, que também alcançam colaboradores sem vínculo estatutário — o que sugere que a banca pode cobrar essa coincidência."
+          }
+        },
+        {
+          "titulo": "Alterações da Portaria GP.TRT4 nº 2.808/2025",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Portaria da Presidência do TRT4, disponibilizada no Diário Eletrônico em 15 de dezembro de 2025, que altera o Código de Conduta e Valores Éticos instituído pela Portaria GP.TRT4 nº 4.573/2023.",
+            "explicacao": "A alteração produziu um TEXTO COMPILADO, republicado no portal do Tribunal, em que cada dispositivo modificado traz nota remissiva à Portaria nº 2.808/2025 e alguns parágrafos aparecem como revogados — e é esse texto compilado, e não a redação original de 2023, que constitui o objeto de estudo para a prova. O ponto central da alteração, conforme apurado, recai sobre o dispositivo que trata das CONSEQUÊNCIAS da caracterização de infração ao Código, com a previsão do TERMO DE AJUSTAMENTO DE CONDUTA (TAC) como alternativa à instauração de procedimento administrativo nas infrações de menor gravidade. A lógica é de resposta PROPORCIONAL e pedagógica: nem toda inobservância do Código exige processo disciplinar, e o TAC permite corrigir a conduta mediante compromisso formal, reservando o procedimento para os casos mais graves ou para o descumprimento do próprio ajuste. ATENÇÃO METODOLÓGICA: a extensão exata das alterações, os dispositivos revogados e a redação literal precisam ser conferidos no PDF compilado disponível no portal do TRT4 — esta descrição cobre o sentido da mudança, verificado em fontes secundárias, e não substitui a leitura do ato.",
+            "exemplo": "Por que prever o Termo de Ajustamento de Conduta para infrações leves, em vez de instaurar sempre procedimento administrativo?",
+            "explicacao_exemplo": "Por três razões de política institucional. PROPORCIONALIDADE: instaurar procedimento disciplinar para um descuido de baixa lesividade produz um custo — para o Tribunal, em tempo e esforço de apuração; para a pessoa, em desgaste e registro — desproporcional à conduta, o que viola o próprio princípio da razoabilidade que o Código consagra. EFETIVIDADE PEDAGÓGICA: o objetivo primeiro de um código de conduta não é punir, e sim ORIENTAR e corrigir; o compromisso formal de ajustamento alcança esse resultado de modo mais rápido e direto que uma sanção aplicada meses depois. ECONOMIA PROCESSUAL: reservar o procedimento administrativo para as condutas graves concentra a capacidade de apuração onde ela é necessária. A contrapartida indispensável é que o descumprimento do TAC reabre o caminho do procedimento — sem isso, o instrumento se tornaria via de impunidade, e não de correção."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "03-nocoes-de-legislacao.3",
+      "titulo": "Regimento Interno do TRT4",
+      "itens": [
+        {
+          "titulo": "Atualizado até a RA nº 31/2026 (Assento Regimental nº 04/2026)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "O Regimento Interno do TRT da 4ª Região é o ato normativo que disciplina a organização, a composição e o funcionamento do Tribunal, bem como a competência de seus órgãos e o processamento dos feitos de sua alçada. O edital exige a versão atualizada até a Resolução Administrativa nº 31/2026, correspondente ao Assento Regimental nº 04/2026.",
+            "explicacao": "A exigência de uma versão ESPECÍFICA é o primeiro ponto a observar: o Regimento é alterado por Assentos Regimentais aprovados pelo Órgão Especial ou pelo Tribunal Pleno e formalizados por Resolução Administrativa, de modo que estudar uma versão anterior pode levar a erro quanto a competências e composições. Conteúdos tipicamente cobrados: ÓRGÃOS do Tribunal — Tribunal Pleno, Órgão Especial, Seções de Dissídios Coletivos e Individuais, Turmas — e a competência de cada um; a ADMINISTRAÇÃO, com Presidência, Vice-Presidência e Corregedoria Regional, suas atribuições e o processo de eleição; a composição e o quórum das sessões; a ordem dos trabalhos, a sustentação oral e o regime de votação; a distribuição e a relatoria; a declaração de suspeição e impedimento; e a competência do primeiro grau e sua relação com o Tribunal. ATENÇÃO METODOLÓGICA: a numeração dos artigos e a redação atual devem ser lidas diretamente no texto consolidado publicado no portal do TRT4, pois os Assentos Regimentais renumeram e alteram dispositivos — este item descreve o que o Regimento trata e como estudá-lo, sem substituir sua leitura.",
+            "exemplo": "Por que o edital especifica a atualização \"até a RA nº 31/2026\" em vez de citar apenas \"Regimento Interno do TRT4\"?",
+            "explicacao_exemplo": "Porque a banca precisa de um marco temporal inequívoco para elaborar e, sobretudo, para julgar RECURSOS contra o gabarito. O Regimento é alterado com relativa frequência por Assentos Regimentais, que podem modificar a competência de um órgão, a composição de uma Seção ou o quórum de uma sessão. Sem a referência expressa, uma questão sobre competência poderia ter duas respostas defensáveis — uma pela redação antiga e outra pela nova —, e o candidato que estudou pela versão errada teria argumento legítimo de anulação. A indicação da Resolução Administrativa nº 31/2026 fixa o texto aplicável e transfere ao candidato o ônus de estudar exatamente aquela versão. A lição prática é operacional: ao baixar o Regimento no portal do Tribunal, confira no cabeçalho ou nas notas finais se o documento já incorpora o Assento Regimental nº 04/2026, e não presuma que a versão publicada é a mais recente."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "03-nocoes-de-legislacao.4",
+      "titulo": "Resolução CSJT nº 360/2023",
+      "itens": [
+        {
+          "titulo": "Prevenção e enfrentamento da violência, do assédio e da discriminação na Justiça do Trabalho",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "A Resolução CSJT nº 360, de 25 de agosto de 2023, institui a política de prevenção e enfrentamento da violência, do assédio e de todas as formas de discriminação no âmbito da Justiça do Trabalho de primeiro e segundo graus.",
+            "explicacao": "A norma é a aplicação, no segmento trabalhista, da política geral traçada pela Resolução CNJ nº 351/2020. ABRANGÊNCIA ampla: alcança as relações socioprofissionais e a organização do trabalho, incluindo magistrados, servidores, estagiários, aprendizes, terceirizados, voluntários e prestadores de serviço, e abrange condutas praticadas PRESENCIALMENTE ou por meios TELEMÁTICOS — o que inclui mensagens, grupos de aplicativo e reuniões virtuais. DIRETRIZES: qualificação e capacitação permanentes; responsabilidade específica dos GESTORES, de quem se exige postura ativa de prevenção; campanhas de conscientização; abordagem transversal, com fluxos integrados entre gestão de pessoas e saúde; acolhimento da pessoa que relata, com proteção contra retaliação; e tratamento das situações com sigilo. Instituiu a SEMANA DE COMBATE AO ASSÉDIO E À DISCRIMINAÇÃO, realizada na primeira semana de maio. Normas complementares: Portaria conjunta TST.CSJT.GP nº 52/2023, que estendeu a política ao TST e ao próprio CSJT, e a nº 58/2023, que criou grupo de trabalho para implementação e acompanhamento. ATENÇÃO: há repositório de tribunal que registra a norma como não vigente, sem que se tenha identificado o ato revogador — confira a vigência no portal do CSJT ou do TST, e estude pelo que o edital indica.",
+            "exemplo": "Mensagens ofensivas reiteradas enviadas por um gestor em grupo de aplicativo, fora do horário de expediente, estão abrangidas pela política?",
+            "explicacao_exemplo": "Sim. A norma alcança expressamente condutas praticadas por meios TELEMÁTICOS, e o critério de incidência é o vínculo da conduta com as relações socioprofissionais, não o local físico nem o horário. Um grupo de aplicativo formado por equipe de trabalho, em que o gestor exerce ascendência hierárquica sobre os destinatários, é ambiente de trabalho para esse efeito — e justamente a assimetria de poder é o que caracteriza o assédio moral, somada à reiteração e à aptidão da conduta para degradar o ambiente laboral. A ocorrência fora do expediente não descaracteriza nada; ao contrário, pode agravar, por invadir o tempo de descanso e tangenciar o direito à desconexão. É cenário de incidência clara, e sua previsão explícita atende a uma lacuna real: antes dessas resoluções, discutia-se se o meio digital estava coberto, dúvida que o texto resolveu."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "03-nocoes-de-legislacao.5",
+      "titulo": "Resolução CNJ nº 351/2020",
+      "itens": [
+        {
+          "titulo": "Prevenção e enfrentamento do assédio moral, do assédio sexual e da discriminação",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "A Resolução CNJ nº 351, de 28 de outubro de 2020, institui, no âmbito do Poder Judiciário, a política de prevenção e enfrentamento do assédio moral, do assédio sexual e da discriminação.",
+            "explicacao": "FINALIDADE, declarada no art. 1º: promover ambiente de trabalho digno, saudável, seguro e sustentável. ABRANGÊNCIA: alcança magistrados, servidores, estagiários, aprendizes, terceirizados e colaboradores, quanto a condutas presenciais e virtuais. ESTRUTURA institucional exigida dos tribunais: CANAL DE ACOLHIMENTO permanente, preferencialmente vinculado à área de gestão de pessoas, e COMISSÃO específica em cada órgão, com atribuições de prevenção, orientação e acompanhamento. DIRETRIZES: capacitação e sensibilização continuadas; campanhas; acolhimento humanizado da pessoa que relata, com sigilo e proteção contra retaliação; e distinção, importante para a prova, entre o acolhimento — que é escuta e orientação, de natureza não investigativa — e a eventual apuração disciplinar, que segue rito próprio. A norma foi alterada pela Resolução CNJ nº 518/2023, que acrescentou o PROTOCOLO DE ACOLHIMENTO e os NÚCLEOS DE ACOLHIMENTO; a Portaria CNJ nº 35/2021, alterada pela Portaria CNJ nº 291/2023, criou comitê nacional sobre a matéria. CONCEITOS correlatos cobráveis: assédio MORAL exige conduta reiterada, abusiva, capaz de degradar o ambiente; assédio SEXUAL pode configurar-se em ato ÚNICO e tem tipificação penal no art. 216-A do Código Penal quando houver prevalecimento hierárquico; e discriminação abrange distinções que excluem ou prejudicam por característica pessoal.",
+            "exemplo": "Diferencie, para fins da Resolução CNJ nº 351/2020, o acolhimento de um relato e a apuração disciplinar da conduta.",
+            "explicacao_exemplo": "São etapas de natureza distinta, e confundi-las é o erro conceitual que a prova explora. O ACOLHIMENTO é escuta qualificada e orientação: busca amparar a pessoa que relata, informá-la sobre os caminhos disponíveis, avaliar medidas de proteção contra retaliação e, quando cabível, encaminhar a questão — tudo com sigilo e sem caráter investigativo, de modo que o acolhimento não julga, não produz prova e não aplica sanção. A APURAÇÃO DISCIPLINAR, se instaurada, segue rito próprio, com contraditório e ampla defesa, e pode resultar em sanção. A separação tem razão prática: se o acolhimento fosse, desde logo, investigação, a pessoa assediada seria desencorajada a procurá-lo, por receio de desencadear um processo que não controla e de sofrer exposição — e a política perderia sua função preventiva. Por isso a Resolução nº 518/2023 reforçou esse espaço ao criar o Protocolo e os Núcleos de Acolhimento."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

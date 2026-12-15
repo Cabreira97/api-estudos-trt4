@@ -1,0 +1,364 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "01-lingua-portuguesa",
+  "area": "Conhecimentos Gerais",
+  "disciplina": "Língua Portuguesa",
+  "peso": 1,
+  "prioridade": "alta",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "01-lingua-portuguesa.1",
+      "titulo": "Redação Oficial",
+      "itens": [
+        {
+          "titulo": "Princípios da redação oficial",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de atributos que toda comunicação oficial deve reunir, segundo o Manual de Redação da Presidência da República (3ª edição, 2018): clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, além do uso obrigatório da norma-padrão da língua portuguesa.",
+            "explicacao": "A redação oficial não é um gênero literário: ela existe para que o cidadão e o próprio serviço público compreendam o ato sem ambiguidade. IMPESSOALIDADE significa que quem comunica é o órgão, não a pessoa — daí a 3ª pessoa e a ausência de impressões pessoais. FORMALIDADE é polidez e respeito à hierarquia, não rebuscamento: o Manual condena expressamente o jargão burocrático e os arcaísmos. CONCISÃO é cortar tudo o que não acrescenta informação. PADRONIZAÇÃO garante que qualquer expediente de qualquer órgão tenha a mesma estrutura. A FCC cobra isso apresentando duas versões do mesmo trecho e perguntando qual atende aos princípios, ou pedindo que se identifique o vício presente.",
+            "exemplo": "Trecho A: \"Venho, pelo presente e na oportunidade, outrossim, aproveitar o ensejo para mui respeitosamente levar ao elevado conhecimento de Vossa Senhoria que este subscritor entende ser de bom alvitre a reanálise do feito.\"\n\nTrecho B: \"Solicito a reanálise do processo nº 0001234-56.2026.5.04.0000.\"",
+            "explicacao_exemplo": "O trecho A fere a CONCISÃO (\"venho, pelo presente e na oportunidade\", \"aproveitar o ensejo\" são expressões vazias), a CLAREZA (só no fim se descobre o que se quer) e confunde formalidade com arcaísmo (\"mui respeitosamente\", \"de bom alvitre\"); além disso é pessoal (\"este subscritor entende\") e impreciso (\"o feito\", sem identificar qual). O trecho B transmite exatamente a mesma informação de modo objetivo, impessoal e preciso, identificando o processo. Em prova, B é a redação adequada."
+          }
+        },
+        {
+          "titulo": "Padrão ofício e suas partes",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Modelo único de estrutura e diagramação que o Manual de Redação da Presidência da República impõe às comunicações oficiais. Na 3ª edição (2018), o ofício, o aviso e o memorando foram UNIFICADOS em um só expediente, chamado simplesmente ofício.",
+            "explicacao": "As partes, nesta ordem, são: (1) cabeçalho, com brasão, nome do órgão e endereço; (2) identificação do expediente — tipo e número, siglas das unidades, e local e data por extenso alinhados à direita; (3) destinatário, com nome, cargo e endereço; (4) assunto, resumido e em negrito; (5) texto, cujos parágrafos são numerados a partir do segundo quando não houver seções; (6) fecho; (7) identificação do signatário — nome e, abaixo, o cargo, sem linha acima da assinatura. Formato: papel A4, fonte Calibri ou Carlito 12, margem esquerda de 3 cm e direita de 1,5 cm. Duas pegadinhas clássicas da banca: afirmar que o memorando é a comunicação interna (não existe mais como espécie autônoma) e colocar linha ou traço acima do nome do signatário (é vedado).",
+            "exemplo": "Ofício nº 15/2026/SETIC/TRT4\nPorto Alegre, 14 de dezembro de 2026.\n\nAo Senhor\nJoão da Silva\nDiretor-Geral do TRT da 4ª Região\nAv. Praia de Belas, 1100 — Porto Alegre/RS\n\nAssunto: Aquisição de licenças de software.\n\n1. Informo que o contrato nº 42/2024 se encerra em 31 de março de 2027.\n2. Solicito autorização para abertura de novo processo licitatório.\n\nAtenciosamente,\n\nMARIA SOUZA\nDiretora de Tecnologia da Informação",
+            "explicacao_exemplo": "O expediente segue o padrão: tipo e número com as siglas da unidade; data por extenso à direita; destinatário identificado por nome, cargo e endereço; assunto curto; parágrafos numerados a partir do primeiro porque há mais de um (quando o texto tem parágrafo único, ele não é numerado); fecho \"Atenciosamente\", correto para autoridade de mesma hierarquia ou inferior; e signatário sem linha acima. Note que não se escreve \"Memorando\" nem \"Aviso\": tudo é ofício."
+          }
+        },
+        {
+          "titulo": "Pronomes de tratamento e concordância",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Formas de referência cerimoniosa às autoridades (Vossa Excelência, Vossa Senhoria, Vossa Magnificência etc.) e as regras de concordância que elas impõem ao restante da frase.",
+            "explicacao": "A regra central: pronomes de tratamento levam o VERBO e os PRONOMES na 3ª pessoa, mas os ADJETIVOS concordam com o sexo da pessoa a quem se refere. Vossa Excelência é usado para autoridades dos três Poderes de alto escalão — ministros, senadores, deputados, governadores, magistrados em geral; no Judiciário, juízes e desembargadores recebem Excelência. Vossa Senhoria serve às demais autoridades e a particulares. Vossa Magnificência é reservado a reitores. \"Vossa\" se usa falando COM a pessoa; \"Sua\" falando DELA. Na 3ª edição do Manual, os vocativos foram simplificados: \"Senhor\" + cargo para as autoridades de tratamento Excelência (\"Senhor Desembargador\"), com \"Excelentíssimo Senhor\" reservado apenas aos chefes dos três Poderes. Abreviaturas (V. Ex.ª, V. S.ª) só são admitidas quando o tratamento não abre o documento.",
+            "exemplo": "Correto: \"Vossa Excelência será informada da decisão assim que seu relatório for recebido.\" (dirigido a uma desembargadora)\n\nIncorreto: \"Vossa Excelência sereis informado da decisão assim que vosso relatório for recebido.\"",
+            "explicacao_exemplo": "Na frase correta, o verbo está na 3ª pessoa do singular (\"será\", não \"sereis\") e o pronome possessivo também é de 3ª pessoa (\"seu\", não \"vosso\"), porque o pronome de tratamento, embora se refira ao interlocutor, é gramaticalmente de 3ª pessoa. Já o adjetivo/particípio \"informada\" vai para o feminino, concordando com o sexo da desembargadora — e não com a palavra \"Excelência\". A frase incorreta comete o erro clássico de misturar a 2ª pessoa do plural (\"sereis\", \"vosso\") com o tratamento, e de deixar o particípio no masculino."
+          }
+        },
+        {
+          "titulo": "Fechos e identificação do signatário",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Fórmula de cortesia que encerra o expediente oficial e o bloco que identifica quem assina.",
+            "explicacao": "O Manual reduziu os fechos a DOIS: \"Respeitosamente\", para autoridades de hierarquia SUPERIOR à do signatário, inclusive o Presidente da República; e \"Atenciosamente\", para autoridades de mesma hierarquia ou de hierarquia inferior, e também para particulares. Qualquer outro fecho (\"Cordialmente\", \"Sem mais para o momento\", \"Aproveito o ensejo para renovar protestos de elevada estima\") está fora do padrão. O fecho é alinhado à margem esquerda, seguido de vírgula. Na identificação do signatário vêm o nome e, na linha de baixo, o cargo; é vedado traçar linha acima do nome, e não se usa negrito nem itálico. Comunicações assinadas pelo Presidente da República dispensam a identificação do signatário.",
+            "exemplo": "Ofício de um servidor do TRT4 ao Presidente do Tribunal:\n\"Respeitosamente,\n\nCARLOS PEREIRA\nAnalista Judiciário\"\n\nOfício do mesmo servidor a um fornecedor:\n\"Atenciosamente,\n\nCARLOS PEREIRA\nAnalista Judiciário\"",
+            "explicacao_exemplo": "No primeiro caso o destinatário é hierarquicamente superior ao signatário, logo o fecho obrigatório é \"Respeitosamente\". No segundo, o destinatário é um particular, e a regra manda usar \"Atenciosamente\" — mesmo que o signatário queira demonstrar deferência. Em ambos, o nome vem acima do cargo e sem nenhuma linha de assinatura. Uma questão típica da FCC troca os fechos de lugar, ou insere \"Cordialmente\", que não existe no padrão oficial."
+          }
+        },
+        {
+          "titulo": "Linguagem e vícios a evitar na redação oficial",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "O registro de língua exigido nos atos oficiais — a norma-padrão escrita formal — e o rol de desvios que o Manual manda eliminar: jargão burocrático, chavões, preciosismo, ambiguidade, prolixidade, neologismos e estrangeirismos desnecessários.",
+            "explicacao": "A redação oficial não admite coloquialismos, gírias, regionalismos nem abreviações informais, mas também não admite o extremo oposto, o chamado \"burocratês\". O Manual é explícito: prefira a palavra simples à rebuscada, a ordem direta à inversão desnecessária, e a voz ativa à passiva sempre que isso não prejudicar a impessoalidade. Estrangeirismos só entram quando não há equivalente consagrado em português — e isso é relevante para quem trabalha com TI, onde termos como \"software\" e \"backup\" já estão incorporados, mas \"deadline\" ou \"input\" têm equivalentes naturais (\"prazo\", \"dado de entrada\"). Ambiguidade é vício grave porque um ato administrativo ambíguo é inexequível.",
+            "exemplo": "Trecho ambíguo: \"O analista comunicou ao gestor que seu sistema estava indisponível.\"\n\nReescrita: \"O analista comunicou ao gestor que o sistema do gestor estava indisponível.\" (ou \"...que o próprio sistema, sob responsabilidade do analista, estava indisponível.\")",
+            "explicacao_exemplo": "No trecho original, o possessivo \"seu\" pode remeter ao analista ou ao gestor — e, num ofício, isso muda quem é o responsável pela falha. A ambiguidade decorre do fato de o português usar \"seu\" tanto para a 2ª quanto para a 3ª pessoa. A solução não é estilística, é funcional: repetir o referente ou usar \"próprio\"/\"dele\" para desfazer a dúvida. A FCC adora pedir a reescrita que elimina a ambiguidade sem alterar o sentido pretendido."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "01-lingua-portuguesa.2",
+      "titulo": "Ortografia, acentuação e crase",
+      "itens": [
+        {
+          "titulo": "Ortografia",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Parte da gramática que fixa a grafia correta das palavras — o emprego das letras, o uso do hífen, o emprego de maiúsculas e minúsculas — hoje regida no Brasil pelo Acordo Ortográfico da Língua Portuguesa, implementado pelo Decreto nº 6.583/2008, alterado pelo Decreto nº 7.875/2012 (o edital cita expressamente esses decretos).",
+            "explicacao": "Em prova da FCC, ortografia raramente aparece como \"escreva certo\": aparece como escolha entre parônimos e homônimos, grafias concorrentes e uso do hífen. Os pontos que mais caem: (a) parônimos jurídico-administrativos — ratificar/retificar, descrição/discrição, eminente/iminente, infligir/infringir, tráfego/tráfico, mandato/mandado, deferir/diferir, comprimento/cumprimento, censo/senso; (b) emprego de X e CH, S e Z, G e J, SS e Ç; (c) hífen pelo Acordo: usa-se quando o prefixo termina na MESMA letra com que começa o segundo elemento (micro-ondas, anti-inflamatório) e antes de H (super-homem, anti-higiênico); não se usa quando as letras são diferentes (autoescola, antissocial — aqui dobra-se o S), salvo prefixos que sempre pedem hífen, como \"ex-\", \"pós-\", \"pré-\", \"pró-\", \"sem-\", \"vice-\"; (d) \"mal\" x \"mau\": \"mau\" é adjetivo, opõe-se a \"bom\"; \"mal\" é advérbio ou substantivo, opõe-se a \"bem\".",
+            "exemplo": "\"O desembargador vai ______ a decisão para corrigir o erro material e, em seguida, ______ o prazo recursal.\"\nOpções: (a) ratificar / deferir  (b) retificar / deferir  (c) retificar / diferir",
+            "explicacao_exemplo": "A resposta é (c). RETIFICAR é corrigir, consertar — que é exatamente o que se faz com um erro material; RATIFICAR é confirmar, validar o que já estava posto, e confirmaria o erro em vez de corrigi-lo. Já DIFERIR, com I, significa adiar ou ser diferente; é o verbo que combina com \"prazo\" no sentido de prorrogá-lo. DEFERIR, com E, é conceder, dar provimento a um pedido — não se \"defere\" um prazo, defere-se um requerimento. É o tipo exato de par que a FCC coloca em contexto jurídico para separar quem decorou a definição de quem entende o sentido."
+          }
+        },
+        {
+          "titulo": "Acentuação",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Sistema de sinais gráficos (agudo, circunflexo, til e, como sinal grave, o da crase) que marca a sílaba tônica e o timbre das vogais, segundo as regras do Acordo Ortográfico vigente.",
+            "explicacao": "A lógica é a frequência: acentua-se o que é exceção ao padrão. PROPAROXÍTONAS: todas, sem exceção (técnico, jurídico, hipótese). PAROXÍTONAS: acentuam-se as terminadas em L, N, R, X, I(S), U(S), ÃO(S), Ã(S), PS, UM/UNS, e ditongo oral — ou seja, as que NÃO terminam em A, E, O, AM, EM, ENS (fácil, hífen, caráter, tórax, júri, álbum, órfão, série). OXÍTONAS: acentuam-se as terminadas em A(S), E(S), O(S), EM/ENS (sofá, até, avô, armazém). Monossílabos tônicos seguem a regra das oxítonas. O Acordo de 2009 ABOLIU: o trema (exceto em nomes próprios estrangeiros); o acento dos ditongos abertos ÉI e ÓI em PAROXÍTONAS (ideia, heroico, jiboia — mas permanece em oxítonas: herói, papéis); o acento do hiato OO e EE (voo, creem, leem); e o acento diferencial, salvo em \"pôde\" (pretérito) x \"pode\" (presente), \"pôr\" (verbo) x \"por\" (preposição), e facultativamente \"fôrma\" x \"forma\". Hiato: I e U tônicos sozinhos ou com S na sílaba levam acento (saída, baú), salvo se seguidos de NH (rainha) ou se formarem sílaba com a consoante seguinte.",
+            "exemplo": "Grafias corretas após o Acordo: ideia, assembleia, heroico, jiboia, voo, leem, feiura, para (do verbo parar).\nGrafias que MANTÊM o acento: herói, papéis, anéis, saúde, saída, baú, país, pôde (passado), pôr (verbo).",
+            "explicacao_exemplo": "\"Ideia\" e \"heroico\" perderam o acento porque são PAROXÍTONAS com ditongo aberto — e foi justamente esse o caso abolido. \"Herói\" e \"papéis\" continuam acentuados porque são OXÍTONAS, não atingidas pela regra nova. \"Voo\" e \"leem\" perderam o circunflexo do hiato duplo. \"Saída\" e \"baú\" mantêm o agudo porque o I e o U são tônicos e formam hiato sozinhos. \"Para\", verbo, perdeu o acento diferencial, que sobreviveu só em \"pôde\" e \"pôr\". Reconhecer de qual regra cada palavra depende é o que a FCC testa quando pede \"a palavra acentuada pela mesma razão que...\"."
+          }
+        },
+        {
+          "titulo": "Emprego do sinal indicativo de crase",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Crase é a fusão de duas vogais idênticas — na prática, a preposição A com o artigo definido A(S) ou com o A inicial dos pronomes AQUELE(S), AQUELA(S), AQUILO, A QUAL / AS QUAIS. O sinal gráfico que a marca é o acento grave (à).",
+            "explicacao": "A crase só existe se houver, ao mesmo tempo, (1) um termo que EXIJA a preposição \"a\" e (2) um termo que ACEITE o artigo \"a\". Por isso NÃO há crase antes de palavra masculina (salvo na elipse de \"à moda de\"), antes de verbo, antes da maioria dos pronomes, antes de palavra no plural precedida de \"a\" singular (a distâncias), nem em \"a\" repetido (dia a dia, gota a gota, frente a frente). É FACULTATIVA antes de nome próprio feminino, de pronome possessivo feminino singular e depois de \"até\". É OBRIGATÓRIA nas locuções adverbiais, prepositivas e conjuntivas femininas (à noite, à vista, às pressas, à medida que, à exceção de) e na indicação de horas determinadas. Dois macetes de alta recorrência: trocar a palavra feminina por uma masculina — se virar \"ao\", há crase; e, com topônimos, usar o teste \"vou A / volto DA\" (volto da Bahia → vou à Bahia; volto de Porto Alegre → vou a Porto Alegre).",
+            "exemplo": "(1) \"O servidor compareceu à audiência.\"\n(2) \"O servidor compareceu a audiências.\"\n(3) \"Entreguei o relatório a Vossa Senhoria.\"\n(4) \"Estamos dispostos a colaborar.\"\n(5) \"A reunião está marcada para às 14h.\"",
+            "explicacao_exemplo": "Em (1) há crase: \"comparecer\" exige a preposição A e \"audiência\" aceita o artigo A — o teste masculino confirma (\"compareceu AO julgamento\"). Em (2) não há, porque o \"a\" é só preposição diante de plural (\"compareceu A audiências\", sem artigo); se houvesse artigo seria \"às audiências\". Em (3) não há crase porque pronomes de tratamento não admitem artigo. Em (4) não há porque o \"a\" antecede verbo. Em (5) há ERRO: \"para\" já é a preposição, então não cabe outra — o correto é \"marcada para as 14h\". Esse último é um dos casos preferidos da FCC, porque parece certo ao ouvido."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "01-lingua-portuguesa.3",
+      "titulo": "Interpretação de texto",
+      "itens": [
+        {
+          "titulo": "Compreensão e interpretação de textos de gêneros variados",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "COMPREENSÃO é recuperar o que o texto diz explicitamente; INTERPRETAÇÃO é inferir o que ele deixa implícito, a partir de pistas linguísticas e do contexto. Gêneros variados significa que o texto-base pode ser artigo de opinião, crônica, notícia, charge, verbete, texto científico de divulgação ou normativo.",
+            "explicacao": "Esse é o bloco que mais vale pontos na prova da FCC, porque de 8 a 12 das 30 questões de Conhecimentos Gerais costumam depender do texto. A banca tem um padrão identificável: o enunciado quase sempre pede \"depreende-se\", \"infere-se\", \"está de acordo com\", \"o autor defende que\". Três cuidados valem mais que qualquer teoria: (1) a resposta tem de estar ancorada no texto, nunca no seu conhecimento prévio nem no senso comum; (2) alternativas erradas costumam ser verdadeiras no mundo, mas ausentes no texto, ou então EXTRAPOLAM — generalizam (\"sempre\", \"todos\", \"nenhum\") o que o texto afirmou com ressalva; (3) alternativas que invertem a relação de causa e consequência, ou que atribuem ao autor a opinião de uma fonte citada por ele, são a armadilha mais comum.",
+            "exemplo": "Texto: \"Embora a automação de tarefas repetitivas tenha reduzido o tempo médio de tramitação processual, pesquisadores alertam que os ganhos se concentraram nas unidades que já dispunham de equipe técnica própria.\"\n\nAlternativa A: \"A automação reduziu o tempo de tramitação em todas as unidades judiciárias.\"\nAlternativa B: \"Os benefícios da automação não se distribuíram de maneira uniforme entre as unidades.\"",
+            "explicacao_exemplo": "B é a resposta. O texto afirma que os ganhos \"se concentraram\" em certas unidades — logo, por inferência legítima, a distribuição foi desigual, ainda que a palavra \"desigual\" não apareça. A é a extrapolação clássica: o texto fala em tempo médio e, na segunda oração, restringe o alcance do ganho; dizer \"todas as unidades\" contraria exatamente a ressalva introduzida por \"embora\" e por \"se concentraram\". Note que o conectivo \"Embora\" já sinaliza que a informação principal é a RESSALVA, não o elogio à automação — identificar onde o autor põe o peso argumentativo resolve a questão antes mesmo de ler as alternativas."
+          }
+        },
+        {
+          "titulo": "Relação do texto com seu contexto histórico",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Leitura que considera o momento, o lugar e as circunstâncias de produção e de recepção do texto para explicar escolhas de vocabulário, referências e posicionamentos que, fora desse contexto, soariam estranhos ou incompreensíveis.",
+            "explicacao": "A FCC costuma trazer textos de épocas distintas — um trecho de Machado de Assis, um editorial dos anos 1960, uma crônica contemporânea — e perguntar o que a datação explica. O que se cobra não é conhecimento de História, e sim a percepção de marcas no próprio texto: vocabulário hoje em desuso, instituições que mudaram de nome, valores sociais pressupostos como óbvios, referências a tecnologias ou costumes de um período. Também entra aqui a diferença entre o contexto de PRODUÇÃO (quando e para quem foi escrito) e o de RECEPÇÃO (nós, lendo agora), que é o que produz ironia involuntária ou estranhamento. Cuidado com a armadilha de julgar o texto antigo por valores atuais: a questão quase sempre pede que você IDENTIFIQUE o pressuposto da época, não que o avalie.",
+            "exemplo": "Trecho de um manual de escritório de 1958: \"A datilógrafa deverá conservar a máquina coberta ao fim do expediente e jamais rasurar o original, visto que a correção obriga à redatilografia integral da folha.\"",
+            "explicacao_exemplo": "Duas marcas situam o texto: o vocabulário técnico (\"datilógrafa\", \"redatilografia\") remete a uma tecnologia — a máquina de escrever mecânica — em que não havia como editar o que já fora impresso, o que explica a severidade da regra sobre rasuras; e o substantivo no feminino, tratado como natural e único, revela a divisão sexual do trabalho de escritório na época. Um candidato que interpretasse a exigência como \"rigor burocrático excessivo\" erraria: ela é consequência direta da limitação material do suporte. A questão testa se você liga a norma ao contexto que a torna razoável."
+          }
+        },
+        {
+          "titulo": "Denotação e conotação",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "DENOTAÇÃO é o sentido literal, dicionarizado, objetivo da palavra. CONOTAÇÃO é o sentido figurado, construído no contexto, carregado de valor afetivo, cultural ou expressivo.",
+            "explicacao": "A mesma palavra alterna entre os dois usos conforme o contexto, e é isso que a prova explora: pede que se identifique em qual sentido um termo foi empregado, ou que se substitua uma expressão conotativa por uma paráfrase denotativa sem perda de sentido. Textos técnicos, jurídicos e científicos tendem ao uso denotativo, porque precisam de precisão; textos literários, publicitários e opinativos exploram a conotação. Atenção a um ponto que a FCC cobra: a conotação não é só \"linguagem bonita\" — ela produz efeito argumentativo. Escolher \"enxurrada de processos\" em vez de \"grande número de processos\" não é enfeite, é uma avaliação embutida (algo incontrolável, destrutivo). Identificar essa carga é parte da interpretação.",
+            "exemplo": "(1) \"O servidor arquivou os autos na estante do terceiro andar.\"\n(2) \"O gestor arquivou a proposta de reestruturação da equipe.\"",
+            "explicacao_exemplo": "Em (1) \"arquivar\" é denotativo: designa a ação física de guardar documentos em um arquivo, e o complemento (\"na estante do terceiro andar\") confirma a leitura literal. Em (2) é conotativo: ninguém pôs a proposta numa gaveta — o verbo significa \"engavetar\", \"deixar sem andamento\", e traz junto uma avaliação negativa, a de que a proposta foi deliberadamente abandonada. Repare que a diferença não está na palavra, e sim na compatibilidade semântica com o complemento: \"proposta de reestruturação\" é um objeto abstrato, o que bloqueia a leitura literal e aciona a figurada."
+          }
+        },
+        {
+          "titulo": "Discurso direto, indireto e indireto livre",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Três modos de inserir a fala ou o pensamento de uma personagem no texto. DIRETO: reprodução literal, com verbo de elocução e marca gráfica (travessão, aspas, dois-pontos). INDIRETO: a fala é subordinada a um verbo dicendi, em oração introduzida por \"que\" ou \"se\". INDIRETO LIVRE: a voz da personagem se infiltra na do narrador, sem verbo introdutor nem marca gráfica.",
+            "explicacao": "A conversão entre eles é cobrada com frequência, e envolve ajustes sistemáticos: pessoa verbal (1ª vira 3ª), tempo verbal (presente vira pretérito imperfeito; pretérito perfeito vira mais-que-perfeito; futuro do presente vira futuro do pretérito), pronomes, advérbios de tempo e lugar (\"aqui\" vira \"ali\", \"hoje\" vira \"naquele dia\", \"agora\" vira \"então\") e a pontuação. O indireto livre é o que mais confunde: ele mantém traços da subjetividade da personagem — interjeições, interrogações, exclamações, registro coloquial — mas sintaticamente está na 3ª pessoa, integrado ao fluxo narrativo. Reconhecê-lo é perceber que o narrador \"empresta\" sua voz sem assumir o conteúdo.",
+            "exemplo": "Direto: O analista pensou: \"Não vou conseguir entregar este relatório hoje.\"\nIndireto: O analista pensou que não conseguiria entregar aquele relatório naquele dia.\nIndireto livre: O analista olhou a pilha de processos. Não ia conseguir entregar o relatório, não naquele dia, não daquele jeito.",
+            "explicacao_exemplo": "Na passagem do direto para o indireto, mudam a pessoa (\"vou\" → \"conseguiria\", 1ª para 3ª), o tempo (futuro do presente → futuro do pretérito), o demonstrativo (\"este\" → \"aquele\") e o advérbio (\"hoje\" → \"naquele dia\"), e somem as aspas e os dois-pontos, substituídos pela conjunção \"que\". No indireto livre não há \"pensou que\" nem aspas: a frase está na 3ª pessoa, como a do narrador, mas a repetição enfática (\"não naquele dia, não daquele jeito\") é inconfundivelmente a voz angustiada da personagem. É esse hibridismo — sintaxe do narrador, subjetividade da personagem — que a banca pede para identificar."
+          }
+        },
+        {
+          "titulo": "Intertextualidade",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Relação explícita ou implícita entre um texto e outro(s), de modo que a compreensão do primeiro dependa, em alguma medida, do reconhecimento do segundo.",
+            "explicacao": "As formas mais cobradas são: CITAÇÃO (reprodução com indicação da fonte); ALUSÃO (menção indireta, que pressupõe que o leitor identifique a referência); EPÍGRAFE (texto curto posto na abertura); PARÁFRASE (reescrita que MANTÉM o sentido do original, com outras palavras); PARÓDIA (reescrita que SUBVERTE o sentido, geralmente com humor ou crítica); e PASTICHE (imitação do estilo). A distinção paráfrase x paródia é a que mais aparece: uma confirma, a outra contesta. Em textos jornalísticos e publicitários, a intertextualidade com provérbios, títulos de filmes, versos conhecidos e textos bíblicos é recurso corrente, e a questão pede o efeito de sentido produzido pelo desvio — quase nunca a mera identificação da fonte.",
+            "exemplo": "Original (Camões, parafraseando a tradição): \"Amor é fogo que arde sem se ver.\"\nParáfrase: \"O amor é uma chama invisível que, ainda assim, consome.\"\nParódia (Oswald de Andrade): \"Amor é fogo que arde sem se ver / é ferida que dói e não se sente\" → \"Amor / humor\".",
+            "explicacao_exemplo": "A paráfrase reformula a imagem do verso — troca \"fogo que arde sem se ver\" por \"chama invisível que consome\" — mas preserva integralmente a ideia de uma paixão oculta e devastadora: é reescrita confirmatória. A paródia de Oswald reduz o célebre soneto a um trocadilho de duas palavras, e o efeito é precisamente o esvaziamento: o leitor que conhece o original percebe o contraste entre a gravidade camoniana e o deboche modernista. Numa questão, a chave é perguntar: o segundo texto ratifica ou desmonta o primeiro?"
+          }
+        },
+        {
+          "titulo": "Figuras de linguagem",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Recursos expressivos que afastam o enunciado do uso literal para produzir efeito de sentido, classificados em figuras de palavra (semânticas), de construção (sintáticas), de pensamento e de som.",
+            "explicacao": "As que mais caem na FCC: METÁFORA (comparação implícita) e COMPARAÇÃO (explícita, com conectivo); METONÍMIA (substituição por contiguidade — autor pela obra, parte pelo todo, continente pelo conteúdo); CATACRESE (metáfora já cristalizada, como \"pé da mesa\"); ANTÍTESE (oposição de ideias) e PARADOXO (oposição que gera contradição lógica); IRONIA (dizer o contrário do que se quer dar a entender); EUFEMISMO e HIPÉRBOLE; PERSONIFICAÇÃO; PLEONASMO (redundância, viciosa ou enfática); ELIPSE e ZEUGMA (omissão de termo, a segunda após já mencionado); ANACOLUTO (quebra da estrutura sintática); SILEPSE (concordância com a ideia, não com a palavra); ALITERAÇÃO e ASSONÂNCIA. Duas confusões frequentes: antítese x paradoxo (a antítese opõe termos compatíveis; o paradoxo afirma algo logicamente impossível) e metáfora x metonímia (a metáfora se apoia em semelhança; a metonímia, em relação de vizinhança real).",
+            "exemplo": "(1) \"Li Machado de Assis inteiro nas férias.\"\n(2) \"O relatório é um labirinto.\"\n(3) \"É um silêncio ensurdecedor.\"\n(4) \"Nós, servidores do Tribunal, cumprimos nosso dever.\" (dito por uma única pessoa)",
+            "explicacao_exemplo": "(1) é METONÍMIA: não se lê o autor, lê-se a obra — a substituição se dá por contiguidade real entre criador e criação. (2) é METÁFORA: o relatório não é um labirinto, mas compartilha com ele o traço \"difícil de percorrer\", e a comparação está implícita, sem \"como\". (3) é PARADOXO: silêncio e ensurdecimento são logicamente incompatíveis, e é justamente a impossibilidade que produz o efeito — se fossem apenas ideias opostas e convivíveis, seria antítese. (4) é SILEPSE de pessoa: o verbo vai para a 1ª do plural concordando com a ideia de grupo a que o falante se inclui, não com o sujeito gramatical singular."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "01-lingua-portuguesa.4",
+      "titulo": "Morfologia",
+      "itens": [
+        {
+          "titulo": "Morfossintaxe",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Análise que descreve a palavra simultaneamente pela sua CLASSE (morfologia — o que ela é) e pela sua FUNÇÃO na oração (sintaxe — o papel que ela exerce).",
+            "explicacao": "É o eixo de boa parte das questões da FCC, porque permite perguntar \"a palavra X exerce a mesma função que...\" ou \"o termo em destaque classifica-se como...\". O ponto central é que classe e função não se confundem: um substantivo pode ser sujeito, objeto, aposto ou predicativo; um adjetivo pode ser adjunto adnominal ou predicativo; uma oração inteira pode funcionar como sujeito. O caso que mais derruba candidato é distinguir ADJUNTO ADNOMINAL de COMPLEMENTO NOMINAL, ambos introduzidos por preposição e ligados a um nome: o complemento nominal completa o sentido de um nome abstrato e é o ALVO da ação (\"a leitura do processo\" — o processo é lido); o adjunto adnominal restringe o nome e costuma ser o AGENTE ou o possuidor (\"a decisão do juiz\" — o juiz decide). Outro é separar predicativo do sujeito de adjunto adnominal: \"Os autos chegaram incompletos\" (predicativo, estado) x \"Os autos incompletos chegaram\" (adjunto, caracterização).",
+            "exemplo": "(1) \"A análise do perito foi conclusiva.\"\n(2) \"A análise do documento foi conclusiva.\"",
+            "explicacao_exemplo": "Nos dois casos temos \"de + substantivo\" ligado ao nome \"análise\", mas a função difere. Em (1), \"do perito\" é ADJUNTO ADNOMINAL: o perito é quem realiza a análise, é o agente. Em (2), \"do documento\" é COMPLEMENTO NOMINAL: o documento não analisa nada, ele é o que foi analisado — é o paciente, o alvo. O teste é transformar o nome em verbo e perguntar quem faz e o que sofre a ação: \"o perito analisou\" (agente → adjunto) x \"analisou-se o documento\" (paciente → complemento). A FCC apresenta as duas estruturas lado a lado exatamente porque são graficamente idênticas."
+          }
+        },
+        {
+          "titulo": "Elementos estruturais e processos de formação de palavras",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Os elementos mórficos (radical, afixos, vogal temática, desinências, vogais e consoantes de ligação) e os mecanismos pelos quais o português cria palavras novas.",
+            "explicacao": "Os processos principais: DERIVAÇÃO — prefixal (desfazer), sufixal (felizmente), prefixal e sufixal (infelizmente, pois existem \"feliz\", \"infeliz\" e \"felizmente\"), parassintética (anoitecer, emagrecer: prefixo e sufixo entram ao mesmo tempo, e a retirada de um deles gera forma inexistente), regressiva (o substantivo \"combate\", de \"combater\") e imprópria ou conversão (mudança de classe sem mudança de forma: \"o jantar\", \"os porquês\"). COMPOSIÇÃO — por justaposição (passatempo, girassol, sem alteração dos radicais) e por aglutinação (planalto = plano + alto, embora = em + boa + hora, com perda fonética). Há ainda hibridismo (automóvel: grego + latim), onomatopeia, sigla, abreviação e neologismo. A distinção parassíntese x prefixal-e-sufixal é a mais cobrada, e o teste é simples: retire o prefixo; se a palavra resultante não existe na língua, é parassíntese.",
+            "exemplo": "(1) deslealdade  (2) entristecer  (3) planalto  (4) o porquê",
+            "explicacao_exemplo": "(1) é derivação PREFIXAL E SUFIXAL: existem \"desleal\" (só prefixo) e \"lealdade\" (só sufixo), logo os afixos foram acrescentados em momentos distintos. (2) é PARASSÍNTESE: retirando o prefixo sobra \"tristecer\", que não existe; retirando o sufixo sobra \"entriste\", que também não — prefixo e sufixo são simultâneos e indispensáveis. (3) é composição por AGLUTINAÇÃO: \"plano\" perdeu a sílaba final e os radicais se fundiram num só bloco fonético, sem autonomia. (4) é derivação IMPRÓPRIA (conversão): a conjunção \"porque\" vira substantivo apenas pela presença do artigo, sem qualquer afixo."
+          }
+        },
+        {
+          "titulo": "Sinonímia e antonímia",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "SINONÍMIA é a relação de semelhança de sentido entre palavras ou expressões; ANTONÍMIA, a de oposição. Na prova, ambas aparecem como substituição vocabular dentro de um contexto dado.",
+            "explicacao": "O ponto decisivo é que não existe sinônimo perfeito: a FCC pede a substituição \"sem prejuízo do sentido e da correção\", e a alternativa errada costuma ser um sinônimo de dicionário que, naquele contexto, muda o registro, a regência ou a carga avaliativa. Três filtros devem ser aplicados a toda substituição: (a) o sentido se mantém no contexto específico? (b) a regência do novo termo é a mesma (\"aspirar ao cargo\" x \"desejar o cargo\" — a preposição muda)? (c) o registro é compatível (um texto oficial não troca \"solicitar\" por \"pedinchar\")? Em antonímia, atenção à oposição por negação morfológica (legal/ilegal) versus oposição lexical (legal/criminoso), e ao fato de que o antônimo depende do sentido ativado: o contrário de \"claro\" é \"escuro\" (luz) ou \"obscuro\" (compreensão).",
+            "exemplo": "Frase: \"O magistrado deferiu o pedido de forma sucinta, abstendo-se de longas considerações.\"\nSubstituições propostas para \"sucinta\": (a) concisa (b) resumida (c) lacônica (d) simplória",
+            "explicacao_exemplo": "(a) \"concisa\" é a melhor substituição: preserva o sentido de brevidade sem perda de informação e mantém o registro formal. (b) \"resumida\" é aceitável, mas sugere a síntese de algo maior, deslocando levemente o sentido. (c) \"lacônica\" acrescenta uma nuance de secura ou aspereza que o original não tem, alterando a avaliação implícita do magistrado. (d) \"simplória\" está errada: não é sinônimo de breve, mas de tola, ingênua — introduz juízo depreciativo. É exatamente esse tipo de alternativa que a banca usa para punir a troca mecânica por palavra \"parecida\"."
+          }
+        },
+        {
+          "titulo": "Pronomes",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Classe de palavras que substitui ou acompanha o nome, situando-o em relação às pessoas do discurso. Subdivide-se em pessoais (retos e oblíquos), possessivos, demonstrativos, relativos, indefinidos, interrogativos e de tratamento.",
+            "explicacao": "A prova explora três frentes. (1) COLOCAÇÃO PRONOMINAL: a próclise é obrigatória com palavra atrativa — advérbios de negação, advérbios em geral sem pausa, pronomes relativos, indefinidos, interrogativos, conjunções subordinativas e orações optativas; a ênclise é a regra no início de período e após pausa; a mesóclise cabe no futuro do presente e do pretérito sem palavra atrativa. (2) PRONOMES RELATIVOS: \"que\", \"quem\", \"cujo\", \"onde\", \"o qual\" — o \"cujo\" nunca admite artigo depois e indica posse; \"onde\" só se refere a lugar físico (para o resto, usa-se \"em que\"); e a preposição exigida pelo verbo da oração adjetiva vem antes do relativo (\"o processo a que me refiro\"). (3) DEMONSTRATIVOS como coesivos: \"este\" retoma o que vem adiante (catáfora), \"esse\" retoma o já dito (anáfora), \"aquele\" aponta o mais distante.",
+            "exemplo": "(1) \"Não me parece razoável o prazo.\" / \"Parece-me razoável o prazo.\"\n(2) \"Este é o servidor cujo relatório foi elogiado.\"\n(3) \"A sessão a que compareci durou três horas.\"",
+            "explicacao_exemplo": "Em (1), a presença do advérbio de negação \"não\" atrai o pronome e torna a próclise obrigatória; sem a negação, com o verbo abrindo o período, a ênclise é a forma correta — colocar \"Me parece\" no início é desvio da norma-padrão. Em (2), \"cujo\" liga o possuidor (servidor) ao possuído (relatório) e concorda com este último; seria erro escrever \"cujo o relatório\". Em (3), quem comparece, comparece A alguma coisa; por isso a preposição \"a\" antecede o relativo \"que\". Trocar por \"que compareci\" ou por \"onde compareci\" são os dois erros que a FCC costuma oferecer como distratores."
+          }
+        },
+        {
+          "titulo": "Flexão nominal e verbal",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "FLEXÃO NOMINAL é a variação de substantivos, adjetivos, artigos, numerais e pronomes em gênero, número e grau. FLEXÃO VERBAL é a variação do verbo em número, pessoa, modo, tempo e voz.",
+            "explicacao": "Em flexão nominal, cobram-se plurais de compostos (regra geral: variam os elementos nominais — \"couves-flores\", \"guardas-civis\"; se o segundo elemento indica finalidade ou tipo, só o primeiro varia — \"navios-escola\"; verbo + substantivo pluraliza só o substantivo — \"guarda-chuvas\"), gênero de palavras problemáticas (a cal, a aguardente, o dó, o eclipse, a omoplata, o sósia) e grau. Em flexão verbal, o foco está nos verbos irregulares e defectivos: \"ver\" x \"vir\" (visse/viesse, vir/ver no futuro do subjuntivo), \"ter\"/\"vir\" com derivados (intervir conjuga-se como vir: interveio, interviesse), \"haver\" impessoal, \"provir\", \"requerer\" (que NÃO segue \"querer\": requeri, requeiro, mas \"requereu\", não \"requis\") e \"precaver-se\" (defectivo, sem as formas de 1ª e 2ª pessoa do presente). Também cai o imperativo construído a partir do presente do indicativo (afirmativo, 2ª pessoa) e do subjuntivo (demais formas).",
+            "exemplo": "(1) \"Se o perito ______ o laudo, o prazo será cumprido.\" → requerer: \"requerer\"\n(2) \"Quando ele ______ ao Tribunal, assinará a ata.\" → vir: \"vier\"\n(3) \"Se nós ______ o problema antes, teríamos evitado o retrabalho.\" → ver: \"víssemos\"",
+            "explicacao_exemplo": "Em (1), o futuro do subjuntivo de \"requerer\" é \"requerer\" (e não \"requiser\"), porque o verbo não segue o modelo de \"querer\" — segue o de \"requerer\" regular nessa forma; é o deslize mais frequente. Em (2), o futuro do subjuntivo de \"vir\" é \"vier\"; se fosse o verbo \"ver\", seria \"vir\" — ou seja, a forma \"vir\" pertence a VER, e \"vier\" a VIR, o oposto do que a intuição sugere. Em (3), \"víssemos\" é o pretérito imperfeito do subjuntivo de VER; a forma correspondente de VIR seria \"viéssemos\". Montar essa tabela de contraste entre ver e vir resolve sozinha várias questões."
+          }
+        },
+        {
+          "titulo": "Vozes do verbo",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Relação entre o sujeito e a ação expressa pelo verbo: ATIVA (o sujeito pratica), PASSIVA (o sujeito sofre) e REFLEXIVA (o sujeito pratica e sofre). A passiva pode ser ANALÍTICA (ser + particípio) ou SINTÉTICA/pronominal (verbo transitivo direto + se).",
+            "explicacao": "A conversão entre vozes é pedida com alta frequência, e o mecanismo é fixo: o objeto direto da ativa vira sujeito da passiva, o sujeito da ativa vira agente da passiva (introduzido por \"por\" ou \"de\"), e o verbo passa a \"ser\" no mesmo tempo e modo + particípio. Dois pontos críticos: (1) só verbos TRANSITIVOS DIRETOS (ou diretos e indiretos) admitem passiva — por isso \"Assistiu-se ao filme\" não tem passiva analítica, e o \"se\" ali é índice de indeterminação do sujeito, não partícula apassivadora; (2) na passiva sintética, o verbo CONCORDA com o sujeito paciente — \"Vendem-se casas\" (casas são vendidas), e escrever \"Vende-se casas\" é erro clássico. Reconhecer se o \"se\" é partícula apassivadora ou índice de indeterminação define a concordância, e é a pegadinha preferida da banca.",
+            "exemplo": "Ativa: \"A Secretaria de TI implantou os novos sistemas.\"\nPassiva analítica: \"Os novos sistemas foram implantados pela Secretaria de TI.\"\nPassiva sintética: \"Implantaram-se os novos sistemas.\"\nComparar com: \"Precisa-se de analistas.\"",
+            "explicacao_exemplo": "Na conversão, \"os novos sistemas\" (objeto direto) passa a sujeito, \"a Secretaria de TI\" vira agente da passiva, e \"implantou\" (pretérito perfeito) vira \"foram implantados\", mantendo tempo e modo. Na sintética, o verbo vai ao plural (\"implantaram-se\") porque concorda com o sujeito paciente \"os novos sistemas\". Já em \"Precisa-se de analistas\", o verbo é transitivo INDIRETO (precisar DE), não admite passiva, e o \"se\" é índice de indeterminação do sujeito — por isso o verbo fica obrigatoriamente na 3ª pessoa do SINGULAR, ainda que \"analistas\" esteja no plural. Trocar essa concordância é exatamente o erro que a FCC planta."
+          }
+        },
+        {
+          "titulo": "Correlação de tempos e modos verbais",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Compatibilidade obrigatória entre o tempo/modo do verbo da oração principal e o da oração subordinada, de modo que a sequência temporal faça sentido.",
+            "explicacao": "As correlações mais cobradas aparecem nas condicionais com \"se\": (a) hipótese provável → presente do indicativo + futuro do presente (\"Se ele entrega o relatório, o prazo será cumprido\"); (b) hipótese improvável ou irreal no presente → pretérito imperfeito do subjuntivo + futuro do pretérito (\"Se ele entregasse, o prazo seria cumprido\"); (c) hipótese irreal no passado → mais-que-perfeito composto do subjuntivo + futuro do pretérito composto (\"Se ele tivesse entregado, o prazo teria sido cumprido\"); (d) fato futuro possível → futuro do subjuntivo + futuro do presente (\"Se ele entregar, o prazo será cumprido\"). O erro típico, inclusive na fala culta, é cruzar os pares — \"Se ele entregaria\" ou \"Se ele teria entregado\" — porque o futuro do pretérito não aparece na oração condicional introduzida por \"se\". Também se cobra a correlação no discurso indireto (ver item correspondente) e com verbos de desejo, ordem e dúvida, que pedem subjuntivo.",
+            "exemplo": "Correto: \"Se o sistema estivesse disponível, o pedido teria sido protocolado ontem.\"\nIncorreto: \"Se o sistema estaria disponível, o pedido seria protocolado ontem.\"",
+            "explicacao_exemplo": "Na frase correta, a oração condicional traz o pretérito imperfeito do subjuntivo (\"estivesse\") e a principal, o futuro do pretérito composto (\"teria sido protocolado\"), compondo uma hipótese irreal cujo efeito se situa no passado — a combinação (b)/(c) da lista. Na incorreta, o futuro do pretérito \"estaria\" foi colocado DENTRO da condicional, onde ele não cabe: depois de \"se\", em hipótese contrafactual, só entra subjuntivo. É o deslize que a FCC usa para distinguir a competência gramatical efetiva da mera familiaridade com o som da frase."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "01-lingua-portuguesa.5",
+      "titulo": "Sintaxe",
+      "itens": [
+        {
+          "titulo": "Pontuação",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Sistema de sinais que marca pausas, entoação e, sobretudo, as fronteiras sintáticas entre os termos da oração e entre as orações do período.",
+            "explicacao": "A regra matriz é negativa: não se separa com vírgula o que é sintaticamente indissociável — sujeito de predicado, verbo de complemento, nome de complemento nominal. Usa-se vírgula para: separar termos de mesma função em enumeração; isolar aposto explicativo, vocativo, adjunto adverbial deslocado (obrigatório se longo) e expressões explicativas (\"isto é\", \"ou seja\", \"por exemplo\"); marcar a inversão da oração subordinada adverbial antes da principal; separar orações coordenadas (exceto as aditivas com \"e\" e sujeitos iguais); e isolar a oração adjetiva EXPLICATIVA. O par mais cobrado é adjetiva explicativa x restritiva: a explicativa vem entre vírgulas e acrescenta informação dispensável; a restritiva não tem vírgula e delimita o referente — e a diferença muda o sentido da frase. Ponto e vírgula separa itens de enumeração extensa e orações já internamente pontuadas; dois-pontos anunciam enumeração, citação ou explicação.",
+            "exemplo": "(1) \"Os servidores, que concluíram o curso, receberão certificado.\"\n(2) \"Os servidores que concluíram o curso receberão certificado.\"",
+            "explicacao_exemplo": "São duas frases com sentidos diferentes. Em (1), a oração adjetiva está entre vírgulas, é EXPLICATIVA: informa, de passagem, que TODOS os servidores concluíram o curso, e todos receberão certificado. Em (2), sem vírgulas, a adjetiva é RESTRITIVA: ela recorta, dentro do conjunto de servidores, apenas o subgrupo que concluiu — e só esses receberão. A FCC usa essa dupla para mostrar que a vírgula não é questão de \"respiração\", e sim de sentido jurídico-administrativo: num ato oficial, a diferença decide quem tem direito ao certificado."
+          }
+        },
+        {
+          "titulo": "Concordância nominal e verbal",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Ajuste de flexão entre palavras relacionadas: NOMINAL, entre o nome e seus determinantes e modificadores (artigo, adjetivo, numeral, pronome), em gênero e número; VERBAL, entre o verbo e o sujeito, em número e pessoa.",
+            "explicacao": "Casos de concordância VERBAL recorrentes: sujeito composto posposto (concorda com o conjunto ou com o mais próximo); expressões partitivas e \"a maioria de\", \"grande parte de\" + plural (verbo no singular ou plural); porcentagem e numerais; \"mais de um\" (singular); \"um dos que\" (plural); verbos impessoais — \"haver\" no sentido de existir e \"fazer\" indicando tempo decorrido ficam SEMPRE no singular, inclusive em locuções (\"deve haver\", \"vai fazer dez anos\"); e o verbo \"ser\" concordando com o predicativo em casos de preço, medida e tempo. Em concordância NOMINAL: \"anexo\", \"obrigado\", \"mesmo\", \"próprio\", \"incluso\" variam; \"menos\" e \"alerta\" são invariáveis; \"meio\" varia como adjetivo (meia hora) e não varia como advérbio (meio cansada); \"é proibido\"/\"é necessário\" não variam sem determinante (\"É proibido entrada\") e variam com ele (\"É proibida a entrada\"); \"bastante\" varia como adjetivo e não varia como advérbio.",
+            "exemplo": "(1) \"Houve muitos recursos pendentes.\" / \"Haviam muitos recursos pendentes.\"\n(2) \"Faz dez anos que trabalho no Tribunal.\"\n(3) \"Seguem anexos os documentos solicitados.\"\n(4) \"É proibida a permanência de estranhos.\"",
+            "explicacao_exemplo": "Em (1), a primeira forma é a correta: \"haver\" no sentido de existir é impessoal, não tem sujeito, logo fica na 3ª pessoa do singular; \"muitos recursos\" é objeto direto, não sujeito, e não puxa o verbo para o plural. Em (2), \"fazer\" indicando tempo decorrido também é impessoal — \"Fazem dez anos\" é desvio. Em (3), \"anexos\" é adjetivo e concorda com \"documentos\", masculino plural; escrever \"anexo\" invariável ou \"em anexo\" é a troca que a banca oferece. Em (4), como há o artigo \"a\" determinando \"permanência\", o predicativo concorda: \"é proibida\"; sem o artigo (\"É proibido permanência\"), ficaria invariável."
+          }
+        },
+        {
+          "titulo": "Regência nominal e verbal",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Relação de dependência entre um verbo (regência verbal) ou um nome (regência nominal) e seus complementos, com ou sem preposição exigida.",
+            "explicacao": "A lista de alta incidência na FCC: ASSISTIR — \"ver\" é transitivo indireto, pede A (assistir ao julgamento); \"prestar auxílio\" e \"caber\" também são indiretos; \"ajudar\" é direto. VISAR — \"mirar\" e \"dar visto\" são diretos; \"ter por objetivo\" é indireto, pede A. ASPIRAR — \"inalar\" é direto; \"almejar\" pede A. IMPLICAR — no sentido de \"acarretar\" é transitivo DIRETO, sem preposição (\"a medida implica mudanças\", nunca \"implica em\"). PREFERIR — \"preferir A\", sem \"do que\" e sem intensificadores (\"prefiro ler a assistir\"). OBEDECER / DESOBEDECER — pedem A. ESQUECER / LEMBRAR — diretos sem pronome (esqueci o nome), indiretos com pronome (esqueci-me DO nome). CHEGAR / IR — pedem A, não \"em\". NAMORAR — direto. Em regência nominal, memorize blocos: \"acesso a\", \"aptidão para\", \"obediência a\", \"respeito a/por\", \"preferência por\", \"alusão a\", \"dúvida sobre/em/acerca de\". A regência comanda também a crase, o que faz do tema um multiplicador de acertos.",
+            "exemplo": "(1) \"O recurso visa à reforma da decisão.\"\n(2) \"O servidor assistiu ao treinamento e assistiu os colegas na migração.\"\n(3) \"A nova rotina implicará mudanças no fluxo de trabalho.\"",
+            "explicacao_exemplo": "Em (1), \"visar\" no sentido de ter por objetivo é transitivo indireto e pede a preposição A; como \"reforma\" é feminina e admite artigo, a preposição se funde com ele e ocorre a crase — \"visa à reforma\". Em (2), o mesmo verbo aparece nas duas regências: \"assistiu AO treinamento\" (ver, indireto) e \"assistiu OS colegas\" (prestar auxílio, direto) — a frase é correta e mostra que o sentido determina a preposição. Em (3), \"implicar\" como \"acarretar\" é direto: escrever \"implicará EM mudanças\" é o erro que a banca mais planta, porque é a forma consagrada na fala."
+          }
+        },
+        {
+          "titulo": "Coordenação e subordinação",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Os dois modos de articular orações num período composto. Na COORDENAÇÃO, as orações são sintaticamente independentes. Na SUBORDINAÇÃO, uma oração exerce função sintática dentro da outra.",
+            "explicacao": "As coordenadas sindéticas classificam-se em aditivas (e, nem, mas também), adversativas (mas, porém, contudo, todavia, entretanto, no entanto), alternativas (ou, ora...ora, quer...quer), conclusivas (logo, portanto, pois posposto ao verbo) e explicativas (pois anteposto, que, porque). As subordinadas dividem-se em SUBSTANTIVAS (subjetiva, objetiva direta, objetiva indireta, completiva nominal, predicativa e apositiva — exercem função de substantivo e vêm com \"que\" ou \"se\"), ADJETIVAS (restritivas e explicativas, introduzidas por pronome relativo) e ADVERBIAIS (causal, consecutiva, comparativa, concessiva, condicional, conformativa, final, proporcional e temporal). Duas confusões cobradas: conclusiva x explicativa com \"pois\" (depende da posição e do sentido) e consecutiva x final (a consecutiva expressa resultado já ocorrido; a final, propósito).",
+            "exemplo": "(1) \"O sistema caiu, portanto o atendimento foi suspenso.\"\n(2) \"O atendimento foi suspenso, pois o sistema caiu.\"\n(3) \"O sistema caiu de tal forma que o atendimento foi suspenso.\"\n(4) \"O sistema foi reiniciado para que o atendimento fosse retomado.\"",
+            "explicacao_exemplo": "(1) é coordenada sindética CONCLUSIVA: \"portanto\" apresenta a segunda oração como consequência lógica deduzida da primeira. (2) é coordenada EXPLICATIVA: \"pois\", anteposto ao verbo, justifica a afirmação anterior — note que a ordem dos fatos se inverteu, mas a relação continua entre orações independentes. (3) é subordinada adverbial CONSECUTIVA: a correlação \"de tal forma que\" marca um resultado efetivamente produzido. (4) é subordinada adverbial FINAL: \"para que\" exprime finalidade, algo pretendido e ainda não realizado, e por isso exige subjuntivo (\"fosse\"). A FCC costuma trocar o conectivo e perguntar se a relação lógica se mantém."
+          }
+        },
+        {
+          "titulo": "Conectivos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Palavras e locuções que ligam termos e orações estabelecendo relações de sentido — conjunções, preposições e certos advérbios e expressões conectivas.",
+            "explicacao": "Mais do que classificar, a prova pede o EFEITO DE SENTIDO: a banca substitui um conectivo por outro e pergunta se a relação lógica foi preservada. Os grupos que você precisa dominar: oposição/concessão (mas, porém, contudo, embora, ainda que, conquanto, apesar de, não obstante); causa (porque, visto que, já que, uma vez que, pois anteposto); consequência (de modo que, de sorte que, tanto que); condição (se, caso, desde que, contanto que, a menos que, salvo se); finalidade (para que, a fim de que); conformidade (conforme, segundo, consoante); proporção (à medida que, à proporção que, quanto mais); tempo (quando, enquanto, assim que, mal, logo que). Dois cuidados: \"à medida que\" indica proporção e \"na medida em que\" indica causa — não são intercambiáveis; e \"mas\" (adversativo, entre independentes) não equivale a \"embora\" (concessivo, que subordina e exige subjuntivo), ainda que ambos marquem contraste.",
+            "exemplo": "Original: \"Embora o prazo fosse curto, a equipe entregou o sistema.\"\nReescrita A: \"O prazo era curto, mas a equipe entregou o sistema.\"\nReescrita B: \"Como o prazo era curto, a equipe entregou o sistema.\"",
+            "explicacao_exemplo": "A reescrita A preserva o sentido: a concessão (\"embora\") e a adversidade (\"mas\") expressam o mesmo contraste entre um obstáculo e um resultado que o contraria, mudando apenas a estrutura — de subordinada concessiva com subjuntivo para coordenada adversativa com indicativo. A reescrita B altera a lógica: \"como\" instaura relação de CAUSA, fazendo o prazo curto virar o motivo da entrega, o que é o oposto do original, onde ele era o obstáculo vencido. Esse par é o modelo exato da questão de conectivos da FCC: a alternativa errada é gramaticalmente impecável e semanticamente invertida."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "01-lingua-portuguesa.6",
+      "titulo": "Reescrita",
+      "itens": [
+        {
+          "titulo": "Confronto e reconhecimento de frases corretas e incorretas",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Tipo de questão em que se apresentam várias frases e se pede a única correta — ou a única incorreta — quanto à norma-padrão, abrangendo simultaneamente ortografia, acentuação, crase, concordância, regência, pontuação e colocação pronominal.",
+            "explicacao": "É a questão de maior densidade da prova, porque cada alternativa pode testar um tópico diferente. O método que funciona é de triagem, não de leitura: percorra cada frase procurando, nesta ordem, os pontos de erro mais prováveis — (1) verbos impessoais no plural (haver, fazer); (2) \"a\" com acento grave antes de masculino, verbo ou plural; (3) concordância do sujeito distante ou posposto; (4) \"implicar em\", \"visar o\", \"assistir o filme\" e outras regências viciadas; (5) vírgula entre sujeito e verbo; (6) pronome átono iniciando período. Esses seis cobrem a maioria esmagadora dos erros plantados. Marque o erro assim que o encontrar e passe à frase seguinte, sem reler: a banca conta com o candidato que gasta tempo validando a alternativa já descartada.",
+            "exemplo": "(a) \"Haviam muitas pendências no sistema, as quais o gestor não deu atenção.\"\n(b) \"Houve muitas pendências no sistema, às quais o gestor não deu atenção.\"",
+            "explicacao_exemplo": "A alternativa (b) é a correta e concentra dois acertos. Primeiro, \"houve\": o verbo haver no sentido de existir é impessoal e fica no singular — \"haviam\", em (a), é o erro mais plantado da língua portuguesa em concurso. Segundo, \"às quais\": o verbo da oração adjetiva é \"dar atenção A alguma coisa\", logo a preposição A é exigida e antecede o relativo; como \"as quais\" admite artigo, ocorre a crase. Em (a), além do verbo no plural, falta a preposição antes de \"as quais\", deixando o complemento do verbo \"dar\" sem regência. Uma única frase, dois tópicos distintos — é assim que a FCC monta a alternativa."
+          }
+        },
+        {
+          "titulo": "Organização e reorganização de orações e períodos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Rearranjo da ordem dos termos e das orações de um período — inversões, deslocamentos de adjuntos, mudança de voz, fusão ou divisão de orações — mantendo a correção gramatical e o sentido original.",
+            "explicacao": "A questão apresenta um período e pede a versão reorganizada que \"mantém o sentido e a correção\". O que muda quando se reorganiza: (a) a pontuação — adjunto adverbial deslocado para o início pede vírgula se for longo, e oração subordinada adverbial anteposta à principal é separada por vírgula; (b) a crase e a regência — ao inverter a ordem, a preposição exigida tem de acompanhar o termo; (c) a colocação pronominal — um termo atrativo que se desloca pode passar a exigir próclise onde antes cabia ênclise; (d) a concordância — ao pospor o sujeito, abre-se a possibilidade de concordância atrativa. As alternativas erradas costumam estar corretas em tudo, menos na pontuação exigida pelo novo arranjo, ou então trocam a relação lógica ao mudar o conectivo de posição.",
+            "exemplo": "Original: \"A equipe concluiu a migração do banco de dados durante o recesso forense.\"\nReorganização A: \"Durante o recesso forense, a equipe concluiu a migração do banco de dados.\"\nReorganização B: \"A equipe, durante o recesso forense concluiu a migração do banco de dados.\"",
+            "explicacao_exemplo": "A reorganização A está correta: o adjunto adverbial de tempo foi deslocado para o início do período e, por ser de alguma extensão, foi isolado por vírgula — a regra manda separá-lo quando antecede a oração. A reorganização B está errada: o adjunto foi intercalado entre o sujeito (\"A equipe\") e o verbo (\"concluiu\"), mas só se abriu a vírgula, sem fechá-la. Termo intercalado exige par de vírgulas; com uma só, acaba-se separando sujeito de predicado, o que a norma proíbe. O correto seria \"A equipe, durante o recesso forense, concluiu...\". Esse descuido com a vírgula de fechamento é o distrator padrão da banca."
+          }
+        },
+        {
+          "titulo": "Equivalência e transformação de estruturas",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Substituição de uma estrutura por outra formalmente diferente mas semanticamente equivalente: oração desenvolvida por oração reduzida, voz ativa por passiva, substantivo abstrato por oração, discurso direto por indireto, subordinação por coordenação.",
+            "explicacao": "As transformações cobradas com mais frequência: (a) DESENVOLVIDA ↔ REDUZIDA — \"Quando chegou, assinou a ata\" ↔ \"Ao chegar, assinou a ata\" (reduzida de infinitivo); a reduzida perde o conectivo e o verbo vai para infinitivo, gerúndio ou particípio; (b) ATIVA ↔ PASSIVA, com a atenção já descrita de que só verbos transitivos diretos admitem a conversão; (c) NOMINALIZAÇÃO — \"porque o prazo venceu\" ↔ \"pelo vencimento do prazo\"; (d) SUBORDINAÇÃO ↔ COORDENAÇÃO, preservando a relação lógica (concessiva vira adversativa, causal vira explicativa). O critério de correção é duplo: a nova estrutura tem de ser gramatical E ter o mesmo sentido. Alternativas erradas costumam falhar no segundo requisito de forma sutil — trocam causa por consequência, perdem a hipótese do subjuntivo, ou transformam uma restrição em generalização.",
+            "exemplo": "Original: \"Como o contrato foi rescindido, a equipe interrompeu o desenvolvimento.\"\nA: \"Rescindido o contrato, a equipe interrompeu o desenvolvimento.\"\nB: \"O contrato foi rescindido e a equipe interrompeu o desenvolvimento.\"\nC: \"A equipe interrompeu o desenvolvimento, de modo que o contrato foi rescindido.\"",
+            "explicacao_exemplo": "A é equivalente: a oração causal desenvolvida virou reduzida de particípio, estrutura que mantém integralmente a relação de causa, apenas dispensando o conectivo \"como\". B é gramaticalmente correta, mas enfraquece o sentido: \"e\" é aditivo e apenas justapõe os fatos, deixando implícita uma causalidade que o original explicitava — numa questão que exige manutenção do sentido, é alternativa descartável. C está errada por inversão: \"de modo que\" instaura consequência e troca os papéis, fazendo a rescisão resultar da interrupção, quando no original ela é a causa. Inverter causa e consequência é o erro mais caro e o mais frequente nesse tipo de item."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

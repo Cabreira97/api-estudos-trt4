@@ -1,0 +1,154 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "06-gestao-e-governanca-de-ti",
+  "area": "Conhecimentos Específicos",
+  "disciplina": "Gestão e Governança de TI",
+  "peso": 2,
+  "prioridade": "alta",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "06-gestao-e-governanca-de-ti.1",
+      "titulo": "PMBOK 8ª edição",
+      "itens": [
+        {
+          "titulo": "PMBOK 8ª edição: estrutura e mudança de paradigma",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "O PMBOK (Project Management Body of Knowledge), do PMI, é o guia de referência em gerenciamento de projetos. A 6ª edição era estruturada em 10 áreas de conhecimento e 5 grupos de processos; a 7ª (2021) migrou para princípios e domínios de desempenho, e a 8ª edição consolida e refina essa abordagem.",
+            "explicacao": "A virada conceitual da 7ª edição, mantida na 8ª, é a passagem de uma lógica BASEADA EM PROCESSOS para uma lógica BASEADA EM PRINCÍPIOS E EM ENTREGA DE VALOR. Em vez de prescrever processos, entradas e saídas, o guia enuncia princípios orientadores e domínios de desempenho, deixando a escolha dos métodos ao TAILORING. O guia é acompanhado do Process Groups: A Practice Guide, que preserva o conteúdo processual da 6ª edição para quem precisa dele, e do PMIstandards+, repositório digital de práticas. Para prova, é indispensável dominar as DUAS estruturas, porque a FCC ainda cobra as 10 áreas de conhecimento da 6ª edição — integração, escopo, cronograma, custos, qualidade, recursos, comunicações, riscos, aquisições e partes interessadas — e os 5 grupos de processos — iniciação, planejamento, execução, monitoramento e controle, e encerramento.",
+            "exemplo": "Quais são os cinco grupos de processos do PMBOK e por que não devem ser confundidos com fases do ciclo de vida do projeto?",
+            "explicacao_exemplo": "Os grupos são INICIAÇÃO, PLANEJAMENTO, EXECUÇÃO, MONITORAMENTO E CONTROLE e ENCERRAMENTO. Eles não são fases porque não ocorrem uma única vez em sequência: repetem-se dentro de cada fase do projeto e se sobrepõem no tempo. Um projeto com três fases tem iniciação, planejamento, execução, controle e encerramento EM CADA uma delas. Além disso, monitoramento e controle é transversal, acompanhando todos os demais do início ao fim, e não um bloco situado entre execução e encerramento. A confusão entre grupo de processos e fase é um dos distratores mais usados; o outro é afirmar que os grupos ocorrem estritamente em sequência, sem sobreposição."
+          }
+        },
+        {
+          "titulo": "PMBOK 8ª edição: princípios e domínios de desempenho",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Os 12 PRINCÍPIOS são diretrizes de comportamento para quem gerencia projetos. Os 8 DOMÍNIOS DE DESEMPENHO são grupos de atividades inter-relacionadas essenciais à entrega efetiva dos resultados.",
+            "explicacao": "Os 12 PRINCÍPIOS: administração diligente e ética (stewardship); ambiente colaborativo de equipe; engajamento efetivo das partes interessadas; foco no valor; pensamento sistêmico; liderança; adaptação (tailoring) conforme o contexto; qualidade embutida em processos e entregas; navegação na complexidade; otimização das respostas a riscos; adaptabilidade e resiliência; e condução das mudanças para alcançar o estado futuro previsto. Os 8 DOMÍNIOS DE DESEMPENHO: partes interessadas; equipe; abordagem de desenvolvimento e ciclo de vida; planejamento; trabalho do projeto; entrega; medição; e incerteza. Os domínios operam de forma integrada e simultânea, não sequencial — ponto que a banca testa. Soma-se a isso o conceito de ENTREGA DE VALOR, com a distinção entre saída (output), resultado (outcome) e benefício, e a ideia de que o sucesso do projeto passa a ser medido pela realização de valor, não apenas pelo cumprimento da tripla restrição escopo-prazo-custo.",
+            "exemplo": "Diferencie, em um projeto de implantação de um novo sistema processual, a saída (output), o resultado (outcome) e o benefício.",
+            "explicacao_exemplo": "A SAÍDA é o produto entregue: o sistema processual implantado, com suas funcionalidades em produção. O RESULTADO é a mudança de comportamento ou de estado decorrente do uso: servidores passam a tramitar processos eletronicamente, abandonando o fluxo em papel. O BENEFÍCIO é o valor realizado para a organização e a sociedade: redução do tempo médio de tramitação, economia de recursos, ampliação do acesso à justiça. A distinção importa porque um projeto pode entregar a saída com perfeição e não produzir benefício algum — é o caso do sistema implantado que ninguém usa. Por isso o PMBOK desloca o foco do cumprimento do escopo para a realização de valor, e é justamente essa cadeia saída-resultado-benefício que a prova pede para ordenar."
+          }
+        },
+        {
+          "titulo": "PMBOK: tailoring, abordagens preditiva, adaptativa e híbrida",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "TAILORING é a adaptação deliberada da abordagem, da governança e dos processos do projeto ao seu contexto específico. As abordagens de desenvolvimento situam-se num espectro entre a PREDITIVA (plan-driven) e a ADAPTATIVA (ágil), com arranjos HÍBRIDOS no meio.",
+            "explicacao": "A abordagem PREDITIVA é adequada quando os requisitos são estáveis e bem compreendidos, o escopo é definido no início e a mudança é cara — típica de obras, infraestrutura e sistemas com requisitos regulatórios rígidos. A ADAPTATIVA é adequada quando os requisitos são emergentes, a incerteza é alta e o feedback frequente agrega valor — típica de desenvolvimento de produtos digitais; trabalha por iterações curtas, com escopo renegociado a cada ciclo. A HÍBRIDA combina as duas, por exemplo fixando prazo e orçamento de forma preditiva e desenvolvendo o produto de forma iterativa. O critério de escolha não é preferência, e sim grau de incerteza e custo da mudança. Fatores de tailoring: tamanho e criticidade do projeto, maturidade da organização, exigências regulatórias e de conformidade, distribuição geográfica da equipe e cultura. No setor público, a Lei nº 14.133/2021 e as normas de contratação de TIC impõem restrições concretas ao tailoring, sobretudo quanto à definição prévia do objeto.",
+            "exemplo": "Um tribunal contrata o desenvolvimento de um módulo da PDPJ-Br cujos requisitos detalhados ainda serão descobertos, mas precisa de prazo e teto orçamentário definidos no contrato. Que abordagem cabe?",
+            "explicacao_exemplo": "A abordagem HÍBRIDA. O prazo e o teto são tratados de forma PREDITIVA, porque o regime de contratação pública exige objeto, vigência e valor definidos previamente — não há como licitar escopo aberto. Já a construção do produto segue de forma ADAPTATIVA, em iterações, com o escopo detalhado progressivamente e priorizado a cada ciclo dentro do envelope contratado. Na prática, isso se operacionaliza por contratação orientada a resultados, com medição por pontos de função ou por entregas aceitas, e backlog priorizado pelo órgão. Responder \"adaptativa pura\" ignora a restrição legal; responder \"preditiva pura\" ignora a incerteza dos requisitos e tende a produzir aditivos sucessivos."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "06-gestao-e-governanca-de-ti.2",
+      "titulo": "ITIL Version 5",
+      "itens": [
+        {
+          "titulo": "ITIL: Sistema de Valor de Serviço (SVS)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "O SVS (Service Value System) é o modelo central do ITIL 4: representa como todos os componentes e atividades da organização trabalham juntos para transformar DEMANDA e OPORTUNIDADE em VALOR por meio de produtos e serviços.",
+            "explicacao": "Observação importante sobre o edital: ele cita \"ITIL Version 5\". A estrutura conceitual consolidada e cobrada em provas é a do ITIL 4, cujos elementos permanecem como base de qualquer atualização; convém estudar o ITIL 4 e verificar, no gabarito preliminar, o recorte que a banca adotar. Os cinco componentes do SVS são: (1) PRINCÍPIOS ORIENTADORES, recomendações que guiam a organização em qualquer circunstância; (2) GOVERNANÇA, pela qual a organização é dirigida e controlada; (3) CADEIA DE VALOR DE SERVIÇO, o conjunto de atividades operacionais; (4) PRÁTICAS, os 34 conjuntos de recursos organizacionais; e (5) MELHORIA CONTÍNUA. Atravessam o modelo as QUATRO DIMENSÕES do gerenciamento de serviços — organizações e pessoas; informação e tecnologia; parceiros e fornecedores; fluxos de valor e processos —, que devem ser consideradas em equilíbrio, sob influência de fatores PESTLE (políticos, econômicos, sociais, tecnológicos, legais e ambientais).",
+            "exemplo": "Quais são as quatro dimensões do gerenciamento de serviços e o que acontece quando uma delas é negligenciada?",
+            "explicacao_exemplo": "São: organizações e pessoas; informação e tecnologia; parceiros e fornecedores; e fluxos de valor e processos. O ITIL sustenta que as quatro devem ser endereçadas de forma equilibrada, porque negligenciar uma compromete o serviço inteiro. Exemplo concreto: um tribunal implanta uma ferramenta moderna de service desk (dimensão informação e tecnologia), mas não capacita a equipe nem redefine papéis (organizações e pessoas), não ajusta o contrato de suporte do fornecedor (parceiros e fornecedores) e mantém o fluxo de atendimento anterior (fluxos de valor e processos). O resultado é previsível: a ferramenta não produz valor, embora a tecnologia esteja correta. A banca costuma apresentar um cenário assim e pedir qual dimensão foi ignorada."
+          }
+        },
+        {
+          "titulo": "ITIL: cadeia de valor de serviço",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "A Service Value Chain é o elemento operacional do SVS: um modelo operacional flexível com SEIS atividades que, combinadas em diferentes sequências, formam os fluxos de valor pelos quais produtos e serviços são criados e entregues.",
+            "explicacao": "As seis atividades são: PLANEJAR (plan), que assegura entendimento comum da visão e da direção; MELHORAR (improve), que promove aprimoramento contínuo em todas as atividades; ENGAJAR (engage), que mantém o relacionamento e o entendimento com as partes interessadas; PROJETAR E FAZER A TRANSIÇÃO (design and transition), que garante que os serviços atendam a expectativas de qualidade, custo e prazo; OBTER E CONSTRUIR (obtain/build), que disponibiliza os componentes necessários; e ENTREGAR E SUPORTAR (deliver and support), que assegura a entrega e o suporte conforme o acordado. O ponto conceitual decisivo, e muito cobrado, é que a cadeia NÃO é sequencial: as atividades se combinam em FLUXOS DE VALOR distintos conforme o cenário — um fluxo para atender a incidente percorre um caminho, outro para desenvolver novo serviço percorre outro. Melhorar e Engajar permeiam praticamente todos os fluxos. Toda atividade recebe entradas e produz saídas que alimentam outras atividades da própria cadeia.",
+            "exemplo": "Um usuário abre chamado por indisponibilidade do sistema. Que atividades da cadeia de valor são acionadas e em que ordem?",
+            "explicacao_exemplo": "O fluxo típico começa em ENGAJAR, pois o contato do usuário e o registro da demanda ocorrem na interface com a parte interessada. Segue para ENTREGAR E SUPORTAR, onde o incidente é tratado e o serviço restabelecido. Se a solução exigir componente novo — uma correção, um equipamento —, aciona-se OBTER E CONSTRUIR e, se houver mudança no serviço, PROJETAR E FAZER A TRANSIÇÃO. Ao final, MELHORAR registra o aprendizado e dispara ação para evitar recorrência, e PLANEJAR é acionado se o padrão de incidentes indicar necessidade de redirecionamento. Repare que a ordem não é a da lista canônica: o fluxo começa em Engajar, não em Planejar. É exatamente isso que a prova testa ao perguntar se a cadeia de valor é sequencial — não é."
+          }
+        },
+        {
+          "titulo": "ITIL: princípios orientadores",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Sete recomendações universais que orientam decisões e ações da organização em qualquer circunstância, independentemente de mudanças de metas, estratégia ou estrutura.",
+            "explicacao": "Os sete princípios: (1) FOCAR NO VALOR — tudo deve, direta ou indiretamente, gerar valor para as partes interessadas, e quem define valor é o consumidor; (2) COMEÇAR ONDE VOCÊ ESTÁ — avaliar e aproveitar o que já existe, em vez de descartar e recomeçar, medindo diretamente antes de confiar em relatos; (3) PROGREDIR ITERATIVAMENTE COM FEEDBACK — dividir o trabalho em partes gerenciáveis, com feedback a cada ciclo; (4) COLABORAR E PROMOVER VISIBILIDADE — envolver as pessoas certas e tornar o trabalho visível, combatendo silos e agendas ocultas; (5) PENSAR E TRABALHAR HOLISTICAMENTE — nenhum serviço existe isolado, e os resultados dependem da coordenação entre as quatro dimensões; (6) MANTER SIMPLES E PRÁTICO — usar o mínimo de etapas necessárias, eliminando o que não gera valor; (7) OTIMIZAR E AUTOMATIZAR — otimizar primeiro, automatizar depois. A ordem do princípio 7 é cobrada com frequência: automatizar um processo ineficiente apenas acelera o desperdício.",
+            "exemplo": "Uma unidade quer automatizar um fluxo de aprovação que hoje tem onze etapas, das quais quatro são conferências redundantes. Qual princípio do ITIL orienta a conduta correta?",
+            "explicacao_exemplo": "Dois princípios, em ordem. Primeiro, MANTER SIMPLES E PRÁTICO: eliminam-se as quatro conferências redundantes, reduzindo o fluxo ao mínimo necessário para atingir o objetivo e atender aos controles obrigatórios. Depois, OTIMIZAR E AUTOMATIZAR, cujo enunciado é explícito quanto à sequência: a otimização precede a automação. Automatizar as onze etapas apenas produziria um processo ineficiente mais rápido, consolidando o desperdício em código e tornando a correção futura mais cara. A alternativa errada típica é a que recomenda automatizar primeiro para \"ganhar tempo\" e simplificar depois — exatamente a inversão que o princípio veda."
+          }
+        },
+        {
+          "titulo": "ITIL: práticas de gerenciamento",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjuntos de recursos organizacionais destinados a executar trabalho ou cumprir objetivo. O ITIL 4 define 34 práticas, divididas em três grupos: 14 de GERENCIAMENTO GERAL, 17 de GERENCIAMENTO DE SERVIÇO e 3 de GERENCIAMENTO TÉCNICO.",
+            "explicacao": "As práticas mais cobradas, com suas definições precisas. GERENCIAMENTO DE INCIDENTES: restaurar a operação normal o MAIS RÁPIDO POSSÍVEL, minimizando o impacto — o objetivo é o restabelecimento, não a descoberta da causa. GERENCIAMENTO DE PROBLEMAS: reduzir a probabilidade e o impacto de incidentes identificando CAUSAS RAIZ; trabalha com erro conhecido e solução de contorno (workaround). GERENCIAMENTO DE REQUISIÇÕES DE SERVIÇO: tratar solicitações pré-definidas e normais do usuário, distintas de incidentes. GERENCIAMENTO DE MUDANÇAS (change enablement): maximizar mudanças bem-sucedidas, com os três tipos — padrão (pré-aprovada, de baixo risco), normal (avaliada e autorizada) e emergencial. CENTRAL DE SERVIÇOS (service desk): ponto único de contato. GERENCIAMENTO DE NÍVEL DE SERVIÇO: definir e monitorar metas acordadas (SLA). Somam-se gerenciamento de ativos de TI, de configuração, de continuidade, de disponibilidade, de capacidade e de segurança da informação.",
+            "exemplo": "O sistema cai. A equipe reinicia o serviço e o usuário volta a trabalhar em 10 minutos; três dias depois, descobre-se que a causa era um vazamento de memória, corrigido em nova versão. Que práticas atuaram em cada momento?",
+            "explicacao_exemplo": "O reinício que restabeleceu o serviço em 10 minutos é GERENCIAMENTO DE INCIDENTES: o objetivo foi restaurar a operação no menor tempo, e para isso basta a solução de contorno — nem é preciso saber a causa. A investigação posterior, que identificou o vazamento de memória, é GERENCIAMENTO DE PROBLEMAS: busca a causa raiz para impedir recorrência. A publicação da nova versão corrigida passa por GERENCIAMENTO DE MUDANÇAS, que autoriza e controla a alteração no ambiente. A separação entre incidente e problema é o conceito mais cobrado do ITIL, e o erro clássico é afirmar que o gerenciamento de incidentes deve identificar a causa raiz — ele não deve: isso atrasaria o restabelecimento."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "06-gestao-e-governanca-de-ti.3",
+      "titulo": "COBIT 2019",
+      "itens": [
+        {
+          "titulo": "Governança x gestão de TI: a distinção fundamental",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "GOVERNANÇA de TI é o sistema pelo qual a alta administração avalia, dirige e monitora o uso da tecnologia para gerar valor. GESTÃO de TI é a execução: planejar, construir, executar e monitorar as atividades alinhadas à direção definida pela governança.",
+            "explicacao": "A distinção é a base de todo o tópico e aparece em praticamente toda prova de TI no Judiciário. O COBIT 2019 a formaliza no modelo EDM/PBRM: a GOVERNANÇA corresponde ao domínio EDM — Evaluate, Direct and Monitor (Avaliar, Dirigir e Monitorar) — e é responsabilidade do conselho ou da alta administração; a GESTÃO corresponde aos quatro domínios restantes — APO (Align, Plan and Organize), BAI (Build, Acquire and Implement), DSS (Deliver, Service and Support) e MEA (Monitor, Evaluate and Assess) —, e é responsabilidade da administração executiva. A norma de referência internacional é a ABNT NBR ISO/IEC 38500, cujos seis princípios são responsabilidade, estratégia, aquisição, desempenho, conformidade e comportamento humano. No Judiciário, a governança de TIC é estruturada pela Resolução CNJ nº 370/2021 (Estratégia Nacional de TIC) e, no TRT4, pelo seu Modelo de Governança de TIC e pelo PDTIC.",
+            "exemplo": "Classifique como governança ou gestão: (a) o Tribunal Pleno aprova a estratégia de TIC e define o apetite a risco; (b) a Secretaria de TI executa o plano de contratações; (c) o comitê de alta administração monitora indicadores do PDTIC.",
+            "explicacao_exemplo": "(a) é GOVERNANÇA, no componente DIRIGIR: a alta administração estabelece a direção e os limites de risco. (b) é GESTÃO: trata-se de execução do que foi dirigido, enquadrando-se em BAI e APO. (c) é GOVERNANÇA, no componente MONITORAR: a instância de governança acompanha se os resultados correspondem à direção dada, sem executar. O erro típico é classificar o monitoramento como gestão por envolver indicadores — mas o que distingue não é a atividade e sim QUEM a exerce e para quê: a alta administração monitorando a entrega de valor faz governança; a área de TI monitorando a disponibilidade de um serviço faz gestão (MEA/DSS)."
+          }
+        },
+        {
+          "titulo": "COBIT 2019: princípios e componentes do sistema de governança",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "O COBIT 2019, do ISACA, é o framework de referência para governança e gestão da informação e da tecnologia corporativas (I&T). Organiza-se em torno de princípios do sistema de governança e de componentes que o tornam operacional.",
+            "explicacao": "São SEIS PRINCÍPIOS DO SISTEMA DE GOVERNANÇA: (1) prover valor às partes interessadas; (2) abordagem holística; (3) sistema de governança dinâmico; (4) governança DISTINTA da gestão; (5) adequado às necessidades da empresa; (6) cobertura da empresa de ponta a ponta. Há ainda TRÊS PRINCÍPIOS DO FRAMEWORK DE GOVERNANÇA: baseado em modelo conceitual, aberto e flexível, e alinhado a padrões relevantes. Os SETE COMPONENTES do sistema de governança — que substituíram os \"habilitadores\" do COBIT 5 — são: processos; estruturas organizacionais; princípios, políticas e procedimentos; informação; cultura, ética e comportamento; pessoas, habilidades e competências; e serviços, infraestrutura e aplicativos. O framework também trabalha com a CASCATA DE OBJETIVOS, que traduz necessidades das partes interessadas em objetivos corporativos (13), objetivos de alinhamento (13) e objetivos de governança e gestão (40).",
+            "exemplo": "Qual princípio do COBIT 2019 explica por que uma organização não deve adotar os 40 objetivos de governança e gestão indiscriminadamente?",
+            "explicacao_exemplo": "O princípio de que o sistema de governança deve ser ADEQUADO ÀS NECESSIDADES DA EMPRESA (tailored to enterprise needs), operacionalizado pelos FATORES DE DESIGN. O COBIT 2019 é explícito: ele não é um modelo a ser implantado por inteiro, mas um repositório do qual se seleciona e prioriza o que faz sentido para o contexto — estratégia, metas, perfil de risco, questões relacionadas à I&T, cenário de ameaças, requisitos de conformidade, papel da TI, modelo de fornecimento, métodos de implementação, estratégia de adoção de tecnologia e porte da organização. Adotar os 40 objetivos sem priorização contraria esse princípio e produz burocracia sem valor. É também por isso que o COBIT 2019 introduziu o conceito de design do sistema de governança, inexistente de forma estruturada no COBIT 5."
+          }
+        },
+        {
+          "titulo": "COBIT 2019: domínios e objetivos de governança e gestão",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Os 40 objetivos de governança e gestão do COBIT 2019, distribuídos em cinco domínios: um de governança (EDM) e quatro de gestão (APO, BAI, DSS, MEA).",
+            "explicacao": "EDM — Evaluate, Direct and Monitor (Avaliar, Dirigir e Monitorar), com 5 objetivos: é o domínio de GOVERNANÇA, de responsabilidade do conselho; trata de estrutura de governança, entrega de benefícios, otimização de risco, otimização de recursos e transparência às partes interessadas. APO — Align, Plan and Organize (Alinhar, Planejar e Organizar), com 14 objetivos: estratégia, arquitetura, inovação, portfólio, orçamento, recursos humanos, relacionamentos, acordos de serviço, fornecedores, qualidade, risco, segurança, dados. BAI — Build, Acquire and Implement (Construir, Adquirir e Implementar), com 11 objetivos: programas, definição de requisitos, identificação de soluções, disponibilidade e capacidade, mudança organizacional, mudanças de TI, aceitação e transição, conhecimento, ativos, configuração, projetos. DSS — Deliver, Service and Support (Entregar, Servir e Suportar), com 6 objetivos: operações, requisições e incidentes, problemas, continuidade, segurança, controles de processos de negócio. MEA — Monitor, Evaluate and Assess (Monitorar, Avaliar e Analisar), com 4 objetivos: desempenho e conformidade, controle interno, conformidade com requisitos externos, e asseguração.",
+            "exemplo": "Em que domínio e com que sigla se enquadra o objetivo \"gerenciar incidentes e requisições de serviço\"? E \"garantir a otimização do risco\"?",
+            "explicacao_exemplo": "\"Gerenciar requisições de serviço e incidentes\" é DSS02, do domínio DSS (Entregar, Servir e Suportar), porque é atividade de operação e suporte do serviço, executada pela gestão. \"Garantir a otimização do risco\" é EDM03, do domínio EDM, porque definir apetite e tolerância a risco é prerrogativa da instância de GOVERNANÇA, não da gestão — a gestão do risco no dia a dia, essa sim, é APO12. O par EDM03/APO12 é o exemplo mais limpo da separação entre governança e gestão: a alta administração estabelece quanto risco a organização aceita correr (EDM03), e a gestão identifica, avalia e trata os riscos dentro desse limite (APO12). A FCC usa justamente esse par para testar se o candidato entendeu a distinção, e não apenas decorou siglas."
+          }
+        },
+        {
+          "titulo": "COBIT 2019: fatores de design e níveis de capacidade",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "FATORES DE DESIGN são os elementos de contexto que moldam a escolha e a priorização dos componentes do sistema de governança. NÍVEIS DE CAPACIDADE medem o grau de realização de cada objetivo, em escala de 0 a 5.",
+            "explicacao": "Os onze FATORES DE DESIGN: estratégia da empresa; metas da empresa; perfil de risco; questões relacionadas à I&T; cenário de ameaças; requisitos de conformidade; papel da TI (suporte, fábrica, direcionador ou estratégico); modelo de fornecimento (terceirizado, nuvem, interno, híbrido); métodos de implementação de TI (ágil, DevOps, tradicional ou híbrido); estratégia de adoção de tecnologia (pioneira, seguidora ou retardatária); e porte da empresa. NÍVEIS DE CAPACIDADE do processo, alinhados à ISO/IEC 33000: 0 incompleto; 1 executado; 2 gerenciado; 3 estabelecido; 4 previsível; 5 otimizado. Não confundir com os NÍVEIS DE MATURIDADE, que no COBIT 2019 se aplicam a áreas de foco e derivam dos níveis de capacidade dos processos que as compõem. O COBIT 2019 também introduziu as ÁREAS DE FOCO (focus areas), recortes temáticos como segurança da informação, DevOps, risco e pequenas e médias empresas, para os quais se publicam guias específicos.",
+            "exemplo": "Dois tribunais do mesmo porte adotam sistemas de governança de TIC bem diferentes. Isso contraria o COBIT 2019?",
+            "explicacao_exemplo": "Não contraria — é o resultado esperado. O porte é apenas UM dos onze fatores de design; os outros dez podem divergir substancialmente: o perfil de risco, o cenário de ameaças, o papel atribuído à TI, o modelo de fornecimento (um pode operar infraestrutura própria e o outro contratar nuvem), os métodos de implementação (ágil ou tradicional) e a estratégia de adoção tecnológica. Como o princípio é que o sistema de governança deve ser ADEQUADO ÀS NECESSIDADES DA EMPRESA, sistemas distintos para contextos distintos são a aplicação correta do framework, não um desvio. A alternativa errada típica afirma que o COBIT prescreve um conjunto padronizado de processos a ser implantado uniformemente — o que descreve uma leitura que o próprio framework rejeita desde 2019."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

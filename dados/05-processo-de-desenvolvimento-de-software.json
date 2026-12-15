@@ -1,0 +1,174 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "05-processo-de-desenvolvimento-de-software",
+  "area": "Conhecimentos Específicos",
+  "disciplina": "Processo de Desenvolvimento de Software",
+  "peso": 2,
+  "prioridade": "media",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "05-processo-de-desenvolvimento-de-software.1",
+      "titulo": "Modelos e normas",
+      "itens": [
+        {
+          "titulo": "CMMI v3.0 - domínio Development",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "O CMMI (Capability Maturity Model Integration) é um modelo de referência para avaliar e melhorar processos organizacionais. A versão 3.0, publicada em 2023 pelo ISACA, organiza-se em DOMÍNIOS DE PRÁTICA, e o edital cobra especificamente o domínio Development (desenvolvimento).",
+            "explicacao": "A v3.0 abandonou a ideia de \"constelações\" da v1.3 e passou a trabalhar com Practice Areas agrupadas em quatro categorias: Doing, Managing, Enabling e Improving. O domínio DEVELOPMENT reúne as áreas de prática ligadas a construir soluções: Requirements Development and Management (RDM), Technical Solution (TS), Product Integration (PI), Verification and Validation (VV), e Peer Reviews (PR). Dois sistemas de medição coexistem: a representação CONTÍNUA, que atribui NÍVEIS DE CAPACIDADE (0 a 5) a áreas de prática individuais, e a representação POR ESTÁGIOS, que atribui NÍVEIS DE MATURIDADE (1 a 5) à organização como um todo. Os cinco níveis de maturidade são: 1 Inicial, 2 Gerenciado, 3 Definido, 4 Gerenciado Quantitativamente e 5 Em Otimização. A v3.0 também incorporou explicitamente práticas de segurança (Safety e Security) e de dados. A FCC costuma cobrar a ordem e o nome dos níveis e a diferença entre capacidade e maturidade.",
+            "exemplo": "Uma organização tem processos de desenvolvimento documentados e padronizados em toda a empresa, mas ainda não os controla por medidas estatísticas. Em que nível de maturidade do CMMI ela está?",
+            "explicacao_exemplo": "Nível 3, DEFINIDO. A característica do nível 3 é exatamente a padronização organizacional: existe um conjunto de processos-padrão da organização, do qual os projetos derivam seus processos por tailoring, e os processos são descritos com rigor (propósito, entradas, atividades, papéis, medidas, saídas). O que a organização ainda NÃO faz é gerenciar quantitativamente, isto é, usar técnicas estatísticas para entender a variação e prever o desempenho — isso caracteriza o nível 4, GERENCIADO QUANTITATIVAMENTE. O nível 2, GERENCIADO, seria o caso em que cada projeto controla seus próprios processos, mas sem padrão organizacional. E o nível 5, EM OTIMIZAÇÃO, acrescenta melhoria contínua baseada em causas comuns de variação. A sequência padronização → quantificação → otimização é a chave mnemônica."
+          }
+        },
+        {
+          "titulo": "ABNT NBR ISO/IEC/IEEE 12207:2021",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Norma que estabelece um arcabouço comum de PROCESSOS DE CICLO DE VIDA DE SOFTWARE, definindo o vocabulário e os processos aplicáveis à aquisição, fornecimento, desenvolvimento, operação, manutenção e descontinuação de produtos e serviços de software.",
+            "explicacao": "A edição de 2017 (internalizada no Brasil em 2021) reestruturou profundamente a norma, alinhando-a à ISO/IEC/IEEE 15288, que trata de sistemas. Os processos passaram a ser agrupados em quatro conjuntos: PROCESSOS DE ACORDO (aquisição e fornecimento); PROCESSOS ORGANIZACIONAIS HABILITADORES DE PROJETO (gestão do modelo de ciclo de vida, infraestrutura, portfólio, recursos humanos, qualidade, gestão do conhecimento); PROCESSOS TÉCNICOS DE GESTÃO (planejamento de projeto, avaliação e controle, decisão, risco, configuração, informação, medição, garantia da qualidade); e PROCESSOS TÉCNICOS (análise de negócio, definição de requisitos de stakeholders, definição de requisitos de sistema, arquitetura, projeto detalhado, implementação, integração, verificação, transição, validação, operação, manutenção e descarte). Pontos cobrados: a norma NÃO prescreve um modelo de ciclo de vida específico — ela é independente de metodologia e compatível tanto com cascata quanto com ágil; e distingue VERIFICAÇÃO (construímos o produto corretamente, conforme a especificação) de VALIDAÇÃO (construímos o produto correto, que atende à necessidade).",
+            "exemplo": "Uma equipe conferiu se o código atende integralmente ao documento de requisitos e, depois, pediu ao usuário final que operasse o sistema para confirmar se ele resolve o problema real. Que processos da 12207 foram executados?",
+            "explicacao_exemplo": "O primeiro é VERIFICAÇÃO: confronta-se o produto com sua especificação, perguntando \"construímos certo?\". O segundo é VALIDAÇÃO: confronta-se o produto com a necessidade do usuário no ambiente de uso, perguntando \"construímos a coisa certa?\". A distinção importa porque um sistema pode passar na verificação e falhar na validação — quando a especificação estava errada desde o início, o código a implementa fielmente e, ainda assim, não serve. É o erro mais caro do ciclo de vida, e a razão de a norma separar os dois processos. A FCC inverte as definições como distrator; o macete é associar VERIFICAÇÃO a especificação e VALIDAÇÃO a usuário."
+          }
+        },
+        {
+          "titulo": "MR-MPS-SW versão 2024",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Modelo de Referência para Melhoria de Processo do Software Brasileiro, mantido pela SOFTEX. É a alternativa nacional ao CMMI, concebida para ser viável a micro, pequenas e médias empresas, com custo e granularidade adequados à realidade brasileira.",
+            "explicacao": "A diferença estrutural para o CMMI está no número de degraus: o MR-MPS-SW tem SETE NÍVEIS DE MATURIDADE, nomeados de G a A, em ordem crescente — G (Parcialmente Gerenciado), F (Gerenciado), E (Parcialmente Definido), D (Largamente Definido), C (Definido), B (Gerenciado Quantitativamente) e A (Em Otimização). Essa escala mais fina permite que a empresa evolua em passos menores e demonstre resultado antes. Cada nível acrescenta processos e exige os ATRIBUTOS DE PROCESSO (AP) correspondentes — AP 1.1 (o processo é executado), AP 2.1 (é gerenciado), AP 2.2 (os produtos são gerenciados), AP 3.1 (é definido), AP 3.2 (está implementado), e assim por diante. O modelo MPS.BR é composto por quatro componentes: MR-MPS (modelo de referência), MA-MPS (método de avaliação), MN-MPS (modelo de negócio) e o guia de implementação. A pegadinha clássica é a ordem das letras: G é o nível MAIS BAIXO e A o mais alto, o inverso do que a intuição alfabética sugere.",
+            "exemplo": "Ordene do menor para o maior nível de maturidade do MR-MPS-SW: C, G, A, E.",
+            "explicacao_exemplo": "A ordem correta é G, E, C, A. O modelo caminha de G até A, do menos para o mais maduro: G (Parcialmente Gerenciado) → F (Gerenciado) → E (Parcialmente Definido) → D (Largamente Definido) → C (Definido) → B (Gerenciado Quantitativamente) → A (Em Otimização). Quem responde \"A, C, E, G\" cai na armadilha de supor ordem alfabética crescente, que é exatamente o oposto. Uma forma de fixar: o nível A de \"Alto\"/\"Otimização\" é o topo, e as letras descem no alfabeto conforme sobe a maturidade. Vale também guardar a correspondência aproximada com o CMMI: o nível F do MPS equivale grosso modo ao nível 2 do CMMI, e o nível C ao nível 3."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "05-processo-de-desenvolvimento-de-software.2",
+      "titulo": "Modelagem",
+      "itens": [
+        {
+          "titulo": "UML 2.5.1",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Unified Modeling Language, linguagem gráfica padronizada pelo OMG para especificar, visualizar e documentar sistemas orientados a objetos. A versão 2.5.1, de 2017, define 14 tipos de diagrama.",
+            "explicacao": "Os 14 diagramas dividem-se em dois grupos. ESTRUTURAIS (7): classes, objetos, componentes, estrutura composta, pacotes, implantação (deployment) e perfil. COMPORTAMENTAIS (7): casos de uso, atividades, máquina de estados e os quatro de INTERAÇÃO — sequência, comunicação, visão geral de interação e tempo. Os mais cobrados são: CLASSES, com seus relacionamentos — associação, agregação (losango vazado, todo-parte sem dependência de ciclo de vida), composição (losango preenchido, a parte morre com o todo), generalização (triângulo vazado, herança) e dependência (tracejado); CASOS DE USO, com os estereótipos \"include\" (inclusão obrigatória) e \"extend\" (comportamento opcional), e a distinção entre ator e sistema; SEQUÊNCIA, com linhas de vida, mensagens síncronas (seta cheia) e assíncronas (seta aberta) e fragmentos combinados (alt, opt, loop, par); e ATIVIDADES, com nós de decisão (losango) e de bifurcação/junção (barra), usado para modelar fluxo de trabalho.",
+            "exemplo": "Em um sistema processual, \"Processo\" contém \"Movimentações\" que não fazem sentido sem ele, e \"Processo\" referencia um \"Advogado\" que existe independentemente. Que relacionamentos UML representam cada caso?",
+            "explicacao_exemplo": "A relação entre Processo e Movimentação é de COMPOSIÇÃO: a movimentação é parte do processo e não tem existência autônoma — excluído o processo, suas movimentações deixam de existir. Representa-se com losango PREENCHIDO no lado do todo (Processo). A relação entre Processo e Advogado é de AGREGAÇÃO ou simples associação: o advogado existe independentemente de qualquer processo e pode atuar em vários, de modo que excluir o processo não o elimina. Representa-se com losango VAZADO ou apenas uma linha com multiplicidade. O critério decisivo é o ciclo de vida da parte: se ela morre junto com o todo, é composição; se sobrevive, é agregação. Confundir os dois losangos é o erro mais frequente em diagrama de classes."
+          }
+        },
+        {
+          "titulo": "BPMN",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Business Process Model and Notation, notação padronizada pelo OMG (versão 2.0.2) para modelagem de PROCESSOS DE NEGÓCIO, com foco em ser compreensível tanto por analistas de negócio quanto por desenvolvedores, e executável por motores de processo.",
+            "explicacao": "Os elementos se organizam em cinco categorias. OBJETOS DE FLUXO: eventos (círculos — início com borda fina, intermediário com borda dupla, fim com borda grossa), atividades (retângulos arredondados: tarefa ou subprocesso) e gateways (losangos). CONEXÕES: fluxo de sequência (seta cheia, dentro da mesma piscina), fluxo de mensagem (seta tracejada com círculo, ENTRE piscinas) e associação. SWIMLANES: piscinas (pools), que representam participantes autônomos, e raias (lanes), que representam papéis dentro de um participante. ARTEFATOS: objeto de dados, grupo e anotação. Os GATEWAYS são o ponto mais cobrado: EXCLUSIVO (X, segue apenas um caminho), PARALELO (+, segue todos simultaneamente), INCLUSIVO (O, segue um ou mais conforme condições) e BASEADO EM EVENTOS. Regra importante: entre piscinas distintas só se usa fluxo de MENSAGEM, nunca fluxo de sequência — e esse é o erro clássico plantado em prova.",
+            "exemplo": "Ao protocolar uma petição, o sistema precisa, ao mesmo tempo, gerar o número único e notificar a parte contrária. Depois, conforme o valor da causa, o processo segue para o rito ordinário OU para o sumaríssimo. Que gateways usar?",
+            "explicacao_exemplo": "Para as duas ações simultâneas, usa-se o gateway PARALELO (marcado com +): ele bifurca o fluxo em caminhos que devem ser executados todos, sem condição, e mais adiante exige um gateway paralelo de junção para sincronizar. Para a escolha do rito, usa-se o gateway EXCLUSIVO (marcado com X): as condições são mutuamente excludentes, pois o processo segue por ordinário ou por sumaríssimo, nunca pelos dois. Se houvesse a possibilidade de o processo seguir por um, por outro ou por ambos conforme múltiplos critérios independentes, o correto seria o gateway INCLUSIVO (O). Escolher o inclusivo para condições excludentes é o deslize mais comum, e gera modelo semanticamente errado porque admite execução concomitante dos dois ritos."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "05-processo-de-desenvolvimento-de-software.3",
+      "titulo": "Métodos ágeis",
+      "itens": [
+        {
+          "titulo": "Scrum",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Framework ágil leve para desenvolvimento de produtos complexos, definido no Scrum Guide (edição de 2020) a partir de três pilares empíricos — transparência, inspeção e adaptação —, com três responsabilidades, cinco eventos e três artefatos.",
+            "explicacao": "RESPONSABILIDADES (o Guia de 2020 abandonou o termo \"papéis\"): Product Owner, responsável por maximizar valor e pela gestão do Product Backlog; Scrum Master, responsável pela eficácia do Scrum, atuando como líder servidor, não como gerente; e Developers, equipe AUTOGERENCIÁVEL e multifuncional. Em 2020 as três passaram a compor um único Scrum Team, sem subequipes nem hierarquia. EVENTOS: a Sprint (contêiner dos demais, duração fixa de até um mês, sem prorrogação), Sprint Planning, Daily Scrum (15 minutos, pelos Developers), Sprint Review e Sprint Retrospective. ARTEFATOS, cada um com um compromisso associado: Product Backlog (compromisso: Product Goal), Sprint Backlog (compromisso: Sprint Goal) e Incremento (compromisso: Definition of Done). Pontos cobrados: só o Product Owner pode cancelar a Sprint; o escopo pode ser renegociado durante a Sprint, mas o Sprint Goal não muda; e o Scrum não prevê o papel de gerente de projeto.",
+            "exemplo": "No meio de uma Sprint de duas semanas, o gestor da área pede a inclusão de uma funcionalidade urgente. O que o Scrum prescreve?",
+            "explicacao_exemplo": "O pedido não entra diretamente: nada é inserido no Sprint Backlog por determinação externa. O caminho correto é o item ir para o Product Backlog, onde o PRODUCT OWNER o prioriza. Durante a Sprint, o escopo pode ser esclarecido e RENEGOCIADO entre Product Owner e Developers, desde que não comprometa o SPRINT GOAL — esse é o limite. Se a urgência for tamanha que torne o Sprint Goal obsoleto, a única saída prevista é o CANCELAMENTO da Sprint, prerrogativa exclusiva do Product Owner. O que o Scrum não admite é estender a duração da Sprint para acomodar o item, nem o Scrum Master decidir pela inclusão. Alternativas que atribuem ao Scrum Master poder de priorização estão sempre erradas."
+          }
+        },
+        {
+          "titulo": "Kanban",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Método de gestão de fluxo de trabalho baseado em visualização e em limitação do trabalho em progresso, originado no Sistema Toyota de Produção e adaptado ao trabalho de conhecimento por David Anderson.",
+            "explicacao": "Suas práticas centrais: VISUALIZAR o fluxo em um quadro com colunas que representam as etapas reais do processo; LIMITAR O WIP (Work In Progress), fixando um número máximo de itens por coluna; GERENCIAR O FLUXO, medindo lead time, cycle time e throughput; TORNAR EXPLÍCITAS AS POLÍTICAS de cada etapa; IMPLEMENTAR LOOPS DE FEEDBACK; e MELHORAR COLABORATIVAMENTE. O conceito-chave é o SISTEMA PUXADO: um novo item só entra quando um slot é liberado, em oposição ao sistema empurrado, em que o trabalho é atribuído independentemente da capacidade. A LEI DE LITTLE sustenta matematicamente o limite de WIP: o tempo médio de ciclo é igual ao trabalho em progresso dividido pela vazão — ou seja, reduzir o WIP reduz proporcionalmente o tempo de entrega. Diferenças para o Scrum, muito cobradas: o Kanban não tem iterações de duração fixa, não tem papéis prescritos, admite mudança de prioridade a qualquer momento e é evolutivo, começando com o processo que já existe.",
+            "exemplo": "Uma equipe tem 20 itens em andamento e entrega em média 4 por semana. Qual o tempo médio de entrega de um item? E se o WIP cair para 8?",
+            "explicacao_exemplo": "Pela Lei de Little, tempo de ciclo igual a WIP dividido por vazão: 20 ÷ 4 = 5 semanas. Reduzindo o WIP para 8, mantida a vazão, o tempo cai para 8 ÷ 4 = 2 semanas. É a demonstração quantitativa do princípio central do Kanban: limitar o trabalho em progresso não reduz a produtividade, reduz o TEMPO DE ESPERA, porque elimina o tempo em que os itens ficam parados aguardando atenção. O erro intuitivo é supor que começar mais coisas entrega mais rápido — a Lei de Little mostra o contrário. Em prova, basta identificar as duas grandezas no enunciado e aplicar a divisão; a banca costuma dar WIP e throughput e pedir o lead time, ou dar dois deles e pedir o terceiro."
+          }
+        },
+        {
+          "titulo": "XP",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Extreme Programming, metodologia ágil criada por Kent Beck com forte ênfase em práticas técnicas de engenharia de software, não apenas em gestão.",
+            "explicacao": "Seus cinco VALORES: comunicação, simplicidade, feedback, coragem e respeito (este acrescentado na segunda edição). Suas PRÁTICAS mais cobradas: PROGRAMAÇÃO EM PAR (dois desenvolvedores, um teclado, revisão contínua); TDD (Test-Driven Development, ciclo red-green-refactor: escreve-se o teste que falha, faz-se passar com o mínimo de código e só então refatora-se); INTEGRAÇÃO CONTÍNUA; REFATORAÇÃO constante; PROPRIEDADE COLETIVA DO CÓDIGO (qualquer um pode alterar qualquer parte); DESIGN SIMPLES; RELEASES PEQUENOS E FREQUENTES; CLIENTE PRESENTE (on-site customer); RITMO SUSTENTÁVEL (semana de 40 horas, rejeitando horas extras habituais); PADRÕES DE CODIFICAÇÃO; e METÁFORA DO SISTEMA. O contraste com o Scrum é o ponto de prova: o Scrum prescreve processo e papéis mas é silente quanto a práticas técnicas; o XP prescreve práticas de engenharia. Por isso as duas abordagens são frequentemente combinadas.",
+            "exemplo": "Descreva o ciclo do TDD e por que o teste é escrito antes do código.",
+            "explicacao_exemplo": "O ciclo tem três passos, nesta ordem obrigatória. RED: escreve-se um teste automatizado para um comportamento ainda inexistente, e ele necessariamente FALHA — se passar, o teste está errado ou o comportamento já existe. GREEN: escreve-se a menor quantidade de código capaz de fazer o teste passar, sem preocupação com elegância. REFACTOR: melhora-se a estrutura do código mantendo todos os testes verdes. Escrever o teste primeiro produz três efeitos: força a especificar o comportamento esperado antes de decidir a implementação, o que esclarece o requisito; garante cobertura de testes por construção, em vez de deixá-la como tarefa posterior sempre adiada; e produz um design naturalmente testável, com baixo acoplamento. A inversão da ordem — código primeiro, teste depois — descaracteriza o TDD, e é essa inversão que a banca costuma apresentar como se fosse a prática correta."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "05-processo-de-desenvolvimento-de-software.4",
+      "titulo": "Engenharia",
+      "itens": [
+        {
+          "titulo": "Engenharia de requisitos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Disciplina que trata da descoberta, documentação, validação e manutenção dos requisitos de um sistema — ou seja, do que o software deve fazer e sob que restrições.",
+            "explicacao": "O processo tem cinco atividades: ELICITAÇÃO (levantamento junto aos stakeholders, por entrevistas, workshops, observação, prototipação, análise de documentos), ANÁLISE E NEGOCIAÇÃO (resolver conflitos e priorizar, com técnicas como MoSCoW — Must, Should, Could, Won't), ESPECIFICAÇÃO (documentar em linguagem natural estruturada, casos de uso ou histórias de usuário), VALIDAÇÃO (confirmar que os requisitos descrevem o sistema desejado) e GERENCIAMENTO (controlar mudanças e manter a RASTREABILIDADE). A classificação essencial: requisitos FUNCIONAIS descrevem o que o sistema faz; requisitos NÃO FUNCIONAIS descrevem atributos de qualidade e restrições — desempenho, segurança, usabilidade, disponibilidade, portabilidade, escalabilidade; e requisitos de DOMÍNIO derivam das regras do negócio. Características de um bom requisito: completo, consistente, não ambíguo, VERIFICÁVEL, rastreável, necessário e viável. A verificabilidade é o critério que a FCC mais explora, porque elimina requisitos vagos.",
+            "exemplo": "Classifique e critique: (a) \"O sistema deve emitir certidão de objeto e pé.\" (b) \"O sistema deve ser rápido.\" (c) \"O sistema deve responder à consulta processual em até 2 segundos para 95% das requisições.\"",
+            "explicacao_exemplo": "O item (a) é um requisito FUNCIONAL, bem formulado: descreve uma funcionalidade concreta e verificável. O item (b) é um requisito NÃO FUNCIONAL de desempenho, mas MAL FORMULADO: \"rápido\" não é verificável, pois não há critério objetivo que permita dizer se foi atendido — é exatamente o vício que a engenharia de requisitos busca eliminar. O item (c) é o mesmo requisito não funcional, agora bem especificado: traz métrica (2 segundos), condição de medição (consulta processual) e percentil (95% das requisições), tornando-se testável. A lição é que requisito não funcional sem número é opinião; em prova, a alternativa que apresenta adjetivos sem métrica é sempre a incorreta."
+          }
+        },
+        {
+          "titulo": "Engenharia de software",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Aplicação de abordagem sistemática, disciplinada e quantificável ao desenvolvimento, operação e manutenção de software, conforme a definição do IEEE. Engloba processos, métodos, ferramentas e um compromisso de qualidade.",
+            "explicacao": "Os MODELOS DE CICLO DE VIDA são o conteúdo mais cobrado: CASCATA (fases sequenciais, cada uma concluída antes da seguinte; previsível mas inflexível, adequado a requisitos estáveis); INCREMENTAL (entregas parciais sucessivas); ITERATIVO (refinamento em ciclos); ESPIRAL de Boehm (iterativo com análise de risco explícita a cada volta); PROTOTIPAÇÃO (construção de modelo descartável ou evolutivo para elicitar requisitos); RUP (Rational Unified Process, com as fases Concepção, Elaboração, Construção e Transição, dirigido por casos de uso e centrado em arquitetura); e os ÁGEIS. Complementam o tema: MANUTENÇÃO de software, nas quatro categorias corretiva, adaptativa, perfectiva e preventiva — sendo a PERFECTIVA, não a corretiva, a que consome mais esforço na prática; MÉTRICAS como pontos de função e linhas de código; e os atributos de qualidade da ISO/IEC 25010 (adequação funcional, eficiência de desempenho, compatibilidade, usabilidade, confiabilidade, segurança, manutenibilidade e portabilidade).",
+            "exemplo": "Classifique: (a) correção de um defeito que gerava cálculo errado de prazo; (b) ajuste do sistema para rodar na nova versão do PostgreSQL; (c) melhoria de desempenho de uma consulta que já funcionava; (d) refatoração para reduzir acoplamento e evitar falhas futuras.",
+            "explicacao_exemplo": "(a) é manutenção CORRETIVA: elimina defeito que causava comportamento errado. (b) é ADAPTATIVA: o software continua correto, mas o ambiente mudou — sistema operacional, SGBD, biblioteca, legislação —, exigindo ajuste. (c) é PERFECTIVA: não havia defeito; melhora-se atributo de qualidade ou funcionalidade a pedido do usuário. (d) é PREVENTIVA: antecipa problemas ainda não manifestados, melhorando a manutenibilidade. O dado contraintuitivo que a banca explora: a manutenção perfectiva responde por cerca de metade do esforço total de manutenção, muito acima da corretiva, que costuma ficar em torno de 20% — ou seja, a maior parte do custo pós-entrega não é conserto, é evolução."
+          }
+        },
+        {
+          "titulo": "Low-code e no-code",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Abordagens de desenvolvimento em que a aplicação é construída predominantemente por configuração visual em vez de codificação. LOW-CODE admite extensão por código em pontos específicos; NO-CODE pretende dispensar o código por completo, dirigindo-se ao usuário de negócio.",
+            "explicacao": "Os elementos típicas dessas plataformas são: modelagem visual de dados, construtor de interfaces por arrastar e soltar, desenhista de fluxos de trabalho, conectores prontos para APIs e bancos, e implantação automatizada. Os BENEFÍCIOS alegados: redução do tempo de entrega, aproveitamento de \"desenvolvedores cidadãos\" (citizen developers) e padronização. Os RISCOS, que a prova cobra com igual frequência: VENDOR LOCK-IN, pois a aplicação fica presa ao fornecedor; limites de customização e de desempenho em cenários complexos; dificuldade de versionamento e de testes automatizados; e, principalmente, SHADOW IT e problemas de governança, quando áreas de negócio criam aplicações críticas fora do controle da TI, com riscos de segurança e de conformidade com a LGPD. No setor público, há ainda a questão da dependência tecnológica e da transparência algorítmica. A conclusão esperada é que low-code e no-code complementam, mas não substituem, o desenvolvimento tradicional em sistemas críticos.",
+            "exemplo": "Uma unidade do Tribunal cria, em plataforma no-code, um formulário que coleta dados pessoais de partes e os armazena na nuvem do fornecedor, sem participação da área de TI. Quais os problemas?",
+            "explicacao_exemplo": "São pelo menos quatro, e todos derivam da ausência de governança. Primeiro, SHADOW IT: existe um sistema institucional fora do inventário e do controle da TI, sem gestão de acesso, backup ou continuidade. Segundo, LGPD: há tratamento de dados pessoais sem base legal avaliada, sem registro de operações, sem definição de operador e sem avaliação de transferência internacional caso o provedor hospede fora do país. Terceiro, SEGURANÇA: não houve análise de requisitos de segurança, criptografia nem controle de acesso, contrariando a ENSEC-PJ. Quarto, LOCK-IN e continuidade: os dados ficam em formato e ambiente do fornecedor, sem garantia de portabilidade. A resposta esperada não é proibir no-code, e sim submetê-lo à governança de TIC — catálogo de plataformas homologadas, classificação da informação e aprovação prévia para dados pessoais."
+          }
+        },
+        {
+          "titulo": "Assistentes de IA no desenvolvimento",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Uso de modelos de linguagem e ferramentas de IA generativa para apoiar atividades de engenharia de software: completar e gerar código, explicar trechos, escrever testes, revisar alterações, documentar e auxiliar na depuração.",
+            "explicacao": "Tema novo no edital, e a abordagem esperada é equilibrada. GANHOS: aceleração de tarefas repetitivas, geração de testes e de documentação, apoio à leitura de código legado e redução da curva de aprendizado em linguagens desconhecidas. RISCOS que a banca cobra: ALUCINAÇÃO, com geração de código sintaticamente válido mas semanticamente errado ou de APIs inexistentes; introdução de VULNERABILIDADES, já que o modelo reproduz padrões inseguros presentes nos dados de treino; questões de LICENCIAMENTO e propriedade intelectual do código sugerido; VAZAMENTO DE DADOS, quando trechos de código proprietário ou dados sensíveis são enviados a serviços externos — ponto crítico no Judiciário, por envolver dados processuais e pessoais; e erosão da competência da equipe por dependência excessiva. A consequência prática é que o código gerado por IA permanece sujeito às mesmas exigências de revisão, teste e análise estática aplicáveis ao código humano, e a responsabilidade pelo resultado continua sendo do desenvolvedor.",
+            "exemplo": "Um analista usa um assistente de IA hospedado na nuvem para depurar uma rotina, colando nela um trecho que contém dados de partes de um processo sob segredo de justiça. Que normas isso contraria?",
+            "explicacao_exemplo": "Contraria, no mínimo, três camadas normativas. A LGPD, pela comunicação de dados pessoais — possivelmente sensíveis — a terceiro sem base legal, sem avaliação de risco e, em geral, com transferência internacional não amparada. A ENSEC-PJ (Resolução CNJ nº 396/2021) e a política de segurança da informação do órgão, pela exposição de informação classificada a serviço externo não homologado. E o próprio segredo de justiça, com possível repercussão funcional. A conduta tecnicamente correta é anonimizar ou sintetizar os dados antes de qualquer consulta, e usar apenas ferramentas homologadas pelo órgão, preferencialmente em ambiente controlado. A lição que a prova busca é que a vedação não recai sobre a ferramenta, e sim sobre o DADO que se envia a ela."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

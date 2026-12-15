@@ -1,0 +1,154 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "08-banco-de-dados",
+  "area": "Conhecimentos Específicos",
+  "disciplina": "Banco de Dados",
+  "peso": 2,
+  "prioridade": "media",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "08-banco-de-dados.1",
+      "titulo": "Modelagem",
+      "itens": [
+        {
+          "titulo": "Modelo entidade-relacionamento",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Modelo conceitual de dados, proposto por Peter Chen, que representa a realidade por meio de ENTIDADES (objetos sobre os quais se guardam dados), ATRIBUTOS (suas características) e RELACIONAMENTOS (associações entre entidades).",
+            "explicacao": "Os elementos e suas notações: entidade (retângulo), relacionamento (losango), atributo (elipse), atributo-chave (sublinhado), atributo multivalorado (elipse dupla), atributo derivado (elipse tracejada) e atributo composto (elipses ligadas). CARDINALIDADE expressa quantas ocorrências de uma entidade se associam a outra: 1:1, 1:N e N:M. A regra de conversão para o modelo relacional é cobrada com frequência: em 1:1, a chave estrangeira vai para qualquer um dos lados, preferencialmente o de participação obrigatória; em 1:N, a chave estrangeira fica SEMPRE no lado N; em N:M, cria-se obrigatoriamente uma TABELA ASSOCIATIVA, com as chaves de ambos os lados. Há ainda ENTIDADE FRACA, que depende de outra para existir e tem chave parcial, representada por retângulo duplo; GENERALIZAÇÃO/ESPECIALIZAÇÃO no modelo estendido; e a distinção entre modelo CONCEITUAL (independente de tecnologia), LÓGICO (já relacional, com tabelas e chaves) e FÍSICO (tipos, índices, tablespaces).",
+            "exemplo": "Um processo pode ter vários advogados e um advogado pode atuar em vários processos. Como isso vira tabelas?",
+            "explicacao_exemplo": "O relacionamento é N:M, e nenhuma das duas tabelas pode hospedar a chave estrangeira — colocá-la em `processo` limitaria a um advogado por processo, e em `advogado`, a um processo por advogado. A solução obrigatória é criar uma TABELA ASSOCIATIVA, por exemplo `processo_advogado`, contendo `id_processo` e `id_advogado` como chaves estrangeiras, cuja combinação forma a chave primária composta. Essa tabela também é o lugar natural para atributos DO RELACIONAMENTO, como a data de constituição ou o tipo de procuração — informações que não pertencem nem ao processo nem ao advogado isoladamente. A questão típica da FCC descreve um cenário N:M e oferece como distrator a inclusão de chave estrangeira em uma das tabelas originais."
+          }
+        },
+        {
+          "titulo": "Normalização",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Processo de decomposição de tabelas para eliminar redundância e anomalias de inserção, atualização e exclusão, por meio da aplicação sucessiva de FORMAS NORMAIS.",
+            "explicacao": "As formas normais cobradas: 1FN — todos os atributos são ATÔMICOS, sem grupos repetitivos nem campos multivalorados. 2FN — está na 1FN e não há DEPENDÊNCIA PARCIAL, isto é, nenhum atributo não-chave depende de apenas parte de uma chave primária composta (só é relevante quando a chave é composta). 3FN — está na 2FN e não há DEPENDÊNCIA TRANSITIVA, ou seja, nenhum atributo não-chave depende de outro atributo não-chave. BCFN (Boyce-Codd) — versão mais estrita da 3FN, exigindo que todo determinante seja chave candidata. 4FN trata de dependências multivaloradas e 5FN de dependências de junção. O macete clássico para a 3FN: todo atributo não-chave deve depender \"da chave, de toda a chave e de nada mais que a chave\". A contrapartida prática, também cobrada, é a DESNORMALIZAÇÃO: em cenários de leitura intensiva, admite-se redundância controlada para reduzir junções, trocando integridade por desempenho — decisão de projeto, não erro.",
+            "exemplo": "Tabela: ITEM_PEDIDO(num_pedido, cod_produto, qtd, nome_produto, nome_cliente). A chave primária é (num_pedido, cod_produto). Em que forma normal está e por quê?",
+            "explicacao_exemplo": "Está apenas na 1FN. Viola a 2FN por DEPENDÊNCIA PARCIAL em dois pontos: `nome_produto` depende somente de `cod_produto`, e `nome_cliente` depende somente de `num_pedido` — ambos dependem de PARTE da chave composta, não dela inteira. A correção é decompor: `ITEM_PEDIDO(num_pedido, cod_produto, qtd)`, `PRODUTO(cod_produto, nome_produto)` e `PEDIDO(num_pedido, cod_cliente)` com `CLIENTE(cod_cliente, nome_cliente)`. As anomalias que isso elimina são concretas: sem a decomposição, renomear um produto exigiria atualizar todas as linhas em que ele aparece (anomalia de atualização), e não seria possível cadastrar um produto que ainda não foi pedido (anomalia de inserção). Repare que a questão da dependência TRANSITIVA, própria da 3FN, nem chega a ser alcançada aqui."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "08-banco-de-dados.2",
+      "titulo": "SQL",
+      "itens": [
+        {
+          "titulo": "DML",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Data Manipulation Language, o subconjunto do SQL destinado a manipular os DADOS armazenados: `SELECT`, `INSERT`, `UPDATE`, `DELETE` (e, em alguns SGBDs, `MERGE`).",
+            "explicacao": "A ordem LÓGICA de avaliação do `SELECT` é mais importante que a ordem escrita, e explica quase todas as questões: FROM e JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT. Daí duas regras decisivas: o `WHERE` filtra LINHAS e não pode usar funções de agregação; o `HAVING` filtra GRUPOS e é avaliado depois do `GROUP BY`; e o apelido definido no `SELECT` não está disponível no `WHERE`, mas está no `ORDER BY`. JUNÇÕES: `INNER JOIN` retorna só as correspondências; `LEFT JOIN` preserva todas as linhas da tabela à esquerda, preenchendo com `NULL` as ausentes; `RIGHT` faz o inverso; `FULL` preserva ambos; `CROSS` produz o produto cartesiano. Tratamento de NULL é tema fixo: `NULL` não é igual a nada, nem a si mesmo, de modo que se testa com `IS NULL`; e funções de agregação IGNORAM nulos, exceto `COUNT(*)`, que conta linhas. Funções agregadas: `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`.",
+            "exemplo": "SELECT vara, COUNT(*) AS total\nFROM processo\nWHERE ano = 2026\nGROUP BY vara\nHAVING COUNT(*) > 100\nORDER BY total DESC;",
+            "explicacao_exemplo": "A consulta percorre a ordem lógica inteira. Primeiro o `WHERE` descarta linhas de outros anos — note que esse filtro NÃO poderia estar no `HAVING` sem perda de eficiência, pois agruparia dados que seriam descartados depois. Em seguida o `GROUP BY` agrupa por vara, o `HAVING` elimina os grupos com 100 processos ou menos (e aqui o filtro só pode estar no `HAVING`, porque depende de uma agregação) e o `ORDER BY` ordena. Repare que `total`, apelido criado no `SELECT`, pode ser usado no `ORDER BY` porque este é avaliado depois, mas não poderia aparecer no `WHERE`. A troca de `WHERE` por `HAVING` e vice-versa é o erro que a FCC mais planta nesse tópico."
+          }
+        },
+        {
+          "titulo": "DDL",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Data Definition Language, o subconjunto do SQL que define e altera a ESTRUTURA dos objetos do banco: `CREATE`, `ALTER`, `DROP`, `TRUNCATE` e `RENAME`.",
+            "explicacao": "As RESTRIÇÕES (constraints) são o conteúdo central: `PRIMARY KEY` (única e não nula, uma por tabela), `FOREIGN KEY` (integridade referencial, com ações `ON DELETE`/`ON UPDATE` nas variantes `CASCADE`, `SET NULL`, `RESTRICT`, `NO ACTION`), `UNIQUE` (admite nulos, ao contrário da chave primária), `NOT NULL`, `CHECK` e `DEFAULT`. A comparação mais cobrada é `DROP` × `TRUNCATE` × `DELETE`: `DROP` é DDL e remove a estrutura inteira; `TRUNCATE` é DDL e esvazia a tabela rapidamente, sem registrar linha a linha no log, sem disparar gatilhos de linha e, em regra, sem possibilidade de `ROLLBACK` em vários SGBDs — embora no PostgreSQL ele seja transacional; `DELETE` é DML, aceita `WHERE`, registra cada linha, dispara gatilhos e pode ser revertido. Outro ponto: comandos DDL provocam COMMIT IMPLÍCITO no Oracle e no MySQL, encerrando a transação em curso — comportamento que no PostgreSQL não ocorre, pois lá o DDL é transacional.",
+            "exemplo": "CREATE TABLE movimentacao (\n    id BIGSERIAL PRIMARY KEY,\n    id_processo BIGINT NOT NULL,\n    descricao VARCHAR(255) NOT NULL,\n    data_hora TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\n    CONSTRAINT fk_mov_processo FOREIGN KEY (id_processo)\n        REFERENCES processo (id) ON DELETE CASCADE\n);",
+            "explicacao_exemplo": "A tabela materializa a COMPOSIÇÃO modelada no item sobre o modelo entidade-relacionamento: a movimentação não existe sem o processo. Isso aparece em dois pontos. O `NOT NULL` em `id_processo` impede movimentação órfã desde a criação. E o `ON DELETE CASCADE` faz com que a exclusão de um processo remova automaticamente suas movimentações, em vez de bloquear a operação — que é o que faria `RESTRICT`, ou deixar referências apontando para o nada, que é o que faria `SET NULL` (aqui impossível, aliás, por conta do `NOT NULL`). A escolha da ação referencial é, portanto, a tradução direta da regra de negócio, e a FCC costuma pedir exatamente qual ação corresponde a um cenário descrito em palavras."
+          }
+        },
+        {
+          "titulo": "DCL",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Data Control Language, o subconjunto do SQL que controla o ACESSO aos objetos do banco: `GRANT` (concede privilégios) e `REVOKE` (retira privilégios). Em algumas classificações inclui-se também `DENY`, presente no SQL Server.",
+            "explicacao": "Privilégios podem ser de OBJETO (`SELECT`, `INSERT`, `UPDATE`, `DELETE`, `REFERENCES`, `EXECUTE` sobre tabelas, visões e rotinas) ou de SISTEMA (`CREATE TABLE`, `CREATE SESSION`). Concedem-se a usuários ou a PAPÉIS (`ROLE`), e a prática recomendada é conceder a papéis e atribuir papéis a usuários — que é precisamente o modelo RBAC cobrado no tópico de segurança da informação. A cláusula `WITH GRANT OPTION` permite que quem recebeu repasse o privilégio adiante, e o `REVOKE` com `CASCADE` remove também os repasses. Princípios que a prova cobra: MENOR PRIVILÉGIO, concedendo apenas o necessário; segregação de funções; e uso de VISÕES como mecanismo de controle de acesso em nível de coluna e de linha. É importante não confundir as categorias: `COMMIT`, `ROLLBACK` e `SAVEPOINT` são TCL (Transaction Control Language), não DCL — troca que a banca faz com frequência.",
+            "exemplo": "CREATE ROLE consulta_processual;\nGRANT SELECT ON processo, movimentacao TO consulta_processual;\nGRANT consulta_processual TO usuario_atendimento;\nREVOKE INSERT, UPDATE, DELETE ON processo FROM usuario_atendimento;",
+            "explicacao_exemplo": "A sequência implementa o princípio do MENOR PRIVILÉGIO por papéis. Em vez de conceder permissões diretamente a cada usuário do atendimento — o que exigiria repetir e manter dezenas de concessões —, cria-se um papel que reúne exatamente o que a função precisa: apenas leitura das duas tabelas. O usuário recebe o papel, e qualquer ajuste futuro é feito em um só lugar. O `REVOKE` final remove explicitamente os privilégios de escrita, garantindo que o atendimento consulte mas não altere dados processuais. Repare que `GRANT` e `REVOKE` são DCL; se o enunciado pedisse para desfazer uma alteração de dados, a resposta seria `ROLLBACK`, que é TCL — distinção que costuma aparecer como alternativa."
+          }
+        },
+        {
+          "titulo": "Gerência de transações",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Controle de unidades lógicas de trabalho que devem ser executadas por inteiro ou não ser executadas, garantindo consistência mesmo diante de falhas e de acesso concorrente.",
+            "explicacao": "As propriedades ACID: ATOMICIDADE (tudo ou nada), CONSISTÊNCIA (a transação leva o banco de um estado válido a outro), ISOLAMENTO (transações concorrentes não interferem indevidamente) e DURABILIDADE (o efeito do commit sobrevive a falhas). Comandos TCL: `BEGIN`/`START TRANSACTION`, `COMMIT`, `ROLLBACK` e `SAVEPOINT`. Os PROBLEMAS de concorrência, que definem os níveis de isolamento: LEITURA SUJA (ler dado não confirmado), LEITURA NÃO REPETÍVEL (reler a mesma linha e obter valor diferente), LEITURA FANTASMA (reexecutar a consulta e encontrar linhas novas) e atualização perdida. Os NÍVEIS DE ISOLAMENTO do padrão SQL, do mais permissivo ao mais restritivo: READ UNCOMMITTED (admite leitura suja), READ COMMITTED (evita leitura suja — é o padrão do PostgreSQL e do Oracle), REPEATABLE READ (evita também leitura não repetível — padrão do MySQL/InnoDB) e SERIALIZABLE (evita todos). Quanto maior o isolamento, menor a concorrência. Mecanismos: bloqueios (locks) e MVCC, adotado pelo PostgreSQL e pelo Oracle, em que leitores não bloqueiam escritores nem o contrário.",
+            "exemplo": "A transação A lê o saldo (100), a transação B lê o mesmo saldo (100), A grava 150 e confirma, B grava 120 e confirma. Qual o problema e como evitá-lo?",
+            "explicacao_exemplo": "O problema é a ATUALIZAÇÃO PERDIDA: a gravação de A foi sobrescrita por B, que decidiu com base em um valor já desatualizado, e o resultado final (120) não reflete nenhuma execução sequencial válida das duas transações. Note que não houve leitura suja, pois ambas leram dado confirmado. As soluções são duas. No CONTROLE PESSIMISTA, A bloqueia a linha ao lê-la (`SELECT ... FOR UPDATE`), e B fica em espera até o commit de A, relendo o valor correto. No CONTROLE OTIMISTA, mantém-se uma coluna de versão: B tenta gravar condicionando à versão que leu, a condição falha porque A já a incrementou, e B é obrigada a refazer o cálculo. Elevar o isolamento para SERIALIZABLE também resolve, ao custo de concorrência."
+          }
+        },
+        {
+          "titulo": "PL/SQL",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Procedural Language/SQL, a extensão procedural do SQL criada pela Oracle, que acrescenta variáveis, estruturas de controle, cursores, tratamento de exceções e modularização. No PostgreSQL, a linguagem equivalente é o PL/pgSQL.",
+            "explicacao": "A estrutura de um bloco é fixa: seção `DECLARE` (opcional, para variáveis e cursores), `BEGIN` (corpo), `EXCEPTION` (opcional, para tratamento) e `END`. Objetos nomeados: PROCEDURES (não retornam valor), FUNCTIONS (retornam), PACKAGES (agrupam, com especificação e corpo — recurso do Oracle), TRIGGERS (disparados por eventos DML ou DDL, nas variantes BEFORE/AFTER e FOR EACH ROW/STATEMENT) e CURSORES (explícitos, com `OPEN`, `FETCH`, `CLOSE`, ou implícitos). Tipos de ancoragem muito cobrados: `%TYPE`, que herda o tipo de uma coluna, e `%ROWTYPE`, que herda a estrutura inteira de uma linha — ambos tornam o código resistente a mudanças de esquema. Exceções predefinidas: `NO_DATA_FOUND` (`SELECT INTO` sem retorno) e `TOO_MANY_ROWS` (mais de uma linha). Atenção a dois pontos de prova: `SELECT INTO` que não encontra linha LANÇA exceção, em vez de devolver nulo; e gatilhos `BEFORE` podem alterar `:NEW`, enquanto `AFTER` não.",
+            "exemplo": "CREATE OR REPLACE FUNCTION total_processos(p_vara VARCHAR2)\nRETURN NUMBER IS\n    v_total NUMBER;\nBEGIN\n    SELECT COUNT(*) INTO v_total FROM processo WHERE vara = p_vara;\n    RETURN v_total;\nEXCEPTION\n    WHEN NO_DATA_FOUND THEN\n        RETURN 0;\nEND;",
+            "explicacao_exemplo": "A função ilustra a anatomia do bloco: declaração de `v_total` entre o `IS` e o `BEGIN`, corpo com `SELECT INTO` e seção `EXCEPTION`. O detalhe técnico que a prova explora é que, neste caso específico, o `NO_DATA_FOUND` NUNCA será disparado: `COUNT(*)` sempre retorna uma linha, com valor zero quando não há correspondência, de modo que o tratador é inútil aqui. Ele seria necessário se a consulta fosse, por exemplo, `SELECT numero INTO v_num FROM processo WHERE id = p_id`, que de fato lança exceção quando o identificador não existe. Essa é a armadilha: em PL/SQL, `SELECT INTO` sem retorno gera exceção em vez de nulo, mas funções de agregação sem `GROUP BY` sempre retornam linha."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "08-banco-de-dados.3",
+      "titulo": "SGBDs",
+      "itens": [
+        {
+          "titulo": "PostgreSQL 15, 16, 17 e 18",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Sistema gerenciador de banco de dados objeto-relacional de código aberto, licença permissiva, com forte aderência ao padrão SQL. É o SGBD adotado pela PDPJ-Br e pelo PJe, o que torna este item central no edital.",
+            "explicacao": "Arquitetura: processo por conexão, com o postmaster aceitando conexões e despachando backends — razão pela qual o POOL DE CONEXÕES (PgBouncer) é praticamente obrigatório em aplicações web. Concorrência por MVCC, em que cada transação enxerga um instantâneo consistente e as versões antigas (tuplas mortas) precisam ser removidas pelo VACUUM; sem isso ocorre inchaço (bloat) e, no limite, o risco de wraparound do contador de transações. WAL (Write-Ahead Logging) sustenta durabilidade, recuperação a um ponto no tempo (PITR) e REPLICAÇÃO, nas modalidades física (streaming) e LÓGICA (por publicação e assinatura). Índices: B-tree (padrão), Hash, GIN (para JSONB e busca textual), GiST, SP-GiST, BRIN (para grandes tabelas ordenadas) e índices parciais e por expressão. Recursos diferenciais: tipos JSON e JSONB, arrays, tipos de intervalo, herança de tabelas, particionamento declarativo, extensões (PostGIS, pg_stat_statements) e CTEs com recursão. Entre as versões, os marcos cobrados são o `MERGE` no 15, a replicação lógica a partir de servidor standby no 16 e os ganhos de desempenho do VACUUM no 17.",
+            "exemplo": "Por que uma tabela que recebe muitos UPDATEs pode crescer de tamanho mesmo sem aumentar o número de linhas?",
+            "explicacao_exemplo": "Por causa do MVCC. No PostgreSQL, um `UPDATE` não altera a linha no lugar: ele cria uma NOVA versão da tupla e marca a anterior como morta, para que transações mais antigas continuem enxergando o instantâneo que lhes cabe. As tuplas mortas permanecem ocupando espaço no arquivo até que o VACUUM as recicle, tornando o espaço reutilizável, ou que o `VACUUM FULL` reescreva a tabela devolvendo espaço ao sistema operacional — este último com bloqueio exclusivo, inviável em produção. Daí o fenômeno do BLOAT: a tabela cresce porque acumula versões obsoletas. O corolário prático é que o autovacuum precisa estar bem ajustado em tabelas de alta rotatividade, como as de movimentação processual, e que transações longas e abertas impedem a limpeza, pois mantêm versões antigas visíveis."
+          }
+        },
+        {
+          "titulo": "Migração e compatibilidade com PostgreSQL 14",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de cuidados para atualizar instâncias da versão 14 para as versões suportadas, e para manter aplicações legadas funcionando em ambientes que ainda operam na 14.",
+            "explicacao": "O PostgreSQL adota versionamento em que o primeiro número indica a versão MAIOR; atualizações menores (14.1 para 14.12) são compatíveis em formato de dados e exigem apenas reinício, enquanto a mudança de versão maior altera o formato interno e exige procedimento. Os três caminhos: DUMP E RESTORE com `pg_dump`/`pg_restore`, simples e seguro, porém com janela de indisponibilidade proporcional ao volume; `PG_UPGRADE`, que converte o catálogo no lugar e, com a opção `--link`, reduz drasticamente o tempo de parada; e REPLICAÇÃO LÓGICA, que permite migração com indisponibilidade mínima, sincronizando a nova versão em paralelo e fazendo apenas a virada final. Cuidados obrigatórios: rodar `ANALYZE` após a atualização, pois `pg_upgrade` não transfere as estatísticas do planejador; verificar extensões e seus binários nas duas versões; e revisar mudanças de comportamento que quebram compatibilidade — a mais citada é a remoção, na versão 14, das conversões implícitas que já vinham sendo restringidas, e a alteração do comportamento de `SEARCH_PATH` em funções, ponto de segurança.",
+            "exemplo": "Um tribunal precisa atualizar um banco de 2 TB da versão 14 para a 17 com janela de parada inferior a 30 minutos. Que estratégia usar?",
+            "explicacao_exemplo": "O `pg_dump`/`pg_restore` está descartado: exportar e importar 2 TB levaria muitas horas. O `pg_upgrade --link` é viável e costuma concluir em minutos, pois cria ligações físicas (hard links) em vez de copiar arquivos — mas tem duas contrapartidas: exige que as instâncias estejam no mesmo sistema de arquivos e, como os arquivos passam a ser compartilhados, o retorno à versão anterior deixa de ser possível depois que a nova instância inicia, obrigando a um backup íntegro antes. A alternativa mais segura é a REPLICAÇÃO LÓGICA: sobe-se a instância 17 em paralelo, replica-se a carga enquanto a 14 segue em produção e, sincronizadas as duas, a parada se resume a redirecionar a aplicação — minutos, com rollback trivial. Em ambos os casos, executar `ANALYZE` logo após a virada é obrigatório, sob pena de planos de execução ruins."
+          }
+        },
+        {
+          "titulo": "Oracle 19c",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Versão de suporte estendido de longo prazo do banco de dados da Oracle, pertencente à família 12.2 e correspondente ao release final da linha 12c. É o SGBD proprietário mais presente em sistemas legados do Judiciário.",
+            "explicacao": "Arquitetura: instância formada por área de memória compartilhada SGA (buffer cache, shared pool, redo log buffer) e processos de segundo plano — DBWn (grava blocos), LGWR (grava redo), CKPT (checkpoint), SMON e PMON (recuperação e limpeza), ARCn (arquivamento). Estrutura lógica: tablespace, segmento, extensão e bloco. A arquitetura MULTITENANT é o conceito mais cobrado: um CDB (container database) hospeda múltiplos PDBs (pluggable databases), que podem ser desconectados e reconectados entre contêineres — e, no 19c, o modo não-CDB está depreciado. Recursos: undo tablespace e consistência de leitura, flashback, RAC para alta disponibilidade, Data Guard para contingência, AWR e ASH para diagnóstico de desempenho. Diferenças de dialeto SQL em relação ao PostgreSQL, úteis em questões comparativas: `DUAL` como tabela fictícia, `NVL` no lugar de `COALESCE`, `ROWNUM` e `ROWID`, `CONNECT BY` para hierarquias, `VARCHAR2`, sequências com `NEXTVAL`, e tratamento de string vazia como `NULL`.",
+            "exemplo": "No Oracle, a consulta `SELECT * FROM processo WHERE descricao = ''` retorna o quê?",
+            "explicacao_exemplo": "Retorna NENHUMA linha, mesmo que existam registros com descrição vazia. O Oracle trata a string vazia como `NULL`, e qualquer comparação com `NULL` usando `=` resulta em desconhecido, nunca em verdadeiro — por isso a cláusula nunca é satisfeita. Para localizar esses registros é preciso escrever `WHERE descricao IS NULL`. Essa é uma das diferenças mais relevantes em relação ao PostgreSQL e ao padrão SQL, onde string vazia e `NULL` são valores DISTINTOS e a consulta original funcionaria normalmente. A consequência prática aparece em migração: código portado de PostgreSQL para Oracle, ou o inverso, pode mudar de comportamento silenciosamente nesse ponto — e é exatamente esse tipo de armadilha que a FCC usa em questões comparativas entre SGBDs."
+          }
+        },
+        {
+          "titulo": "H2 Database",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Banco de dados relacional escrito em Java, leve, que pode operar em memória, embutido na aplicação ou em modo servidor. É amplamente usado em testes automatizados e consta expressamente da arquitetura da PDPJ-Br.",
+            "explicacao": "Características: distribuição em um único JAR, sem instalação; três modos de operação — EMBUTIDO (na mesma JVM da aplicação, arquivo local), SERVIDOR (acesso remoto por TCP) e EM MEMÓRIA (banco volátil, destruído ao encerrar a JVM); console web próprio; e MODOS DE COMPATIBILIDADE que emulam dialetos de PostgreSQL, Oracle, MySQL e outros, acionados pela URL de conexão. É justamente por isso que ele aparece no edital junto com o PostgreSQL: nos projetos da PDPJ-Br, o H2 em memória com `MODE=PostgreSQL` permite rodar testes de integração sem subir um banco real, enquanto a produção usa PostgreSQL. O ponto crítico, e que a prova pode explorar, é que a emulação NÃO é perfeita: recursos específicos do PostgreSQL — tipos JSONB avançados, funções de janela menos comuns, extensões, comportamento de bloqueio — podem divergir, de modo que um teste verde no H2 não garante funcionamento em produção. A recomendação atual é usar contêineres com o banco real (Testcontainers) para testes de integração de maior fidelidade.",
+            "exemplo": "jdbc:h2:mem:testdb;MODE=PostgreSQL;DB_CLOSE_DELAY=-1",
+            "explicacao_exemplo": "A URL reúne três decisões. `mem:testdb` cria o banco EM MEMÓRIA, ideal para testes porque parte limpo a cada execução e dispensa limpeza de dados. `MODE=PostgreSQL` liga a emulação do dialeto, para que o mesmo SQL escrito para produção seja aceito nos testes. E `DB_CLOSE_DELAY=-1` impede que o banco seja destruído quando a última conexão se fecha — sem esse parâmetro, o H2 em memória some entre uma conexão e outra, e o teste falha com \"tabela não encontrada\", que é a dúvida mais comum de quem usa a ferramenta. Vale reter a ressalva: essa configuração acelera o ciclo de testes, mas não substitui a validação contra o PostgreSQL real, porque a emulação cobre o dialeto, não a semântica completa do SGBD."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

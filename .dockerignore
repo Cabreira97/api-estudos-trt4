@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.git/
+.env
+progresso.json
+*.json.bak
+*.json.tmp

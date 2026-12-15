@@ -1,0 +1,114 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "12-devops-e-devsecops",
+  "area": "Conhecimentos Específicos",
+  "disciplina": "DevOps e DevSecOps",
+  "peso": 2,
+  "prioridade": "baixa",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "12-devops-e-devsecops.1",
+      "titulo": "Ferramentas",
+      "itens": [
+        {
+          "titulo": "Jenkins",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Servidor de automação de código aberto, escrito em Java, usado para integração e entrega contínuas. Executa pipelines que compilam, testam e implantam software, com arquitetura extensível por plugins.",
+            "explicacao": "Conceitos cobrados: JOB ou projeto como unidade de trabalho; PIPELINE definido como código em um `Jenkinsfile` versionado junto com a aplicação, nas sintaxes DECLARATIVA (estruturada, com blocos `pipeline`, `agent`, `stages`, `stage`, `steps`, `post`) e SCRIPTED (Groovy, mais flexível); ESTÁGIOS e passos; AGENTES (antigos escravos) executando em máquinas distintas ou em contêineres, com o controlador apenas coordenando; GATILHOS por webhook, por agendamento (`cron`) ou por sondagem do repositório; ARTEFATOS arquivados e publicação de resultados de teste; CREDENCIAIS gerenciadas pelo plugin próprio, nunca em texto no Jenkinsfile. Pontos de segurança, que ligam o item ao DevSecOps: o Jenkins executa código arbitrário, e por isso exige controle rígido de acesso, isolamento dos agentes e atualização de plugins, que são a principal origem de vulnerabilidades. Comparado a GitLab CI e GitHub Actions, sua vantagem é a flexibilidade e o legado instalado; a desvantagem é a manutenção da própria infraestrutura.",
+            "exemplo": "pipeline {\n  agent any\n  stages {\n    stage('Build')  { steps { sh 'mvn -B clean package' } }\n    stage('Test')   { steps { sh 'mvn test' } }\n    stage('Scan')   { steps { sh 'mvn dependency-check:check' } }\n    stage('Deploy') { when { branch 'main' }\n                      steps { sh './deploy.sh' } }\n  }\n  post { always { junit '**/target/surefire-reports/*.xml' } }\n}",
+            "explicacao_exemplo": "O pipeline exibe a estrutura declarativa completa e três decisões relevantes. O estágio `Scan` executa análise de dependências vulneráveis ANTES da implantação — é a materialização do DevSecOps, com o controle de segurança embutido no fluxo em vez de ser uma verificação posterior. A condição `when { branch 'main' }` restringe a implantação ao ramo principal, impedindo que um ramo de funcionalidade vá a produção por engano. E o bloco `post { always { ... } }` publica os relatórios de teste INDEPENDENTEMENTE do resultado dos estágios, inclusive quando a compilação falha — se essa publicação estivesse dentro de `stage('Test')`, uma falha interromperia o pipeline e os relatórios se perderiam justamente quando são mais necessários."
+          }
+        },
+        {
+          "titulo": "Maven",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Ferramenta de automação de compilação e gerenciamento de dependências para projetos Java, baseada no princípio de CONVENÇÃO SOBRE CONFIGURAÇÃO e em um arquivo descritor chamado POM (Project Object Model).",
+            "explicacao": "Elementos cobrados: o `pom.xml`, com as COORDENADAS que identificam univocamente um artefato — `groupId`, `artifactId`, `version`, mais `packaging` e `classifier`; o CICLO DE VIDA padrão (default), cujas fases principais, em ordem, são `validate`, `compile`, `test`, `package`, `verify`, `install` e `deploy` — e executar uma fase executa TODAS as anteriores; além dele, os ciclos `clean` e `site`. ESCOPOS de dependência: `compile` (padrão, disponível em tudo), `provided` (fornecido pelo contêiner em tempo de execução, como a API de Servlet), `runtime` (não necessário na compilação, como o driver JDBC), `test` (somente testes, como JUnit) e `system`. Conceitos adicionais: dependências TRANSITIVAS e a regra da \"definição mais próxima\" para resolver conflitos de versão; `dependencyManagement` para centralizar versões; POM PAI e módulos para projetos multimódulo; repositórios local (`.m2`), central e corporativo (Nexus, Artifactory); e perfis (`profiles`) para variar a configuração por ambiente.",
+            "exemplo": "Por que `mvn package` executa os testes, e o que significa o escopo `provided` para a dependência da API de Servlet?",
+            "explicacao_exemplo": "`mvn package` executa os testes porque as fases do ciclo de vida são CUMULATIVAS: ao invocar `package`, o Maven executa todas as fases anteriores na ordem — `validate`, `compile`, `test` — e só então empacota. Se um teste falhar, o empacotamento não ocorre, o que é o comportamento desejado em integração contínua; pular os testes exigiria `-DskipTests`, prática a ser evitada no pipeline. Quanto ao escopo `provided`, ele indica que a dependência é necessária para COMPILAR mas será fornecida em tempo de execução pelo ambiente — o contêiner de servlets, no caso do Tomcat ou do WildFly. A consequência é que o JAR da API NÃO é incluído no WAR gerado, evitando o conflito de duas versões da mesma classe no carregador de classes, que causa erros do tipo `NoClassDefFoundError` ou `LinkageError`."
+          }
+        },
+        {
+          "titulo": "CircleCI",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Plataforma de integração e entrega contínuas oferecida como serviço na nuvem, com opção auto-hospedada, que executa pipelines definidos em um arquivo YAML versionado no repositório.",
+            "explicacao": "Configuração em `.circleci/config.yml`, com os conceitos: JOBS (unidades de trabalho, cada uma executada em um EXECUTOR — contêiner Docker, máquina virtual Linux, macOS ou Windows); STEPS (comandos dentro de um job); WORKFLOWS, que orquestram jobs, definindo execução em paralelo, dependências por `requires`, filtros por ramo ou tag e portões de APROVAÇÃO MANUAL; ORBS, pacotes reutilizáveis de configuração; CACHING de dependências por chave, para acelerar execuções; e WORKSPACES, para passar artefatos entre jobs do mesmo workflow — distintos do cache, que serve a execuções diferentes. Conceitos de CI/CD que a prova cobra em torno disso: INTEGRAÇÃO CONTÍNUA é integrar e validar automaticamente a cada commit; ENTREGA CONTÍNUA (continuous delivery) mantém o artefato sempre pronto para ir a produção, com a liberação dependendo de aprovação humana; IMPLANTAÇÃO CONTÍNUA (continuous deployment) dispensa essa aprovação e publica automaticamente.",
+            "exemplo": "Diferencie continuous delivery de continuous deployment e diga qual se aplica a um tribunal que exige homologação formal antes de publicar em produção.",
+            "explicacao_exemplo": "Em CONTINUOUS DELIVERY, todo commit aprovado gera um artefato validado e pronto para produção, mas a publicação depende de uma decisão HUMANA — um botão de aprovação no workflow. Em CONTINUOUS DEPLOYMENT, essa etapa não existe: passando nos testes, o artefato vai automaticamente a produção. Para um tribunal com exigência de homologação formal, aceite do gestor e janela de mudança controlada — requisitos que decorrem do próprio gerenciamento de mudanças do ITIL e da governança de TIC —, o modelo aplicável é o CONTINUOUS DELIVERY, implementado com um job de aprovação manual no workflow antes do estágio de produção. A automação cobre tudo até a antessala da produção; a decisão de publicar permanece registrada e atribuída a uma pessoa, o que também atende à auditabilidade."
+          }
+        },
+        {
+          "titulo": "Git",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Sistema de controle de versão DISTRIBUÍDO, criado por Linus Torvalds, em que cada cópia do repositório contém o histórico completo, permitindo operar sem conexão com um servidor central.",
+            "explicacao": "Modelo de dados: o Git armazena INSTANTÂNEOS (snapshots) da árvore de arquivos, não diferenças, e identifica cada objeto por hash SHA. Objetos: blob (conteúdo), tree (diretório), commit (instantâneo com metadados e ponteiro para o pai) e tag. Áreas: diretório de trabalho, ÁREA DE PREPARAÇÃO (index/staging) e repositório local. Comandos essenciais: `clone`, `add`, `commit`, `status`, `log`, `diff`, `branch`, `checkout`/`switch`, `merge`, `rebase`, `fetch`, `pull`, `push`, `stash`, `reset` (soft, mixed, hard), `revert` e `cherry-pick`. Distinções cobradas: `merge` preserva o histórico e cria um commit de junção, enquanto `rebase` REESCREVE o histórico, reaplicando commits sobre outra base — por isso não se faz rebase de ramos já publicados e compartilhados; `reset` move o ponteiro e pode descartar trabalho, enquanto `revert` cria um NOVO commit que desfaz o efeito, sendo a opção segura em ramos públicos; `fetch` apenas baixa, `pull` baixa e integra. Fluxos de trabalho: GitFlow, GitHub Flow e trunk-based development.",
+            "exemplo": "Um commit com uma senha foi enviado ao ramo `main` compartilhado. Usar `git reset --hard` resolve?",
+            "explicacao_exemplo": "Não resolve, e cria dois problemas. Primeiro, `reset --hard` altera apenas o repositório LOCAL; o commit continua no servidor, e enviá-lo exigiria `push --force`, que reescreve o histórico compartilhado e quebra os clones de todos os demais — motivo pelo qual ramos protegidos costumam recusar essa operação. Segundo, e mais importante: mesmo que a reescrita fosse concluída, a senha deve ser considerada COMPROMETIDA, porque esteve disponível no servidor, em clones, em caches de CI e possivelmente em espelhos. A conduta correta tem duas partes, nesta ordem: ROTACIONAR imediatamente a credencial exposta, que é a medida que efetivamente elimina o risco; e só então limpar o histórico com ferramenta apropriada (`git filter-repo`), em ação coordenada com a equipe. Remover o commit sem trocar a senha é segurança aparente."
+          }
+        },
+        {
+          "titulo": "GitHub",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Plataforma de hospedagem de repositórios Git com recursos de colaboração: pull requests, revisão de código, issues, wiki, controle de acesso e automação por GitHub Actions.",
+            "explicacao": "Elementos cobrados: FORK (cópia do repositório na própria conta) e PULL REQUEST (proposta de integração de alterações, com discussão, revisão e verificações automáticas); PROTEÇÃO DE RAMO, exigindo aprovações, status de verificação aprovados e proibindo envio forçado; CODEOWNERS, que atribui revisores obrigatórios por caminho de arquivo; GITHUB ACTIONS, com workflows em YAML sob `.github/workflows`, acionados por eventos (`push`, `pull_request`, `schedule`, `workflow_dispatch`); SECRETS para credenciais; DEPENDABOT para atualização de dependências vulneráveis; e CODEQL para análise estática de segurança. No contexto deste edital, importa o ângulo institucional: o CNJ mantém repositórios públicos da PDPJ-Br, e a Portaria CNJ nº 131/2021, citada no tópico de normativos, institui o Grupo Revisor de Código-Fonte das soluções da plataforma — ou seja, a revisão de código no Judiciário é exigência normativa, não apenas boa prática.",
+            "exemplo": "Que configurações de proteção de ramo implementam a exigência de revisão de código-fonte prevista para as soluções da PDPJ-Br?",
+            "explicacao_exemplo": "Quatro, combinadas. Exigir APROVAÇÃO de pull request antes da integração, com número mínimo de revisores, impede que alterações entrem sem avaliação por outra pessoa. Exigir REVISÃO DOS PROPRIETÁRIOS DE CÓDIGO, via CODEOWNERS, garante que quem conhece aquele módulo seja necessariamente ouvido. Exigir que as VERIFICAÇÕES DE STATUS passem — testes, análise estática, varredura de dependências — torna os controles automáticos bloqueantes, e não meramente informativos. E DESCARTAR APROVAÇÕES ANTIGAS quando novos commits são enviados evita que um código aprovado seja substituído por outro depois da aprovação. Acrescente-se a proibição de envio forçado e de exclusão do ramo, preservando a rastreabilidade — que é, afinal, o que permite auditar quem alterou o quê no sistema processual."
+          }
+        },
+        {
+          "titulo": "GitLab CI/CD",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Plataforma de DevOps que integra, em um só produto, hospedagem Git, integração e entrega contínuas, registro de contêineres e recursos de segurança. Os pipelines são definidos no arquivo `.gitlab-ci.yml`.",
+            "explicacao": "Conceitos: STAGES (estágios executados em sequência) e JOBS (executados em paralelo dentro do mesmo estágio); RUNNERS, agentes que executam os jobs, podendo ser compartilhados ou específicos do grupo ou projeto, com executores Docker, Shell ou Kubernetes; ARTIFACTS (arquivos preservados e passados adiante) e CACHE (reaproveitamento entre execuções); `rules` e `only`/`except` para controlar quando um job roda; ENVIRONMENTS, que rastreiam o que está implantado em cada ambiente e permitem reversão; variáveis protegidas e mascaradas para segredos; e AUTO DEVOPS, pipeline pré-configurado. Do lado de segurança, o GitLab é o exemplo canônico de DevSecOps integrado, com SAST (análise estática do próprio código), DAST (teste dinâmico na aplicação em execução), varredura de dependências, de contêineres e detecção de segredos — todos executáveis como jobs do pipeline, com os achados apresentados no próprio merge request.",
+            "exemplo": "Diferencie SAST, DAST e SCA, e em que momento do pipeline cada um atua.",
+            "explicacao_exemplo": "SAST (Static Application Security Testing) analisa o CÓDIGO-FONTE sem executá-lo, procurando padrões inseguros como concatenação de SQL ou uso de função criptográfica fraca; roda cedo, logo após a compilação, e é o mais barato de corrigir, mas gera falsos positivos. SCA (Software Composition Analysis), ou varredura de dependências, confronta as bibliotecas de terceiros com bases de vulnerabilidades conhecidas (CVE); também roda cedo e cobre o item de componentes vulneráveis do OWASP Top 10. DAST (Dynamic Application Security Testing) testa a aplicação EM EXECUÇÃO, enviando requisições maliciosas contra um ambiente de homologação; roda depois da implantação de teste, encontra falhas de configuração e de tempo de execução que o SAST não vê, mas não aponta a linha de código. A lógica DevSecOps é usá-los em conjunto, deslocando a verificação para a esquerda do fluxo — o chamado shift-left."
+          }
+        },
+        {
+          "titulo": "Selenium",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de ferramentas para automação de navegadores, usado principalmente em testes funcionais de interface web. Seus componentes são o WebDriver, o IDE (gravação e reprodução) e o Grid (execução distribuída).",
+            "explicacao": "O SELENIUM WEBDRIVER controla o navegador por meio de um driver específico (ChromeDriver, GeckoDriver), simulando interações reais do usuário; o padrão W3C WebDriver uniformizou o protocolo. Conceitos cobrados: LOCALIZADORES de elementos — `id`, `name`, `className`, `tagName`, `linkText`, `partialLinkText`, `cssSelector` e `xpath` —, com a recomendação de preferir `id` e `cssSelector` por desempenho e estabilidade, e de evitar XPath absoluto, que quebra a qualquer mudança de layout; ESPERAS, distinguindo a implícita (global, aplicada a toda busca de elemento) da EXPLÍCITA (`WebDriverWait` com `ExpectedConditions`, aguardando uma condição específica), sendo a explícita a prática recomendada e a espera fixa (`Thread.sleep`) um antipadrão; o padrão PAGE OBJECT MODEL, que encapsula cada página em uma classe, isolando os localizadores e tornando os testes legíveis e manuteníveis; e SELENIUM GRID, para executar em paralelo em múltiplos navegadores e sistemas.",
+            "exemplo": "Por que `Thread.sleep(5000)` é considerado antipadrão em testes Selenium, e o que usar no lugar?",
+            "explicacao_exemplo": "Porque a espera fixa erra nos dois sentidos. Quando o ambiente está rápido, o teste desperdiça os cinco segundos inteiros, e esse custo se multiplica por centenas de testes, inflando o tempo do pipeline. Quando o ambiente está lento — CI sobrecarregado, rede ruim —, cinco segundos não bastam, o elemento ainda não apareceu e o teste falha sem que haja defeito algum na aplicação: é o chamado teste INSTÁVEL (flaky), que destrói a confiança da equipe na suíte, pois passa a ser reexecutado por hábito. A alternativa é a ESPERA EXPLÍCITA, que aguarda uma CONDIÇÃO e não um tempo: `new WebDriverWait(driver, Duration.ofSeconds(10)).until(ExpectedConditions.elementToBeClickable(By.id(\"salvar\")))` prossegue assim que o elemento fica clicável e só falha se o limite for atingido — rápido quando pode, paciente quando precisa."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "12-devops-e-devsecops.2",
+      "titulo": "Práticas",
+      "itens": [
+        {
+          "titulo": "Testes automatizados",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Execução de verificações de software por programas, sem intervenção manual, de modo repetível e integrada ao pipeline de construção, com resultado objetivo de aprovação ou falha.",
+            "explicacao": "A PIRÂMIDE DE TESTES, de Mike Cohn, é o conteúdo central: na base, muitos testes de UNIDADE (rápidos, baratos, isolados, verificando uma classe ou método, com dublês de teste — stub, mock, spy, fake); no meio, testes de INTEGRAÇÃO (interação entre componentes, banco de dados, APIs); no topo, poucos testes de SISTEMA ou ponta a ponta (lentos, caros, frágeis, mas próximos do uso real). O antipadrão oposto é o CONE DE SORVETE, com muitos testes de interface e poucos de unidade, que resulta em suíte lenta e instável. Outras classificações: testes FUNCIONAIS e NÃO FUNCIONAIS (desempenho, carga, estresse, segurança, usabilidade); CAIXA-PRETA (baseada em especificação, com partição de equivalência e análise de valor limite) e CAIXA-BRANCA (baseada na estrutura, com cobertura de comandos, de decisões e de caminhos); testes de REGRESSÃO e de FUMAÇA (smoke); e teste de ACEITAÇÃO. Ferramentas: JUnit, Mockito, TestNG, xUnit, pytest, Jest, JMeter e o próprio Selenium. Métrica de COBERTURA deve ser lida com cautela: cobertura alta não garante testes bons, pois um teste sem asserção cobre código sem verificar nada.",
+            "exemplo": "Uma equipe tem 400 testes de interface com Selenium e 20 testes de unidade. A suíte leva 3 horas e falha aleatoriamente. Qual o diagnóstico?",
+            "explicacao_exemplo": "O diagnóstico é o CONE DE SORVETE: a pirâmide está invertida, com o grosso da verificação concentrada no nível mais caro, lento e frágil. As consequências observadas são exatamente as previstas — as 3 horas inviabilizam o feedback rápido a cada commit, e a falha aleatória decorre da dependência de navegador, rede, tempo de carga e estado do ambiente, de modo que a equipe passa a reexecutar a suíte em vez de investigar falhas. A correção é redistribuir, não apenas estabilizar: mover as regras de negócio para testes de UNIDADE, que rodam em milissegundos e apontam a causa com precisão; usar testes de INTEGRAÇÃO para as fronteiras (banco, APIs); e reduzir o Selenium a uma dezena de jornadas críticas de ponta a ponta. O objetivo é que a falha indique onde está o defeito, o que um teste de interface raramente faz."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

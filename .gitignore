@@ -1,0 +1,23 @@
+# Progresso de estudo: é estado pessoal, não código.
+progresso.json
+progresso.json.tmp
+
+# Backups e temporários da sincronização
+*.json.bak
+*.json.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Ambiente — NUNCA versionar a chave da API
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

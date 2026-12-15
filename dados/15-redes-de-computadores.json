@@ -1,0 +1,184 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "15-redes-de-computadores",
+  "area": "Conhecimentos Específicos",
+  "disciplina": "Redes de Computadores",
+  "peso": 2,
+  "prioridade": "alta",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "15-redes-de-computadores.1",
+      "titulo": "Fundamentos",
+      "itens": [
+        {
+          "titulo": "Tipos e meios de transmissão",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "MEIO DE TRANSMISSÃO é o caminho físico pelo qual o sinal trafega, podendo ser guiado (cabo metálico, fibra óptica) ou não guiado (rádio, micro-ondas, infravermelho, satélite).",
+            "explicacao": "MEIOS GUIADOS: par trançado, nas variantes UTP (sem blindagem) e STP/FTP (blindado), econômico e de fácil instalação, mas suscetível a interferência eletromagnética e limitado a 100 metros no cabeamento horizontal; cabo coaxial, hoje residual em redes locais; FIBRA ÓPTICA, imune a interferência eletromagnética, com altíssima banda e longo alcance, sem irradiar sinal — o que a torna mais segura contra grampo. MEIOS NÃO GUIADOS: rádio frequência, micro-ondas e satélite, de instalação flexível, porém sujeitos a interferência, atenuação por obstáculos e, sobretudo, a INTERCEPTAÇÃO, já que o sinal se propaga livremente. MODOS DE TRANSMISSÃO, cobrados nominalmente: SIMPLEX (um só sentido), HALF-DUPLEX (ambos os sentidos, mas alternadamente) e FULL-DUPLEX (ambos simultaneamente). Transmissão SÍNCRONA e ASSÍNCRONA; banda base e banda larga. Conceitos de desempenho: largura de banda, vazão (throughput), latência, jitter e taxa de erro, com atenção à diferença entre banda nominal e vazão efetiva.",
+            "exemplo": "Por que a fibra óptica é considerada mais segura que o par trançado, além de mais rápida?",
+            "explicacao_exemplo": "Porque não irradia campo eletromagnético. O par trançado conduz sinais elétricos que geram campo ao redor do cabo, o que permite captar o tráfego por indução, sem contato físico nem interrupção do serviço — grampo passivo e praticamente indetectável. A fibra transmite LUZ confinada no núcleo por reflexão interna total: para interceptá-la é preciso agir sobre o próprio cabo, curvando-o ou emendando-o, o que provoca perda de potência óptica mensurável e, em geral, queda do enlace, denunciando a tentativa. Acrescente-se a imunidade à interferência eletromagnética, relevante em ambientes industriais e junto a equipamentos elétricos, e a ausência de condução elétrica, que elimina o risco de propagar surtos entre prédios. É por esse conjunto que enlaces de backbone e interligações entre edifícios usam fibra."
+          }
+        },
+        {
+          "titulo": "Comutação de circuitos, pacotes e células",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Técnicas de estabelecimento do caminho de comunicação em uma rede. COMUTAÇÃO DE CIRCUITOS reserva um caminho dedicado durante toda a conexão; COMUTAÇÃO DE PACOTES divide a informação em unidades roteadas independentemente; COMUTAÇÃO DE CÉLULAS usa pacotes de tamanho FIXO.",
+            "explicacao": "CIRCUITOS: modelo da telefonia tradicional, com três fases — estabelecimento, transferência e encerramento; garante banda e atraso constante, mas desperdiça recursos nos períodos de silêncio, já que o circuito permanece reservado mesmo ocioso. PACOTES: modelo da internet, nas variantes DATAGRAMA (cada pacote roteado independentemente, podendo chegar fora de ordem ou por caminhos distintos — é o IP) e CIRCUITO VIRTUAL (caminho lógico previamente estabelecido, com todos os pacotes seguindo a mesma rota, como no MPLS e no antigo Frame Relay); aproveita melhor os recursos por multiplexação estatística, ao custo de atraso variável e possibilidade de perda por congestionamento. CÉLULAS: caso do ATM, com células fixas de 53 bytes (5 de cabeçalho e 48 de carga), cujo tamanho fixo simplifica a comutação em hardware e favorece tráfego sensível a atraso — tecnologia hoje histórica, mas cobrada nominalmente. Conceitos correlatos: multiplexação por divisão de tempo, de frequência e de comprimento de onda; e armazenamento e encaminhamento (store-and-forward) versus cut-through.",
+            "exemplo": "Por que a internet adotou comutação de pacotes em vez de circuitos?",
+            "explicacao_exemplo": "Porque o tráfego de dados é essencialmente em RAJADAS, e não contínuo como a voz. Uma sessão de navegação alterna picos de transferência com longos períodos de inatividade, enquanto o usuário lê a página; reservar um circuito dedicado manteria a banda ociosa imobilizada durante todo esse tempo, inviabilizando o atendimento de muitos usuários simultâneos. A comutação de pacotes permite MULTIPLEXAÇÃO ESTATÍSTICA: a capacidade do enlace é compartilhada dinamicamente, e quem está em silêncio não consome nada. Soma-se a isso a RESILIÊNCIA — requisito de origem do projeto —, pois os pacotes podem ser reencaminhados por rotas alternativas quando um enlace cai, ao passo que a queda de um circuito derruba a conexão inteira. O preço é a ausência de garantia nativa de banda e de atraso, o que explica por que tráfego de voz e vídeo sobre IP depende de mecanismos de QoS, tema do tópico de gerência de redes."
+          }
+        },
+        {
+          "titulo": "PAN, LAN, MAN, WAN, WPAN, WLAN, WMAN, WWAN",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Classificação das redes pela ABRANGÊNCIA geográfica. O prefixo W (wireless) indica a versão sem fio de cada categoria.",
+            "explicacao": "PAN (Personal Area Network): alcance de poucos metros, em torno de uma pessoa — a versão sem fio, WPAN, corresponde ao Bluetooth, ao padrão IEEE 802.15 e ao Zigbee. LAN (Local Area Network): um prédio ou campus, com alta velocidade, baixa latência e administração própria — o padrão cabeado é o IEEE 802.3 (Ethernet) e a WLAN é o IEEE 802.11 (Wi-Fi). MAN (Metropolitan Area Network): escala de cidade, interligando unidades de uma mesma organização em bairros diferentes — a WMAN tem como referência histórica o IEEE 802.16 (WiMAX). WAN (Wide Area Network): escala nacional ou global, normalmente com enlaces contratados de operadoras, maior latência e menor banda relativa — a WWAN corresponde às redes celulares 4G e 5G. Conceitos correlatos: SAN (Storage Area Network), que é rede de armazenamento e não se classifica por abrangência; e as topologias barramento, estrela, anel, malha e árvore, sendo a ESTRELA a topologia física predominante em redes locais, com concentrador central.",
+            "exemplo": "Classifique: (a) a rede interna de um fórum; (b) o enlace entre a sede do TRT4 e uma vara do interior; (c) o teclado Bluetooth de um servidor.",
+            "explicacao_exemplo": "(a) é LAN: abrange um único edifício, opera em alta velocidade sobre infraestrutura própria do órgão e é administrada internamente. (b) é WAN: cobre distância geográfica ampla, normalmente por enlace contratado de operadora ou pela rede de comunicação do Judiciário, com latência maior e banda limitada pelo contrato — e é por isso que sistemas usados no interior precisam tolerar latência e indisponibilidade de enlace. (c) é WPAN: alcance de metros, em torno de um único posto de trabalho, sobre Bluetooth. O critério de classificação é sempre a ABRANGÊNCIA, não a tecnologia nem a velocidade; a banda é consequência típica, não definição — hoje há enlaces WAN mais rápidos que muitas redes locais antigas, o que não os transforma em LAN."
+          }
+        },
+        {
+          "titulo": "Elementos de interconexão: gateways, hubs, repetidores, bridges, switches, roteadores",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Equipamentos que interligam segmentos de rede, distinguindo-se pela CAMADA do modelo OSI em que operam e, por consequência, pelo tipo de endereço que examinam para encaminhar o tráfego.",
+            "explicacao": "CAMADA 1 (física): REPETIDOR, que regenera o sinal para estender o alcance, e HUB, que é um repetidor de múltiplas portas — ambos replicam o sinal para todas as portas, mantendo um único DOMÍNIO DE COLISÃO e operando em half-duplex. CAMADA 2 (enlace): BRIDGE e SWITCH, que leem o endereço MAC, aprendem em qual porta cada endereço está e encaminham apenas para a porta de destino, de modo que CADA PORTA é um domínio de colisão próprio, com operação full-duplex — mas todo o switch permanece um único DOMÍNIO DE DIFUSÃO (broadcast), salvo segmentação por VLANs. CAMADA 3 (rede): ROTEADOR, que examina o endereço IP, interliga redes distintas e SEPARA domínios de difusão, sendo o elemento que impede a propagação de broadcast entre redes. GATEWAY, em sentido estrito, opera nas camadas superiores e traduz PROTOCOLOS diferentes, embora o termo seja usado coloquialmente para designar o roteador padrão. Conceitos associados: switch de camada 3, tabela MAC, tabela de roteamento e ARP.",
+            "exemplo": "Quantos domínios de colisão e de difusão existem em uma rede com um switch de 24 portas, com 20 estações conectadas, ligado a um roteador?",
+            "explicacao_exemplo": "Vinte e um domínios de COLISÃO e um domínio de DIFUSÃO. Cada porta ativa do switch constitui seu próprio domínio de colisão — vinte das estações mais a porta de ligação ao roteador, totalizando 21 —, porque o switch encaminha o quadro apenas à porta de destino e permite operação full-duplex, de modo que não há disputa pelo meio. Já o domínio de difusão é ÚNICO, pois um quadro de broadcast é replicado pelo switch a todas as portas: a segmentação em camada 2 não separa difusão. Para criar mais domínios de difusão seria preciso configurar VLANs no switch ou acrescentar interfaces de roteador — e é exatamente por isso que o roteador é descrito como o elemento que limita a difusão. Se o equipamento fosse um HUB de 24 portas, a resposta mudaria por completo: um único domínio de colisão e um único de difusão."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "15-redes-de-computadores.2",
+      "titulo": "TCP/IP",
+      "itens": [
+        {
+          "titulo": "IPv4 e IPv6",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Versões do Protocolo de Internet, responsável pelo endereçamento lógico e pelo roteamento dos pacotes. O IPv4 usa endereços de 32 bits; o IPv6, de 128 bits.",
+            "explicacao": "IPv4: notação decimal pontuada, cerca de 4,3 bilhões de endereços, cabeçalho de 20 bytes com campos TTL, protocolo, soma de verificação e opções; classes históricas A, B, C, D (multicast) e E (reservada), hoje substituídas pelo CIDR; FAIXAS PRIVADAS da RFC 1918 — 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16 —, além de 127.0.0.0/8 para laço local e 169.254.0.0/16 para autoconfiguração (APIPA); fragmentação feita por roteadores; e NAT como resposta ao esgotamento. IPv6: notação hexadecimal em oito grupos, com supressão de zeros à esquerda e uso de `::` uma única vez; cabeçalho FIXO de 40 bytes, sem soma de verificação e sem fragmentação em roteadores, com cabeçalhos de extensão; tipos de endereço UNICAST, MULTICAST e ANYCAST — não existe BROADCAST em IPv6, substituído por multicast, e isso é cobrado; autoconfiguração sem estado (SLAAC) com descoberta de vizinhança (NDP) no lugar do ARP; link-local `fe80::/10`; IPsec previsto no projeto. Transição: pilha dupla, tunelamento e tradução.",
+            "exemplo": "Reduza o endereço 2001:0db8:0000:0000:0000:ff00:0042:8329 à sua forma abreviada.",
+            "explicacao_exemplo": "`2001:db8::ff00:42:8329`. Aplicam-se duas regras cumulativas. Primeiro, suprimem-se os ZEROS À ESQUERDA de cada grupo: `0db8` vira `db8`, `0042` vira `42` — mas `ff00` permanece, pois seus zeros são à direita. Segundo, a sequência contígua de grupos inteiramente nulos é substituída por `::`, que aqui absorve os três grupos de zeros. A restrição decisiva, e o ponto que a prova explora, é que `::` só pode aparecer UMA VEZ no endereço: se houvesse dois trechos de zeros separados, apenas um deles poderia ser abreviado, normalmente o mais longo, porque a presença de duas ocorrências tornaria ambígua a reconstrução — não haveria como saber quantos grupos cada `::` representa. Note também que `2001:db8::/32` é a faixa reservada para documentação, razão de aparecer em exemplos."
+          }
+        },
+        {
+          "titulo": "Segmentação e endereçamento",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Divisão de um bloco de endereços IP em sub-redes menores, por meio da MÁSCARA DE SUB-REDE, que separa a porção de rede da porção de hospedeiro no endereço.",
+            "explicacao": "A notação CIDR indica quantos bits, da esquerda para a direita, pertencem à REDE: `/24` equivale à máscara 255.255.255.0. O número de endereços de um bloco é 2 elevado ao número de bits de hospedeiro, dos quais se subtraem DOIS em IPv4 — o de rede, com todos os bits de hospedeiro em zero, e o de difusão, com todos em um —, de modo que um `/24` comporta 254 hospedeiros. Técnicas: SUB-REDE de tamanho fixo e VLSM, que permite máscaras de tamanho variável conforme a necessidade de cada segmento, evitando desperdício; e SUPER-REDE ou agregação de rotas, que resume vários blocos em um anúncio mais curto, reduzindo a tabela de roteamento. Para determinar a rede de um endereço, aplica-se a operação E (AND) bit a bit entre endereço e máscara. Motivos para segmentar, cobrados conceitualmente: conter o domínio de DIFUSÃO, isolar tráfego por função ou setor, aplicar políticas de segurança entre segmentos e facilitar a gestão. Em IPv6 não há endereço de difusão nem subtração de dois, e a sub-rede padrão é `/64`, exigida pelo SLAAC.",
+            "exemplo": "A rede 192.168.10.0/24 precisa ser dividida em 4 sub-redes de igual tamanho. Qual a nova máscara e quais as faixas?",
+            "explicacao_exemplo": "Dividir em quatro exige 2 bits adicionais de rede, pois 2 elevado a 2 é igual a 4; a máscara passa de `/24` para `/26`, ou seja, 255.255.255.192. Restam 6 bits de hospedeiro, logo 64 endereços por sub-rede, dos quais 62 utilizáveis. As faixas são: 192.168.10.0/26, com hospedeiros de .1 a .62 e difusão em .63; 192.168.10.64/26, de .65 a .126, difusão em .127; 192.168.10.128/26, de .129 a .190, difusão em .191; e 192.168.10.192/26, de .193 a .254, difusão em .255. O cálculo a reter é que o incremento entre sub-redes (64) é igual ao total de endereços de cada bloco, o que permite listar as faixas rapidamente. O erro mais comum em prova é esquecer de descontar os dois endereços reservados e responder 64 hospedeiros utilizáveis."
+          }
+        },
+        {
+          "titulo": "DNS e entidades de registro",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Domain Name System é o sistema hierárquico e distribuído que traduz nomes de domínio em endereços IP, além de publicar outras informações associadas ao nome. ENTIDADES DE REGISTRO são as organizações responsáveis pela delegação e pelo registro de nomes.",
+            "explicacao": "HIERARQUIA: raiz (representada pelo ponto final), domínios de topo (TLD) genéricos e de país, domínios de segundo nível e subdomínios. Tipos de servidor: RECURSIVO ou resolvedor, que faz a consulta em nome do cliente e mantém cache; AUTORITATIVO, que detém a zona; raiz e TLD. Processo de RESOLUÇÃO: consulta recursiva do cliente ao resolvedor e consultas iterativas deste à raiz, ao TLD e ao autoritativo. REGISTROS cobrados: A (IPv4), AAAA (IPv6), CNAME (apelido — e que não pode coexistir com outros registros no mesmo nome, nem ser usado no ápice da zona), MX (servidor de correio, com prioridade), NS (servidores de nome da zona), TXT (usado por SPF, DKIM e validações), SOA (início de autoridade, com número de série e tempos de atualização) e PTR (resolução reversa). Conceitos: TTL e cache; transferência de zona (AXFR e IXFR); DNSSEC, que assina os registros e impede envenenamento de cache; e, na governança, a ICANN e a IANA no plano global, com o NIC.br e o Registro.br no Brasil, sob coordenação do CGI.br.",
+            "exemplo": "Após alterar o registro A de um site, parte dos usuários continua acessando o servidor antigo por horas. Por quê?",
+            "explicacao_exemplo": "Por causa do TTL (time to live). Cada registro carrega um tempo de vida que autoriza resolvedores recursivos — do provedor, da operadora, do próprio sistema operacional e do navegador — a guardar a resposta em CACHE e reutilizá-la sem consultar o autoritativo. Enquanto esse prazo não expira, o usuário continua recebendo o endereço antigo, independentemente da alteração já publicada; e o relógio de cada cache começa a contar no momento em que ele fez a consulta, o que espalha o retorno ao longo do tempo em vez de concentrá-lo. A prática correta, que a prova cobra, é PREPARAR a mudança: reduzir o TTL para um valor baixo — 300 segundos, por exemplo — com antecedência maior que o TTL antigo, efetuar a alteração, manter o servidor antigo respondendo durante a transição e só então restaurar o TTL habitual. Limpar o cache local do cliente resolve apenas para aquele cliente."
+          }
+        },
+        {
+          "titulo": "TCP, UDP, IPSec, ARP, SSH, SMTP, HTTP, FTP, LDAP, DNS, DHCP, POP, IMAP",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto dos principais protocolos da arquitetura TCP/IP, distribuídos pelas camadas de transporte, rede e aplicação, cada um com função, porta-padrão e características próprias.",
+            "explicacao": "TRANSPORTE: TCP, orientado a conexão, confiável, com apresentação em três vias (SYN, SYN-ACK, ACK), numeração de sequência, confirmação, retransmissão, controle de fluxo por janela deslizante e controle de congestionamento; UDP, sem conexão, sem confirmação nem ordenação, com cabeçalho de apenas 8 bytes, adequado a DNS, DHCP, voz, vídeo e jogos, onde a baixa latência importa mais que a entrega garantida. REDE: IPsec, com os cabeçalhos AH (autenticidade e integridade) e ESP (que acrescenta confidencialidade), nos modos transporte e túnel; ARP, que resolve IP em MAC dentro da rede local. APLICAÇÃO e PORTAS-PADRÃO, conteúdo de memorização: FTP 20 e 21, SSH 22, SMTP 25 (465 e 587 com TLS), DNS 53 (UDP e TCP), DHCP 67 e 68, HTTP 80, POP3 110 (995 seguro), IMAP 143 (993 seguro), LDAP 389 (636 seguro), HTTPS 443. Diferença cobrada: POP3 tipicamente BAIXA e remove as mensagens do servidor, enquanto IMAP as MANTÉM e sincroniza o estado entre múltiplos dispositivos.",
+            "exemplo": "Por que o DNS usa UDP para consultas comuns e TCP para transferência de zona?",
+            "explicacao_exemplo": "Porque os dois casos têm requisitos opostos. A consulta comum é uma troca pequena, de pergunta e resposta, em que o custo de estabelecer uma conexão TCP — três pacotes só para a apresentação, antes de qualquer dado — dominaria o tempo total; o UDP entrega a consulta em um único pacote e a resposta em outro, e se algo se perder basta repetir, o que é mais barato que negociar conexão. Já a TRANSFERÊNCIA DE ZONA move o conteúdo integral de uma zona, que pode ter muitos quilobytes ou megabytes, e exige entrega COMPLETA, ORDENADA e confiável — uma zona parcialmente transferida produziria resoluções erradas. Daí o uso de TCP. Vale acrescentar o que a prova também explora: respostas comuns que excedem o limite do datagrama, situação frequente com DNSSEC, acionam o bit de truncamento e levam o cliente a repetir a consulta em TCP."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "15-redes-de-computadores.3",
+      "titulo": "Camada física e enlace",
+      "itens": [
+        {
+          "titulo": "Cabeamento estruturado - ABNT NBR 14565:2019",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Norma brasileira que estabelece os requisitos de projeto e instalação de sistemas de cabeamento estruturado para edifícios comerciais, definindo subsistemas, topologia, distâncias e desempenho.",
+            "explicacao": "SUBSISTEMAS previstos: entrada do edifício, sala de equipamentos, cabeamento de backbone (vertical, entre pavimentos), sala ou armário de telecomunicações, cabeamento horizontal (do armário até a área de trabalho) e área de trabalho. A topologia é em ESTRELA HIERÁRQUICA. Limites de distância, que são conteúdo de memorização: o cabeamento HORIZONTAL tem no máximo 90 metros de cabo permanente, mais até 10 metros somados aos cordões de manobra e de equipamento, totalizando 100 metros de canal. CATEGORIAS de cabo e desempenho: Cat 5e (1 Gbit/s), Cat 6 (10 Gbit/s até 55 metros), Cat 6A (10 Gbit/s em 100 metros), Cat 7 e Cat 8. Classes de enlace correspondentes: D, E, EA, F e G. Pinagem T568A e T568B — ambas válidas, desde que usadas consistentemente, pois misturá-las nas duas pontas produz cabo cruzado. Boas práticas e pontos de prova: separar cabeamento de dados de cabos de energia para evitar interferência, respeitar o raio mínimo de curvatura, não exceder a tração de puxamento, identificar e documentar todos os pontos, e certificar os enlaces com equipamento próprio.",
+            "exemplo": "Por que o limite de 90 metros no cabeamento horizontal não é apenas uma recomendação conservadora?",
+            "explicacao_exemplo": "Porque decorre do funcionamento do próprio protocolo e da física do meio. À medida que o comprimento cresce, a ATENUAÇÃO reduz a amplitude do sinal e a DIAFONIA (crosstalk) entre pares aumenta, degradando a relação sinal-ruído até que a taxa de erro torne o enlace instável — tipicamente com perda intermitente e queda de desempenho, não com falha limpa, o que dificulta o diagnóstico. Além disso, em Ethernet half-duplex, o tempo de propagação precisava caber na janela de detecção de colisão, o que fixou historicamente o limite. A norma reserva os 10 metros adicionais para os cordões das duas pontas, que têm condutores flexíveis, de desempenho inferior ao cabo rígido — por isso o canal total de 100 metros não autoriza instalar 100 metros de cabo permanente. Precisando ir além, a solução é fibra óptica ou um armário de telecomunicações intermediário, nunca emendar cabos."
+          }
+        },
+        {
+          "titulo": "Fibras ópticas monomodo e multimodo",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Classificação das fibras pelo número de MODOS de propagação da luz no núcleo. A MONOMODO (SMF) tem núcleo muito fino e propaga um único modo; a MULTIMODO (MMF) tem núcleo maior e propaga vários.",
+            "explicacao": "MONOMODO: núcleo de cerca de 8 a 10 micrômetros, fonte de luz laser, comprimentos de onda de 1310 e 1550 nanômetros, alcance de dezenas a centenas de quilômetros e banda praticamente ilimitada para as aplicações atuais; o custo maior está nos transceptores, não na fibra em si. MULTIMODO: núcleo de 50 ou 62,5 micrômetros, fonte LED ou VCSEL, comprimento de onda de 850 nanômetros, alcance de centenas de metros, limitada pela DISPERSÃO MODAL — os diversos modos percorrem caminhos de comprimentos diferentes e chegam defasados, alargando o pulso e limitando a distância conforme a taxa; classificada em OM1, OM2, OM3, OM4 e OM5. Regra prática cobrada: multimodo dentro do edifício e no centro de dados, monomodo para interligar prédios e para longas distâncias. Conectores: LC, SC, ST e MPO. Conceitos: atenuação medida em decibéis, reflexão interna total, índice de refração do núcleo e da casca, emendas por fusão ou mecânicas, e certificação com OTDR e medidor de potência.",
+            "exemplo": "Para interligar o prédio-sede ao anexo, a 2 km de distância, qual fibra usar e por quê?",
+            "explicacao_exemplo": "MONOMODO. A multimodo não alcança essa distância nas taxas atuais: a DISPERSÃO MODAL alarga progressivamente o pulso luminoso, de modo que OM4 em 10 Gbit/s fica limitada a algo em torno de 400 metros, e forçar 2 km produziria interferência entre símbolos e taxa de erro inaceitável. A monomodo propaga um único modo, elimina essa dispersão e opera confortavelmente em dezenas de quilômetros. O argumento econômico, que costuma aparecer como distrator, não se sustenta: a fibra monomodo em si não é mais cara, o diferencial está nos transceptores laser, e esse custo é amplamente compensado por não precisar de equipamento ativo intermediário no percurso. Como regra de projeto, usa-se monomodo em qualquer enlace entre edifícios, reservando a multimodo para distribuição interna e para o interior do centro de dados."
+          }
+        },
+        {
+          "titulo": "IEEE 802.1Q, 802.1X e família 802.3",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de padrões do IEEE para redes locais. O 802.1Q define a marcação de VLANs; o 802.1X define o controle de acesso à rede baseado em porta; a família 802.3 define a Ethernet.",
+            "explicacao": "802.1Q: insere no quadro Ethernet uma etiqueta (tag) de 4 bytes contendo o VLAN ID, de 12 bits — portanto 4094 VLANs utilizáveis — e 3 bits de prioridade (802.1p). Conceitos: porta de ACESSO, que pertence a uma única VLAN e trafega quadros sem etiqueta; porta TRONCO (trunk), que transporta várias VLANs etiquetadas entre switches; e VLAN NATIVA, cujo tráfego segue sem etiqueta no tronco — origem da vulnerabilidade de salto de VLAN (VLAN hopping) quando mal configurada. A comunicação entre VLANs exige roteamento. 802.1X: autenticação na porta antes de liberar o acesso, com os papéis suplicante (estação), autenticador (switch ou ponto de acesso) e servidor de autenticação (RADIUS), usando EAP sobre LAN; é a base do NAC e da segurança corporativa em Wi-Fi (WPA2/WPA3 Enterprise). FAMÍLIA 802.3: Ethernet com CSMA/CD, hoje irrelevante em full-duplex; quadro com endereços MAC de 6 bytes, MTU de 1500 bytes e FCS; variantes 802.3u (Fast Ethernet), 802.3z e 802.3ab (Gigabit), 802.3ae (10G) e 802.3af/at/bt (PoE).",
+            "exemplo": "Por que segmentar a rede do tribunal em VLANs (usuários, servidores, telefonia, câmeras) é melhor que usar uma única rede plana?",
+            "explicacao_exemplo": "Por três razões que a prova cobra em conjunto. CONTENÇÃO DE DIFUSÃO: cada VLAN é um domínio de broadcast próprio, de modo que o tráfego de descoberta de um segmento não consome banda nem CPU dos demais — em rede plana com milhares de dispositivos, esse tráfego degrada a todos. SEGURANÇA: como a comunicação entre VLANs obrigatoriamente passa pelo roteador ou firewall, torna-se possível aplicar política entre segmentos, impedindo, por exemplo, que uma câmera comprometida alcance a VLAN de servidores — é a aplicação prática do princípio de menor privilégio em rede, e a base da microssegmentação. QUALIDADE DE SERVIÇO: separar telefonia permite priorizar o tráfego de voz, sensível a atraso e jitter, com os bits de prioridade do 802.1p. A ressalva necessária é que VLAN mal configurada, sobretudo quanto à VLAN nativa em troncos, permite salto de VLAN e anula o isolamento."
+          }
+        },
+        {
+          "titulo": "Spanning Tree e Rapid Spanning Tree",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Protocolos de camada 2 que impedem LOOPS em topologias com enlaces redundantes, bloqueando logicamente as portas excedentes e mantendo-as prontas para assumir em caso de falha. STP é o IEEE 802.1D; RSTP é o 802.1w.",
+            "explicacao": "O problema que resolvem é grave: em camada 2 não existe campo TTL, de modo que um quadro de difusão em topologia com laço circula indefinidamente, multiplicando-se a cada switch — é a TEMPESTADE DE BROADCAST, que satura a rede, instabiliza as tabelas MAC e derruba o segmento inteiro em segundos. Funcionamento do STP: elege-se a PONTE RAIZ (root bridge) pelo menor identificador, composto de prioridade mais endereço MAC; cada switch escolhe sua porta raiz pelo menor custo até a raiz; cada segmento escolhe uma porta designada; as demais são BLOQUEADAS. Estados do STP: bloqueio, escuta, aprendizado, encaminhamento e desabilitada, com convergência de 30 a 50 segundos. O RSTP reduz a convergência a poucos segundos, simplificando os estados para descarte, aprendizado e encaminhamento, e introduzindo as portas alternativa e de reserva (backup), além da negociação de proposta e acordo. Complementos: PortFast ou porta de borda, BPDU Guard e Root Guard, e as variantes MSTP (802.1s) e PVST+.",
+            "exemplo": "Um técnico liga, por engano, dois switches por dois cabos simultaneamente. Com STP ativo, o que acontece? E sem STP?",
+            "explicacao_exemplo": "Com STP ativo, nada de grave: o protocolo detecta o caminho redundante pela troca de BPDUs, elege a ponte raiz, calcula custos e BLOQUEIA logicamente uma das portas, que para de encaminhar quadros mas continua monitorando. A rede opera normalmente por um único caminho e, se o enlace ativo cair, a porta bloqueada assume — o erro do técnico converte-se, na prática, em redundância. Sem STP, forma-se um LOOP: um único quadro de difusão é replicado por um switch ao outro, devolvido, replicado de novo, e como não há TTL em camada 2 o ciclo não termina nem se degrada. Em segundos o tráfego multiplicado satura os enlaces, as tabelas MAC oscilam porque o mesmo endereço de origem aparece ora numa porta, ora noutra, e o segmento inteiro fica inutilizável. É a tempestade de broadcast, e explica por que o STP vem habilitado por padrão nos switches gerenciáveis."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "15-redes-de-computadores.4",
+      "titulo": "Redes sem fio",
+      "itens": [
+        {
+          "titulo": "Família IEEE 802.11 (ênfase 802.11ac, ax e be)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de padrões para redes locais sem fio (WLAN), popularmente conhecidos como Wi-Fi, que definem as camadas física e de controle de acesso ao meio para comunicação por radiofrequência.",
+            "explicacao": "EVOLUÇÃO e nomenclatura comercial: 802.11a e b, depois g, n (Wi-Fi 4), ac (Wi-Fi 5), ax (Wi-Fi 6 e 6E) e be (Wi-Fi 7). FAIXAS: 2,4 GHz, com maior alcance e penetração, porém congestionada e com apenas três canais não sobrepostos (1, 6 e 11); 5 GHz, com mais canais e menos interferência, porém menor alcance; e 6 GHz, liberada para o Wi-Fi 6E e o 7. 802.11AC: apenas 5 GHz, canais de até 160 MHz, modulação 256-QAM, MU-MIMO no sentido descendente e formação de feixe (beamforming). 802.11AX: opera em 2,4 e 5 GHz (e 6 GHz no 6E), introduz OFDMA, que divide o canal em unidades de recurso e permite atender vários clientes simultaneamente na mesma transmissão, MU-MIMO nos dois sentidos, 1024-QAM, BSS Coloring contra interferência entre células e TWT para economia de energia — seu ganho principal é em AMBIENTES DENSOS, não em velocidade de pico. 802.11BE: canais de 320 MHz, 4096-QAM e Multi-Link Operation, que usa várias faixas ao mesmo tempo. O meio é half-duplex e usa CSMA/CA, e não CSMA/CD.",
+            "exemplo": "Em um auditório com 300 pessoas conectadas, por que o Wi-Fi 6 melhora a experiência mais que simplesmente trocar os pontos de acesso por modelos mais rápidos?",
+            "explicacao_exemplo": "Porque o problema em ambiente denso não é a velocidade de pico, e sim a DISPUTA PELO MEIO. No Wi-Fi 5, o ponto de acesso transmite para um cliente de cada vez, ocupando o canal inteiro mesmo quando o quadro é pequeno — e com trezentos dispositivos enviando confirmações, requisições e tráfego de aplicativos em segundo plano, a maior parte do tempo é gasta em espera e contenção, não em transmissão útil. O OFDMA do Wi-Fi 6 divide o canal em unidades de recurso e permite atender VÁRIOS clientes na mesma transmissão, o que reduz drasticamente essa sobrecarga; o MU-MIMO bidirecional estende o ganho ao sentido ascendente; o BSS Coloring reduz a interferência entre células vizinhas, comum quando se instalam muitos pontos de acesso; e o TWT diminui o tráfego de manutenção dos dispositivos. Trocar por equipamento apenas mais rápido elevaria o pico de um cliente isolado, sem atacar a contenção — que é o gargalo real."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

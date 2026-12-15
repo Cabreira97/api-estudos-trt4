@@ -1,0 +1,224 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "02-matematica-e-raciocinio-logico",
+  "area": "Conhecimentos Gerais",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "peso": 1,
+  "prioridade": "media",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "02-matematica-e-raciocinio-logico.1",
+      "titulo": "Raciocínio lógico",
+      "itens": [
+        {
+          "titulo": "Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Tipo de questão em que o enunciado cria um cenário artificial — pessoas, cargos, cidades, dias da semana, cores — e fornece um conjunto de pistas que relacionam esses elementos. A tarefa é descobrir o arranjo único que satisfaz todas as pistas simultaneamente.",
+            "explicacao": "São as chamadas questões de associação lógica, e a FCC usa duas variantes: a de correspondência (ligar cada pessoa a um atributo) e a de ordenação (descobrir a sequência ou a posição). O método que resolve é sempre o mesmo: monte uma TABELA DE DUPLA ENTRADA com os elementos de um conjunto nas linhas e os do outro nas colunas, marque X onde a pista proíbe e O onde ela confirma, e propague as consequências — ao marcar um O, toda a linha e toda a coluna correspondentes viram X. Comece pelas pistas ABSOLUTAS (as que afirmam ou negam diretamente, do tipo \"Ana não é a analista\") antes das relativas (\"quem trabalha em Porto Alegre ganha mais que Bruno\"), porque as absolutas fecham células de imediato. Nunca tente resolver de cabeça: a tabela é o que impede o erro.",
+            "exemplo": "Ana, Bruno e Carla são, não necessariamente nesta ordem, analista, técnico e estagiário. Sabe-se que: (I) Ana não é a técnica; (II) o estagiário é mais novo que Bruno; (III) Carla é a mais velha dos três. Quem é o analista?",
+            "explicacao_exemplo": "Monte a tabela com Ana, Bruno e Carla nas linhas e analista, técnico e estagiário nas colunas. Pela pista (I), marque X em Ana/técnico. Pela pista (II), Bruno não é o estagiário (ninguém é mais novo que si mesmo): X em Bruno/estagiário. Pela pista (III), Carla é a mais velha, logo também não é a estagiária — X em Carla/estagiário. Sobrou uma única célula livre na coluna estagiário: Ana é a estagiária. Isso fecha a linha de Ana, então X em Ana/analista. Na coluna técnico restam Bruno e Carla, e na linha de Bruno restam analista e técnico. Como a coluna estagiário já está resolvida e Ana saiu de analista, analista só pode ser Bruno ou Carla; mas se Bruno fosse técnico, Carla seria analista — e nada proíbe isso. Repare que as pistas dadas não distinguem esses dois casos, o que mostra o segundo cuidado da prova: verifique se a informação é suficiente antes de marcar. Numa questão real da FCC haveria uma quarta pista fechando o caso; o valor do método é justamente mostrar com clareza o que falta."
+          }
+        },
+        {
+          "titulo": "Dedução de novas informações a partir das relações fornecidas",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Processo de extrair conclusões que não estão escritas no enunciado, mas que decorrem necessariamente das premissas dadas. É a diferença entre o que o texto DIZ e o que ele IMPLICA.",
+            "explicacao": "A dedução lógica trabalha com as regras de inferência clássicas, e a FCC cobra quatro delas com altíssima frequência. MODUS PONENS: se \"P então Q\" é verdadeiro e P é verdadeiro, conclui-se Q. MODUS TOLLENS: se \"P então Q\" é verdadeiro e Q é FALSO, conclui-se que P é falso — e esta é a mais cobrada, porque o candidato tende a inverter. SILOGISMO HIPOTÉTICO: de \"P então Q\" e \"Q então R\", conclui-se \"P então R\" (encadeamento). SILOGISMO DISJUNTIVO: de \"P ou Q\" e \"não P\", conclui-se Q. Duas falácias são plantadas como distratores: afirmar o consequente (de \"P então Q\" e Q, concluir P — inválido) e negar o antecedente (de \"P então Q\" e \"não P\", concluir \"não Q\" — também inválido). Vale decorar que uma condicional só é FALSA num caso: antecedente verdadeiro e consequente falso.",
+            "exemplo": "Premissas: (1) Se o sistema está atualizado, então o backup foi concluído. (2) O backup não foi concluído. Conclusão?",
+            "explicacao_exemplo": "A conclusão válida é: o sistema NÃO está atualizado. Aplicou-se o modus tollens — negou-se o consequente (\"o backup foi concluído\" é falso), o que obriga a negar o antecedente. O raciocínio se sustenta porque, se o sistema estivesse atualizado, a premissa (1) garantiria o backup concluído, contradizendo a premissa (2). Os distratores típicos seriam: \"o sistema está atualizado\" (contradiz as premissas) e \"o backup será concluído quando o sistema for atualizado\" (invenção, nada nas premissas fala de futuro). Note também que de (1) NÃO se pode concluir que o backup concluído implique sistema atualizado: isso seria afirmar o consequente, falácia clássica."
+          }
+        },
+        {
+          "titulo": "Raciocínio verbal, matemático e sequencial",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Três frentes do raciocínio lógico. VERBAL: operar com proposições em língua natural — negações, equivalências, quantificadores. MATEMÁTICO: resolver situações-problema com as operações e relações numéricas. SEQUENCIAL: descobrir o padrão que gera uma sequência de números, letras ou figuras e aplicá-lo.",
+            "explicacao": "No raciocínio VERBAL, o conteúdo decisivo são as equivalências e as negações: \"Se P então Q\" equivale a \"não Q então não P\" (contrapositiva) e a \"não P ou Q\"; a negação de \"P e Q\" é \"não P OU não Q\" e a de \"P ou Q\" é \"não P E não Q\" (Leis de De Morgan); a negação de \"todo A é B\" é \"algum A não é B\", e a de \"algum A é B\" é \"nenhum A é B\" — jamais \"nenhum\" para negar \"todo\". No SEQUENCIAL, teste nesta ordem: diferença constante (progressão aritmética), razão constante (progressão geométrica), diferenças das diferenças (sequência quadrática), alternância de duas sequências entrelaçadas, posição no alfabeto, e operações sobre o termo anterior. Em sequências de letras, converta para números (A=1, B=2...) antes de procurar o padrão.",
+            "exemplo": "(a) Negue: \"Todo servidor do Tribunal concluiu o treinamento.\"\n(b) Qual o próximo termo: 2, 6, 12, 20, 30, ___ ?",
+            "explicacao_exemplo": "Em (a), a negação correta é \"ALGUM servidor do Tribunal NÃO concluiu o treinamento\" — basta um contraexemplo para derrubar uma afirmação universal. Responder \"nenhum servidor concluiu\" é o erro clássico: isso não nega a frase, afirma algo muito mais forte, e as duas poderiam ser falsas ao mesmo tempo. Em (b), as diferenças entre termos consecutivos são 4, 6, 8, 10 — ou seja, crescem de 2 em 2. A próxima diferença é 12, logo o termo é 30 + 12 = 42. Confirmando por outro caminho: a sequência é n(n+1), isto é, 1×2, 2×3, 3×4, 4×5, 5×6, 6×7 = 42. Ter dois caminhos que convergem é o melhor controle de erro nesse tipo de item."
+          }
+        },
+        {
+          "titulo": "Orientação espacial e temporal",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Questões que exigem localizar objetos no espaço (posições relativas, rotações, reflexões, vistas de um sólido, deslocamentos em um mapa ou tabuleiro) ou no tempo (ordenação de eventos, cálculo de datas, dias da semana, fusos, intervalos).",
+            "explicacao": "Na parte ESPACIAL, a FCC cobra sobretudo: deslocamentos com mudança de direção (alguém anda tantos metros, vira à direita, e se pergunta a distância ou a direção final — resolve-se desenhando os eixos e, quando necessário, aplicando Pitágoras); planificação e dobradura de cubos; e espelhamento, lembrando que a reflexão inverte a lateralidade mas não o alto-baixo. Na parte TEMPORAL, o conteúdo-chave é a aritmética modular: para descobrir o dia da semana após N dias, divida N por 7 e use só o RESTO; para dias do mês, lembre que ano bissexto é múltiplo de 4, exceto os múltiplos de 100 que não sejam de 400. Converta sempre tudo para a mesma unidade antes de operar.",
+            "exemplo": "Hoje é terça-feira. Que dia da semana será daqui a 100 dias?",
+            "explicacao_exemplo": "Divida 100 por 7: 7 × 14 = 98, restando 2. As 14 semanas completas devolvem o mesmo dia da semana, então só o resto importa. Avance 2 dias a partir de terça: quarta (1), quinta (2). A resposta é quinta-feira. O erro frequente é usar o quociente (14) em vez do resto, ou contar o dia de hoje como o primeiro — o enunciado diz \"daqui a\", então a contagem começa no dia seguinte. Se a pergunta fosse sobre 100 dias ATRÁS, bastaria retroceder 2 dias a partir de terça: domingo."
+          }
+        },
+        {
+          "titulo": "Formação de conceitos e discriminação de elementos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Itens que pedem a identificação do critério que agrupa certos elementos e exclui outros — classificar, achar o intruso, completar um conjunto, ou reconhecer a propriedade comum a uma coleção de figuras, palavras ou números.",
+            "explicacao": "A estratégia é formular hipóteses de critério e testá-las contra TODOS os elementos, não só contra os primeiros. Os critérios mais usados pela banca: propriedade numérica (primo, par, múltiplo, quadrado perfeito), propriedade morfológica (número de sílabas, letras, acentuação), propriedade semântica (categoria a que pertence) e propriedade visual (simetria, número de lados, quantidade de traços). O cuidado central é que mais de um critério pode caber em parte do conjunto: a resposta é o critério que explica o conjunto INTEIRO. Em questões de \"qual não pertence ao grupo\", confirme que os demais quatro compartilham a propriedade antes de eliminar o quinto — às vezes o intruso é outro.",
+            "exemplo": "Qual elemento não pertence ao grupo? 2, 3, 5, 9, 11, 13",
+            "explicacao_exemplo": "O critério é \"números primos\": 2, 3, 5, 11 e 13 só são divisíveis por 1 e por si mesmos. O 9 é divisível por 3, logo é composto — é o intruso. Veja por que é preciso testar o conjunto todo: um candidato apressado poderia propor \"números ímpares\" e apontar o 2 como intruso, já que ele é o único par. A hipótese cai porque não explica a presença do 9, que é ímpar e está no grupo sem pertencer ao padrão. O critério correto é o que deixa exatamente um elemento de fora, e \"primos\" cumpre isso: 2 é primo, apesar de par — essa é justamente a armadilha."
+          }
+        },
+        {
+          "titulo": "Conclusões válidas a partir de hipóteses",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Avaliação da VALIDADE de um argumento: verificar se a conclusão decorre necessariamente das premissas, independentemente de as premissas serem verdadeiras no mundo real.",
+            "explicacao": "A distinção essencial, e muito cobrada, é entre VALIDADE e VERDADE. Um argumento é válido quando é impossível que as premissas sejam verdadeiras e a conclusão falsa — e isso vale mesmo que as premissas sejam absurdas. Um argumento com premissas verdadeiras e conclusão verdadeira pode ser inválido, se a conclusão não decorrer delas. Para testar validade há dois caminhos: (a) DIAGRAMAS DE EULER-VENN, indicados quando há quantificadores (\"todo\", \"algum\", \"nenhum\") — desenhe os conjuntos de todas as formas compatíveis com as premissas e veja se a conclusão se sustenta em TODAS; (b) TABELA-VERDADE ou teste da contradição, para argumentos com conectivos — suponha a conclusão falsa e as premissas verdadeiras; se isso gerar contradição, o argumento é válido. Lembre que \"algum A é B\" significa \"pelo menos um\", e admite inclusive que todos sejam.",
+            "exemplo": "Premissas: Todo analista é servidor. Algum servidor é lotado na área de TI.\nConclusão proposta: Algum analista é lotado na área de TI. O argumento é válido?",
+            "explicacao_exemplo": "Não é válido. Desenhe: o círculo dos analistas está inteiramente dentro do dos servidores (primeira premissa). A segunda premissa garante que o conjunto \"servidores\" intersecta \"lotados em TI\" — mas nada obriga essa interseção a ocorrer dentro da parte ocupada pelos analistas. É perfeitamente compatível com as premissas que todos os lotados em TI sejam servidores NÃO analistas, caso em que a conclusão seria falsa com premissas verdadeiras. Como existe ao menos um diagrama em que as premissas valem e a conclusão não, o argumento é inválido. É o padrão clássico: duas premissas em que o termo médio (\"servidor\") não está distribuído na premissa particular não autorizam conclusão particular sobre o subconjunto."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "02-matematica-e-raciocinio-logico.2",
+      "titulo": "Aritmética",
+      "itens": [
+        {
+          "titulo": "Números inteiros e racionais: operações",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Operações de adição, subtração, multiplicação, divisão e potenciação sobre os conjuntos dos inteiros (Z) e dos racionais (Q), com as regras de sinal, as propriedades e a ordem de resolução.",
+            "explicacao": "Os pontos que a FCC explora: regra de sinais (na multiplicação e divisão, sinais iguais dão positivo e diferentes dão negativo; na adição algébrica, soma-se quando os sinais coincidem e subtrai-se o menor do maior quando divergem, conservando o sinal do maior em módulo); potenciação com expoente negativo (inverte-se a base: a elevado a -n é 1 sobre a elevado a n) e expoente zero (resultado 1, para base não nula); propriedades das potências de mesma base (soma de expoentes no produto, subtração na divisão, produto no caso de potência de potência); e a distinção entre racional e irracional, sendo racional todo número que se escreve como fração de inteiros, o que inclui as dízimas periódicas. Atenção à diferença entre menos 2 ao quadrado, que é 4, e o oposto de 2 ao quadrado, que é menos 4: a presença ou ausência dos parênteses muda o resultado, e esse é um distrator recorrente.",
+            "exemplo": "Calcule: (-3)² - 3² + (-2)³ ÷ (-2)",
+            "explicacao_exemplo": "Resolva termo a termo. (-3)² = 9, porque a base negativa está entre parênteses e o expoente par elimina o sinal. Já 3², precedido do sinal de subtração, vale 9 e entra como menos 9 — o sinal não participa da potência. (-2)³ = -8, pois expoente ímpar conserva o sinal da base. Dividindo -8 por -2, sinais iguais, resultado +4. Somando: 9 - 9 + 4 = 4. O erro mais comum é tratar \"- 3²\" como \"(-3)²\" e obter 9 + 9, chegando a 22; o segundo é errar o sinal de (-2)³, supondo que toda base negativa gere resultado positivo."
+          }
+        },
+        {
+          "titulo": "Expressões numéricas",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Cadeias de operações combinadas cujo resultado depende da ordem correta de resolução e do respeito aos sinais de agrupamento.",
+            "explicacao": "A ordem é rígida e deve ser aplicada mecanicamente: primeiro resolvem-se os SINAIS DE AGRUPAMENTO, de dentro para fora — parênteses, depois colchetes, depois chaves; dentro de cada agrupamento, vale a mesma hierarquia de operações. A hierarquia é: (1) potenciação e radiciação; (2) multiplicação e divisão, na ordem em que aparecem, da esquerda para a direita; (3) adição e subtração, também da esquerda para a direita. O detalhe que derruba candidato é a regra da esquerda para a direita entre operações de mesmo nível: em 24 ÷ 4 × 2, o resultado é 12 e não 3, porque a divisão vem antes na leitura. Outro cuidado é o sinal de menos antes de um agrupamento, que inverte TODOS os sinais internos ao ser distribuído.",
+            "exemplo": "Calcule: 20 - [3 × (8 - 2²) + 6 ÷ 2]",
+            "explicacao_exemplo": "Comece pelo parêntese mais interno, respeitando a hierarquia dentro dele: 2² = 4, então 8 - 4 = 4. A expressão vira 20 - [3 × 4 + 6 ÷ 2]. Dentro dos colchetes, resolvem-se primeiro multiplicação e divisão: 3 × 4 = 12 e 6 ÷ 2 = 3, restando 20 - [12 + 3] = 20 - 15 = 5. Dois erros possíveis: somar 12 + 6 antes de dividir, obtendo 20 - 9 = 11; e resolver 8 - 2 antes da potência, obtendo 6² ou 36. A disciplina de anotar cada etapa numa linha nova, em vez de encadear mentalmente, é o que evita os dois."
+          }
+        },
+        {
+          "titulo": "Múltiplos e divisores",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Múltiplo de um número é o resultado de multiplicá-lo por um inteiro; divisor é todo número que o divide com resto zero. Deste tema decorrem o MMC (mínimo múltiplo comum) e o MDC (máximo divisor comum).",
+            "explicacao": "O conteúdo operacional é a fatoração em primos: todo número se decompõe de forma única em fatores primos, e dessa decomposição saem tanto o MMC quanto o MDC. MMC: produto dos fatores COMUNS E NÃO COMUNS, cada um com o MAIOR expoente. MDC: produto só dos fatores COMUNS, cada um com o MENOR expoente. Saber quando usar cada um é mais importante que calcular: problemas de ENCONTRO ou REPETIÇÃO SIMULTÂNEA (eventos que se repetem em ciclos diferentes e coincidem) pedem MMC; problemas de DIVISÃO EM PARTES IGUAIS E MÁXIMAS (repartir quantidades em grupos do maior tamanho possível, sem sobra) pedem MDC. Convém ter na memória os critérios de divisibilidade por 2, 3, 4, 5, 6, 8, 9, 10 e 11.",
+            "exemplo": "Dois sistemas executam rotinas automáticas: um a cada 12 minutos e outro a cada 18 minutos. Se ambos rodaram agora, em quanto tempo rodarão juntos novamente?",
+            "explicacao_exemplo": "É um problema de coincidência de ciclos, portanto MMC. Fatorando: 12 = 2² × 3 e 18 = 2 × 3². O MMC toma cada fator com o maior expoente: 2² × 3² = 4 × 9 = 36. Logo, voltam a rodar simultaneamente em 36 minutos. Repare por que não é MDC: o MDC de 12 e 18 é 6, que corresponde ao maior fator comum — resposta de um problema diferente, como \"qual o maior intervalo que divide exatamente os dois ciclos\". Confundir os dois é o erro mais frequente do tema, e o teste é perguntar: o problema junta ciclos (MMC) ou reparte quantidades (MDC)?"
+          }
+        },
+        {
+          "titulo": "Frações e operações com frações",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Representação de parte de um todo na forma de quociente entre dois inteiros, e as regras para somar, subtrair, multiplicar, dividir, comparar e simplificar essas representações.",
+            "explicacao": "Regras operatórias: para SOMAR ou SUBTRAIR é preciso igualar os denominadores, usando o MMC entre eles; para MULTIPLICAR, basta multiplicar numeradores entre si e denominadores entre si, simplificando antes quando possível; para DIVIDIR, conserva-se a primeira e multiplica-se pelo inverso da segunda. Fração de fração significa multiplicação. Para COMPARAR frações, iguale denominadores ou numeradores — com numeradores iguais, é maior a de menor denominador. Dois conceitos aparecem juntos nas provas: fração como OPERADOR (\"dois terços de 90\" significa multiplicar) e fração como RAZÃO (comparação entre duas grandezas). Toda dízima periódica é convertível em fração geratriz, o que é cobrado em questões sobre a natureza do número.",
+            "exemplo": "Em um setor com 90 processos, dois terços foram distribuídos e, dos distribuídos, três quintos já tiveram despacho. Quantos processos ainda não tiveram despacho?",
+            "explicacao_exemplo": "Dois terços de 90 são 60 processos distribuídos. Dos 60, três quintos tiveram despacho: três quintos de 60 são 36. Logo, 24 dos distribuídos ainda aguardam despacho, e há ainda 30 processos que sequer foram distribuídos (90 - 60). A resposta depende da leitura exata da pergunta: se ela é \"quantos distribuídos ainda não tiveram despacho\", a resposta é 24; se é \"quantos processos do setor ainda não tiveram despacho\", são 24 + 30 = 54. A FCC explora precisamente essa ambiguidade de referência, colocando ambos os valores entre as alternativas — por isso o passo decisivo é identificar sobre qual TOTAL a última fração incide."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "02-matematica-e-raciocinio-logico.3",
+      "titulo": "Proporcionalidade",
+      "itens": [
+        {
+          "titulo": "Razões e proporções",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "RAZÃO é o quociente entre duas grandezas comparáveis. PROPORÇÃO é a igualdade entre duas razões. Da proporção decorre a propriedade fundamental: o produto dos meios é igual ao produto dos extremos.",
+            "explicacao": "Além da multiplicação cruzada, a banca cobra as PROPRIEDADES DERIVADAS, que encurtam muito a resolução: numa proporção a/b = c/d, vale também (a+b)/b = (c+d)/d e (a-b)/b = (c-d)/d, e ainda (a+c)/(b+d) = a/b. Essas identidades resolvem em uma linha problemas em que se conhece a soma ou a diferença das partes, sem precisar montar sistema. É preciso distinguir grandezas DIRETAMENTE proporcionais (crescem juntas; o quociente entre elas é constante) de INVERSAMENTE proporcionais (uma cresce e a outra diminui; o produto entre elas é constante). Razões especiais que aparecem em prova: escala, velocidade média (distância total sobre tempo total, nunca a média das velocidades) e densidade.",
+            "exemplo": "Dois servidores dividem 480 processos na razão de 3 para 5. Quantos processos cabem a cada um?",
+            "explicacao_exemplo": "Chame as partes de 3k e 5k. A soma é 8k = 480, logo k = 60, e as partes são 180 e 300. O mesmo resultado sai pela propriedade da soma: se a/b = 3/5, então a/(a+b) = 3/8, e 3/8 de 480 é 180. O segundo caminho é mais rápido e menos sujeito a erro, porque evita montar e resolver uma equação. O deslize típico é dividir 480 por 3 e por 5 separadamente, ou tomar 3/5 de 480 (que daria 288) como se a razão fosse entre a parte e o total — mas 3 para 5 compara as duas PARTES entre si, e o total corresponde a 8, não a 5."
+          }
+        },
+        {
+          "titulo": "Divisão em partes proporcionais",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Repartição de uma quantidade total em parcelas que guardem entre si uma relação proporcional dada — direta, inversa ou composta (proporcional a dois ou mais critérios ao mesmo tempo).",
+            "explicacao": "Na divisão DIRETAMENTE proporcional, some os índices e distribua o total conforme a fração de cada um. Na INVERSAMENTE proporcional, substitua cada índice pelo seu inverso e então divida diretamente — é o único ajuste necessário, e esquecê-lo é o erro central do tema. Na divisão COMPOSTA, multiplique os índices de cada critério para formar um índice único por parcela. Um atalho útil: calcule a CONSTANTE DE PROPORCIONALIDADE k, dividindo o total pela soma dos índices (ou dos inversos), e depois multiplique k por cada índice; isso evita refazer frações a cada parcela. Problemas de rateio de despesa, divisão de lucro por capital e tempo, e distribuição de tarefas por produtividade caem nesse formato.",
+            "exemplo": "Uma gratificação de R$ 1.300,00 será dividida entre três servidores de forma inversamente proporcional ao número de faltas: 2, 3 e 6 faltas. Quanto recebe cada um?",
+            "explicacao_exemplo": "Por ser inversamente proporcional, os índices viram 1/2, 1/3 e 1/6. Reduzindo ao mesmo denominador (6): 3/6, 2/6 e 1/6, cuja soma é 6/6. Os índices equivalentes são, portanto, 3, 2 e 1, somando 6. A constante é 1300 ÷ 6... que não é inteira, então mantenha a forma fracionária: cada parte vale 1300/6 ≈ 216,67, e as parcelas são 650,00, 433,33 e 216,67. Somando, confere-se 1.300,00. O erro clássico seria dividir diretamente por 2, 3 e 6, premiando quem faltou mais — exatamente o oposto do enunciado. Inverter os índices ANTES de qualquer conta é o passo que não pode ser pulado."
+          }
+        },
+        {
+          "titulo": "Regra de três simples",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Técnica para encontrar um valor desconhecido a partir de três valores conhecidos, quando duas grandezas são proporcionais entre si. É simples quando envolve apenas duas grandezas e composta quando envolve três ou mais.",
+            "explicacao": "O procedimento: organize os dados em duas colunas, uma para cada grandeza, com as unidades alinhadas; identifique se a proporcionalidade é DIRETA ou INVERSA; monte a proporção e resolva por multiplicação cruzada. Na regra de três inversa, inverta uma das razões antes de cruzar. O teste de direção é funcional, não decorativo: aumente mentalmente a primeira grandeza e pergunte o que acontece com a segunda — se aumenta junto, é direta; se diminui, é inversa. Mais trabalhadores para a mesma obra, menos tempo: inversa. Mais horas trabalhadas, mais produção: direta. Na regra de três COMPOSTA, analise a relação de cada grandeza com a INCÓGNITA separadamente, uma de cada vez, mantendo as demais fixas, e inverta só as razões inversas.",
+            "exemplo": "Quatro servidores digitalizam 600 processos em 10 dias. Em quantos dias 6 servidores digitalizam os mesmos 600 processos, no mesmo ritmo?",
+            "explicacao_exemplo": "As grandezas são número de servidores e número de dias, com a quantidade de processos fixa. Mais servidores significa menos dias, logo a proporcionalidade é INVERSA. Monte 4/6 = x/10 na forma direta e inverta: 4 × 10 = 6 × x, portanto x = 40/6 ≈ 6,67 dias. Arredondando no contexto, 6 servidores levariam cerca de 6 dias e 16 horas. O erro padrão é montar como direta (4/6 = 10/x), o que daria 15 dias — resultado absurdo, pois mais gente trabalhando não pode aumentar o prazo. Esse teste de plausibilidade no fim é obrigatório: se o resultado contraria o bom senso, a direção da proporcionalidade foi trocada."
+          }
+        },
+        {
+          "titulo": "Porcentagem, acréscimos e descontos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Porcentagem é uma razão de denominador 100. Acréscimos e descontos sucessivos são aplicações encadeadas dessa razão sobre valores que mudam a cada etapa.",
+            "explicacao": "A ferramenta central é o FATOR DE MULTIPLICAÇÃO: um acréscimo de i por cento equivale a multiplicar por (1 + i/100) e um desconto de i por cento, a multiplicar por (1 - i/100). Com isso, variações SUCESSIVAS se resolvem multiplicando os fatores, nunca somando os percentuais. É daí que vem o resultado contraintuitivo mais cobrado: um aumento de 20% seguido de um desconto de 20% não devolve o valor original, e sim 96% dele, porque 1,20 × 0,80 = 0,96. Outro ponto é a diferença entre VARIAÇÃO PERCENTUAL e PONTO PERCENTUAL: se uma taxa sobe de 20% para 25%, o aumento é de 5 pontos percentuais, mas de 25% em termos relativos. Também cai o cálculo do valor original a partir do valor final, que exige DIVIDIR pelo fator, não aplicar o percentual sobre o valor já alterado.",
+            "exemplo": "Um equipamento teve o preço reajustado em 25% e, depois, recebeu desconto de 20%. O preço final é maior, menor ou igual ao inicial?",
+            "explicacao_exemplo": "Os fatores são 1,25 e 0,80. Multiplicando: 1,25 × 0,80 = 1,00, isto é, o preço final é exatamente IGUAL ao inicial. Esse é um dos poucos pares em que as variações se anulam, e a FCC o usa justamente porque o candidato tende a responder \"maior\" (somando 25 e subtraindo 20, daria +5%) ou \"menor\". Verifique com número concreto: R$ 100,00 sobem para R$ 125,00; 20% de 125 são 25, e 125 - 25 = 100. Repare que o desconto incide sobre o valor JÁ REAJUSTADO, que é maior — por isso o mesmo percentual retira mais reais do que o acréscimo havia somado em termos relativos. Trabalhar sempre com fatores, e nunca somar percentuais, elimina a classe inteira desse erro."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "02-matematica-e-raciocinio-logico.4",
+      "titulo": "Noções de Estatística",
+      "itens": [
+        {
+          "titulo": "Média aritmética simples e ponderada, moda e mediana",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Medidas de TENDÊNCIA CENTRAL, que resumem um conjunto de dados por um valor representativo. MÉDIA: soma dividida pela quantidade (simples) ou soma dos produtos valor × peso dividida pela soma dos pesos (ponderada). MEDIANA: valor que ocupa a posição central nos dados ORDENADOS. MODA: valor de maior frequência.",
+            "explicacao": "Cada medida responde a uma pergunta diferente, e a prova cobra justamente a escolha adequada. A MÉDIA é sensível a valores extremos (outliers), e por isso distorce em distribuições assimétricas — um único salário muito alto puxa a média de um setor inteiro. A MEDIANA é resistente a extremos, o que a torna preferível em dados de renda; com número PAR de elementos, é a média dos dois centrais. A MODA pode não existir (nenhuma repetição), ser única (unimodal) ou múltipla (bimodal, multimodal), e é a única aplicável a variáveis qualitativas. Atenção a um ponto de alta recorrência na FCC: o cálculo da média ponderada aparece disfarçado em tabelas de frequência, em que o \"peso\" é a frequência de cada valor — e também é exatamente assim que se calcula a nota desta prova, com peso 1 para Conhecimentos Gerais e peso 2 para Específicos.",
+            "exemplo": "Um candidato acertou nota 5,0 em Conhecimentos Gerais (peso 1) e 7,0 em Conhecimentos Específicos (peso 2). Qual a média ponderada? E qual a mediana do conjunto 2, 3, 3, 8, 50?",
+            "explicacao_exemplo": "Média ponderada: (5,0 × 1 + 7,0 × 2) ÷ (1 + 2) = (5 + 14) ÷ 3 = 19 ÷ 3 ≈ 6,33 — acima do corte de 6,00 do edital. Note que a média SIMPLES seria 6,00, exatamente no limite: o peso dobrado da prova específica é o que define a aprovação, e por isso ela vale o dobro do esforço de estudo. No segundo conjunto, já ordenado, há 5 elementos e o central é o terceiro: a mediana é 3. A média, porém, é (2+3+3+8+50)÷5 = 13,2, valor que não representa nenhum dado típico do conjunto — o 50 a distorceu. É a demonstração prática de por que a mediana resiste a outliers e a média não. A moda aqui é 3, o único valor repetido."
+          }
+        },
+        {
+          "titulo": "Desvio médio, amplitude, variância e desvio padrão",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Medidas de DISPERSÃO, que indicam o quanto os dados se afastam da tendência central. AMPLITUDE: maior valor menos menor valor. DESVIO MÉDIO: média dos afastamentos em módulo em relação à média. VARIÂNCIA: média dos quadrados desses afastamentos. DESVIO PADRÃO: raiz quadrada da variância.",
+            "explicacao": "A lógica da sequência explica a razão de cada uma. A amplitude é simples mas frágil, pois usa apenas dois valores e ignora o resto. O desvio médio usa todos os dados, mas o módulo é algebricamente inconveniente. A variância resolve isso elevando ao quadrado — só que o resultado fica em unidade AO QUADRADO (reais ao quadrado, dias ao quadrado), o que não é interpretável; daí extrair a raiz e obter o desvio padrão, de volta à unidade original. Pontos cobrados: a soma dos desvios em relação à média é SEMPRE ZERO (por isso é necessário o módulo ou o quadrado); desvio padrão zero significa que todos os valores são iguais; somar uma constante a todos os dados NÃO altera a dispersão, mas multiplicar todos por uma constante multiplica o desvio padrão por essa constante; e a distinção entre variância populacional (divide por n) e amostral (divide por n - 1).",
+            "exemplo": "Conjunto A: 10, 10, 10, 10. Conjunto B: 4, 8, 12, 16. Compare média e desvio padrão.",
+            "explicacao_exemplo": "Ambos têm média 10: no conjunto B, (4+8+12+16)÷4 = 40÷4 = 10. Mas a dispersão é radicalmente diferente. Em A, todos os valores coincidem com a média, os desvios são todos zero, logo a variância e o desvio padrão são ZERO. Em B, os desvios são -6, -2, +2 e +6; seus quadrados são 36, 4, 4 e 36, somando 80; a variância populacional é 80÷4 = 20 e o desvio padrão é a raiz de 20, cerca de 4,47. Confirme que a soma dos desvios dá zero: -6 -2 +2 +6 = 0, o que justifica elevar ao quadrado. A conclusão é a que a FCC quer: duas distribuições podem ter a MESMA média e serem completamente distintas, e é a medida de dispersão que revela isso — por isso média sem desvio padrão informa pouco."
+          }
+        },
+        {
+          "titulo": "Leitura de gráficos (histogramas, setores, infográficos) e tabelas",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Extração e comparação de informações apresentadas em representações visuais de dados: gráfico de barras ou colunas, de linhas, de setores (pizza), histograma, e tabelas de frequência simples ou cruzada.",
+            "explicacao": "Cada formato tem uma finalidade, e identificá-la já responde parte da questão. BARRAS/COLUNAS comparam categorias distintas; LINHAS mostram evolução ao longo do tempo; SETORES exibem composição de um todo, e por isso sempre somam 100%; HISTOGRAMA representa a distribuição de uma variável CONTÍNUA em classes, com as barras encostadas, diferindo do gráfico de barras comum, em que elas são separadas. A rotina de leitura segura: (1) leia o título e as unidades antes dos números — milhares, milhões, percentuais; (2) confira se o eixo vertical começa em zero, pois truncá-lo exagera visualmente as diferenças; (3) distinga valor ABSOLUTO de valor RELATIVO, que é a armadilha mais frequente, já que um percentual maior sobre uma base menor pode significar menos casos; (4) em tabelas cruzadas, verifique se o percentual pedido é sobre o total geral, sobre a linha ou sobre a coluna.",
+            "exemplo": "Em 2025, a unidade A julgou 1.200 processos, com alta de 50% sobre 2024. A unidade B julgou 3.000, com alta de 10%. Qual unidade cresceu mais?",
+            "explicacao_exemplo": "Depende de qual \"mais\" se pergunta, e é exatamente isso que a questão testa. Em termos RELATIVOS, a unidade A cresceu mais: 50% contra 10%. Em termos ABSOLUTOS, a unidade B cresceu mais: A saiu de 800 para 1.200, somando 400 processos (pois 1200 ÷ 1,5 = 800); B saiu de 3000 ÷ 1,1 ≈ 2.727 para 3.000, somando cerca de 273 — ou seja, aqui A também venceu em absoluto. Refaça com outros números e o conflito aparece: um crescimento de 50% sobre 100 são 50 casos, enquanto 10% sobre 10.000 são 1.000. A lição operacional é nunca responder a comparações percentuais sem checar as BASES, e observar se o enunciado pede variação percentual ou número de casos."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

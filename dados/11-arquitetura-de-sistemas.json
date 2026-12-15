@@ -1,0 +1,64 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "11-arquitetura-de-sistemas",
+  "area": "Conhecimentos Específicos",
+  "disciplina": "Arquitetura de Sistemas",
+  "peso": 2,
+  "prioridade": "media",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "11-arquitetura-de-sistemas.1",
+      "titulo": "Arquiteturas",
+      "itens": [
+        {
+          "titulo": "Multicamadas",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Estilo arquitetural que organiza o sistema em camadas horizontais de responsabilidade, cada uma dependendo apenas da camada imediatamente inferior. O arranjo clássico tem três camadas: apresentação, negócio e dados.",
+            "explicacao": "A distinção mais cobrada é entre CAMADA LÓGICA (layer) e CAMADA FÍSICA (tier): layer é separação de responsabilidade no código; tier é separação de implantação em máquinas ou processos distintos. Uma aplicação pode ter três layers e rodar em um único tier. ARQUITETURA EM TRÊS CAMADAS: apresentação (interface), aplicação/negócio (regras) e dados (persistência), com a regra de que a apresentação não acessa o banco diretamente. Vantagens: separação de responsabilidades, testabilidade, substituição independente de tecnologia por camada e reuso da camada de negócio por múltiplas interfaces. Desvantagens: latência adicional por atravessar camadas e o chamado \"antipadrão da arquitetura em sumidouro\", em que uma requisição percorre todas as camadas sem que nenhuma agregue lógica. Variantes modernas: ARQUITETURA HEXAGONAL (portas e adaptadores) e ARQUITETURA LIMPA, que invertem a dependência de modo que o domínio não dependa de infraestrutura, e sim o contrário.",
+            "exemplo": "Em um sistema de peticionamento, a tela chama diretamente uma consulta SQL para verificar se o prazo está aberto. Que princípio foi violado e qual o impacto?",
+            "explicacao_exemplo": "Violou-se a separação de camadas: a camada de APRESENTAÇÃO acessou a camada de DADOS pulando a de NEGÓCIO, onde a regra do prazo deveria residir. Os impactos são concretos. A regra fica duplicada: quando o mesmo cálculo for necessário na API, no serviço em lote ou no aplicativo móvel, será reescrito — e as cópias divergirão. A regra fica inauditável: não há um ponto único onde conferir como o prazo é apurado, o que é especialmente grave em matéria processual. E a regra fica intestável isoladamente, pois só se verifica pela interface. A correção é mover a verificação para um serviço de domínio, que a apresentação invoca. Esse é o cenário padrão da questão sobre violação de camadas."
+          }
+        },
+        {
+          "titulo": "Cliente-servidor",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Modelo em que o processamento se distribui entre um SERVIDOR, que mantém recursos e atende solicitações, e CLIENTES, que as requisitam. A comunicação é iniciada pelo cliente e segue um protocolo acordado.",
+            "explicacao": "Classificação cobrada: CLIENTE GORDO (fat client), que concentra lógica de negócio na estação, exigindo instalação e atualização em cada máquina e dificultando a manutenção; e CLIENTE MAGRO (thin client), que apenas apresenta a interface, com a lógica no servidor — modelo das aplicações web. ARQUITETURA DE DUAS CAMADAS tem o cliente conversando diretamente com o banco, o que expõe credenciais, dificulta o controle de acesso e limita a escalabilidade pelo número de conexões; de TRÊS CAMADAS interpõe o servidor de aplicação, resolvendo esses pontos. Contrasta-se o modelo com o PONTO A PONTO (P2P), em que cada nó é simultaneamente cliente e servidor, sem centralização. Características: o servidor é passivo e aguarda; o cliente é ativo e inicia; e a comunicação tende a ser síncrona do tipo requisição-resposta, em oposição ao modelo assíncrono de mensageria, cobrado no tópico da PDPJ-Br.",
+            "exemplo": "Um sistema legado em Delphi conecta-se diretamente ao Oracle, com a string de conexão no executável instalado em 300 estações. Quais os problemas e como migrar?",
+            "explicacao_exemplo": "É arquitetura de DUAS CAMADAS com cliente gordo, e os problemas são quatro. SEGURANÇA: a credencial do banco está em cada estação e pode ser extraída do executável ou do arquivo de configuração, dando acesso direto aos dados. ESCALABILIDADE: 300 conexões diretas e permanentes ao Oracle consomem recursos que um pool centralizado economizaria. MANUTENÇÃO: cada correção exige redistribuir o executável para 300 máquinas. E CONTROLE: as regras de negócio estão replicadas nos clientes, sem ponto único de auditoria. A migração natural é para TRÊS CAMADAS: expor as operações como API REST em um servidor de aplicação que detém as credenciais e o pool, transformando o Delphi em cliente magro que apenas consome a API — o que preserva a interface existente enquanto a lógica é movida, permitindo migração gradual."
+          }
+        },
+        {
+          "titulo": "Objetos distribuídos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Modelo em que objetos residentes em processos ou máquinas diferentes invocam métodos uns dos outros como se fossem locais, com a infraestrutura cuidando da serialização, do transporte e da localização.",
+            "explicacao": "Tecnologias cobradas: CORBA (padrão do OMG, com IDL — linguagem de definição de interface — e ORB como barramento, independente de linguagem), RMI (Remote Method Invocation, exclusivo de Java, com stub no cliente e skeleton no servidor), DCOM (Microsoft) e, posteriormente, os WEB SERVICES. Conceitos: MARSHALLING e unmarshalling (serializar e desserializar parâmetros), PROXY local que representa o objeto remoto, serviço de NOMES para localizar objetos (JNDI, Naming Service). A CRÍTICA que a prova cobra é a das \"falácias da computação distribuída\" de Peter Deutsch: tratar chamada remota como se fosse local ignora que a rede não é confiável, a latência não é zero, a banda não é infinita e a topologia muda. O resultado é acoplamento forte e desempenho ruim. Foi por isso que o modelo cedeu lugar a abordagens que assumem a distribuição explicitamente — REST, mensageria assíncrona e, no caso da PDPJ-Br, microsserviços com APIs RESTful.",
+            "exemplo": "Por que chamadas remotas \"transparentes\", em que o código não distingue local de remoto, são consideradas um antipadrão?",
+            "explicacao_exemplo": "Porque a transparência esconde diferenças que não desaparecem. Uma chamada local é praticamente instantânea e não falha por rede; uma remota pode levar centenas de milissegundos, falhar por indisponibilidade, expirar por tempo limite ou — o pior caso — ser executada no servidor sem que a resposta chegue, deixando o cliente sem saber se o efeito ocorreu. Quando o código não evidencia essa diferença, desenvolvedores escrevem laços que fazem milhares de chamadas remotas uma a uma, produzindo o problema de \"N+1 chamadas\", e omitem tratamento de falha parcial, tempo limite, nova tentativa e idempotência. A conclusão esperada é que a distribuição deve ser EXPLÍCITA no projeto: APIs de granularidade grossa, operações idempotentes, tempos limite, disjuntores (circuit breakers) e comunicação assíncrona onde couber."
+          }
+        },
+        {
+          "titulo": "SOA: conceitos e fundamentos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Service-Oriented Architecture: estilo arquitetural que organiza funcionalidades de negócio como SERVIÇOS autônomos, com contratos bem definidos, fracamente acoplados, reutilizáveis e passíveis de composição.",
+            "explicacao": "PRINCÍPIOS de Thomas Erl: contrato padronizado, baixo acoplamento, abstração, reusabilidade, autonomia, ausência de estado, descobribilidade e componibilidade. Elementos: contrato de serviço (WSDL no modelo clássico), registro para descoberta (UDDI) e, no SOA corporativo, o ESB (Enterprise Service Bus), barramento que faz roteamento, transformação de formato, orquestração e mediação entre sistemas heterogêneos. Distinção cobrada: ORQUESTRAÇÃO tem um maestro central que coordena a sequência (BPEL); COREOGRAFIA dispensa coordenador, e cada serviço reage a eventos. A comparação com MICROSSERVIÇOS é o item mais frequente: ambos são orientados a serviços, mas o SOA clássico tende a serviços de granularidade maior, compartilhamento de banco de dados, ESB inteligente e governança centralizada, enquanto microsserviços adotam granularidade fina, banco por serviço, \"canos burros e pontas inteligentes\", implantação independente e governança descentralizada. A PDPJ-Br, citada neste edital, adota o modelo de microsserviços.",
+            "exemplo": "Diferencie ESB de API Gateway, ambos posicionados entre consumidores e serviços.",
+            "explicacao_exemplo": "O ESB é um componente INTELIGENTE e central: além de rotear, ele transforma formatos, aplica regras de negócio de integração, orquestra chamadas a vários serviços e media protocolos distintos. Essa concentração é também sua fraqueza — vira ponto único de falha, gargalo de desempenho e gargalo organizacional, porque toda integração nova depende da equipe do barramento. O API GATEWAY é deliberadamente MAIS SIMPLES: cuida de preocupações transversais na borda — autenticação, autorização, limitação de taxa, roteamento, agregação leve, métricas e cache — sem abrigar regra de negócio, que permanece nos serviços. É a aplicação do lema \"canos burros, pontas inteligentes\". Na arquitetura da PDPJ-Br, esse papel é exercido pelo gateway em conjunto com o Service Discovery, e não por um ESB."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

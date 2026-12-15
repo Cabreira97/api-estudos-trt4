@@ -1,0 +1,234 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "09-desenvolvimento-web-e-mobile",
+  "area": "Conhecimentos Específicos",
+  "disciplina": "Desenvolvimento Web e Mobile",
+  "peso": 2,
+  "prioridade": "baixa",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "09-desenvolvimento-web-e-mobile.1",
+      "titulo": "Front-end",
+      "itens": [
+        {
+          "titulo": "HTML5",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Linguagem de marcação que estrutura o conteúdo de páginas web. A versão 5, hoje mantida como padrão vivo pelo WHATWG, acrescentou semântica, multimídia nativa, formulários mais ricos e APIs de navegador.",
+            "explicacao": "Pontos cobrados: ELEMENTOS SEMÂNTICOS — `header`, `nav`, `main`, `section`, `article`, `aside`, `footer`, `figure`, `figcaption`, `time` —, que substituem a antiga prática de usar `div` para tudo e são decisivos para ACESSIBILIDADE e para indexação; MULTIMÍDIA nativa com `audio`, `video` e `canvas`, dispensando plug-ins; FORMULÁRIOS, com os tipos `email`, `date`, `number`, `url`, `tel`, `range`, `color` e os atributos `required`, `pattern`, `placeholder`, `min`, `max`, `autocomplete` e `novalidate`; APIs como Web Storage (`localStorage`, que persiste, e `sessionStorage`, que expira com a aba), Geolocation, Web Workers e Drag and Drop. Dois temas de interseção com outros tópicos do edital: ACESSIBILIDADE, com atributos ARIA, texto alternativo em imagens e associação de `label` a campos — exigência legal no setor público, por força da Lei Brasileira de Inclusão e da Resolução CNJ nº 401/2021; e SEGURANÇA, lembrando que a validação feita no HTML é apenas de usabilidade e jamais dispensa a validação no servidor.",
+            "exemplo": "<form>\n  <label for=\"cpf\">CPF</label>\n  <input id=\"cpf\" name=\"cpf\" type=\"text\"\n         pattern=\"\\d{11}\" required\n         aria-describedby=\"dica-cpf\">\n  <small id=\"dica-cpf\">Somente números, 11 dígitos.</small>\n</form>",
+            "explicacao_exemplo": "O trecho reúne três boas práticas e uma ressalva. O `label` com `for` apontando para o `id` do campo é o que permite ao leitor de tela anunciar o rótulo ao focar o input, e também amplia a área de clique — associação obrigatória em acessibilidade. O `aria-describedby` vincula a dica ao campo, de modo que ela seja lida junto. O `pattern` e o `required` dão validação imediata no navegador, melhorando a experiência. A ressalva: essa validação é puramente de CLIENTE e pode ser contornada em segundos, desativando o JavaScript, removendo o atributo pelas ferramentas de desenvolvedor ou enviando a requisição diretamente por um cliente HTTP. Toda regra precisa ser reaplicada no servidor — é o erro conceitual que a FCC cobra ao perguntar se a validação HTML5 substitui a do back-end."
+          }
+        },
+        {
+          "titulo": "CSS3",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Linguagem de folhas de estilo que define a apresentação dos documentos HTML. O CSS3 é modularizado, e seus módulos evoluem de forma independente — Flexbox, Grid, Transforms, Animations, Media Queries, entre outros.",
+            "explicacao": "Conteúdos centrais. SELETORES e sua ESPECIFICIDADE, calculada como (inline, IDs, classes/atributos/pseudoclasses, elementos): `!important` sobrepõe tudo, depois estilo inline, depois ID, depois classe, depois elemento; empate resolve-se pela ordem de declaração. MODELO DE CAIXA: `content`, `padding`, `border` e `margin`, com a diferença essencial entre `box-sizing: content-box` (padrão, em que largura não inclui padding nem borda) e `border-box` (em que inclui) — e o COLAPSO de margens verticais entre elementos adjacentes. POSICIONAMENTO: `static`, `relative`, `absolute`, `fixed` e `sticky`. LAYOUT: Flexbox para uma dimensão (`display: flex`, `justify-content` no eixo principal, `align-items` no transversal) e Grid para duas dimensões (`grid-template-columns`, `grid-area`, `gap`). RESPONSIVIDADE com media queries e abordagem mobile-first. Ainda: unidades relativas (`rem`, `em`, `%`, `vw`, `vh`), variáveis CSS (`--cor: #000; var(--cor)`), transições e animações.",
+            "exemplo": "Dado `<p class=\"aviso\" id=\"principal\">`, qual regra vence?\n\np { color: blue; }\n.aviso { color: green; }\n#principal { color: red; }\np.aviso { color: orange; }",
+            "explicacao_exemplo": "Vence `#principal`, e o texto fica VERMELHO. O cálculo de especificidade é posicional, não cumulativo por quantidade: `#principal` vale (0,1,0,0); `p.aviso` vale (0,0,1,1); `.aviso` vale (0,0,1,0); e `p` vale (0,0,0,1). Como a coluna de IDs é comparada antes das demais, um único ID supera qualquer combinação de classes e elementos — mesmo que houvesse dez classes no seletor. A ordem no arquivo só desempataria entre seletores de especificidade IDÊNTICA. É por isso que a boa prática recomenda evitar seletores por ID em folhas de estilo: eles criam um teto difícil de sobrepor sem recorrer a `!important`, que é o último recurso e torna a manutenção penosa."
+          }
+        },
+        {
+          "titulo": "Bootstrap 5",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Framework front-end de código aberto que fornece sistema de grade responsivo, componentes de interface prontos e classes utilitárias. A versão 5 removeu a dependência do jQuery e abandonou o suporte ao Internet Explorer.",
+            "explicacao": "O SISTEMA DE GRADE é o conteúdo mais cobrado: baseia-se em um contêiner (`container` ou `container-fluid`), linhas (`row`) e colunas (`col`), com DOZE colunas por linha. Os pontos de quebra (breakpoints) da versão 5 são seis: xs (menor que 576px, sem sufixo), sm (576px), md (768px), lg (992px), xl (1200px) e xxl (1400px) — o xxl é novidade da versão 5. As classes são CUMULATIVAS e valem do breakpoint declarado PARA CIMA, o que implementa a lógica mobile-first. Outras mudanças da versão 5: substituição de `left`/`right` por `start`/`end` nas classes utilitárias, para suportar idiomas da direita para a esquerda; Popper atualizado; novo sistema de formulários; e uso de atributos `data-bs-` em vez de `data-`. Componentes frequentes: navbar, card, modal, alert, badge, table, pagination, accordion e toast. Utilitários: espaçamento (`m-3`, `p-2`), display, flex, cores e tipografia.",
+            "exemplo": "<div class=\"row\">\n  <div class=\"col-12 col-md-6 col-lg-4\">A</div>\n  <div class=\"col-12 col-md-6 col-lg-4\">B</div>\n  <div class=\"col-12 col-md-12 col-lg-4\">C</div>\n</div>",
+            "explicacao_exemplo": "O comportamento muda em três faixas. Em telas pequenas (abaixo de 768px), `col-12` faz cada bloco ocupar as doze colunas, empilhando A, B e C verticalmente. A partir de 768px (md), A e B passam a ocupar seis colunas cada e dividem a primeira linha, enquanto C, com `col-md-12`, vai sozinho para a linha seguinte. A partir de 992px (lg), os três recebem quatro colunas e cabem na mesma linha, pois 4 + 4 + 4 = 12. O princípio que a prova cobra é o da cumulatividade mobile-first: `col-md-6` vale de 768px para cima até ser sobrescrito por `col-lg-4`, e a ausência de `col-sm` faz prevalecer o `col-12`. Se a soma das colunas ultrapassasse 12, o excedente quebraria para a linha de baixo automaticamente."
+          }
+        },
+        {
+          "titulo": "JavaScript",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Linguagem interpretada, de tipagem dinâmica e fraca, multiparadigma, executada originalmente no navegador e hoje também no servidor. Segue a especificação ECMAScript.",
+            "explicacao": "Pontos cobrados. DECLARAÇÕES: `var` tem escopo de FUNÇÃO e sofre hoisting com valor `undefined`; `let` e `const` têm escopo de BLOCO e ficam na zona morta temporal até a declaração; `const` impede a reatribuição, não a mutação do objeto. TIPOS: `undefined` (não atribuído) versus `null` (ausência intencional); e a coerção que torna `==` traiçoeiro, razão de se usar sempre `===`. FUNÇÕES: de primeira classe, closures, e a diferença entre função tradicional e ARROW FUNCTION, que não tem `this` próprio — herda o do escopo léxico —, o que resolve o problema clássico do `this` em callbacks. ASSINCRONISMO: event loop com pilha, fila de tarefas e microtarefas; callbacks, Promises (`then`/`catch`/`finally`, `Promise.all`) e `async`/`await`. Ainda: desestruturação, spread e rest, módulos ES, `map`/`filter`/`reduce`, e manipulação do DOM com `querySelector` e `addEventListener`.",
+            "exemplo": "for (var i = 0; i < 3; i++) {\n  setTimeout(() => console.log(i), 0);\n}\n// imprime 3, 3, 3\n\nfor (let j = 0; j < 3; j++) {\n  setTimeout(() => console.log(j), 0);\n}\n// imprime 0, 1, 2",
+            "explicacao_exemplo": "O primeiro laço imprime 3 três vezes porque `var` tem escopo de FUNÇÃO: existe uma única variável `i`, compartilhada pelas três closures. Os `setTimeout` só executam depois que a pilha esvazia, momento em que o laço já terminou e `i` vale 3. O segundo laço imprime 0, 1 e 2 porque `let` tem escopo de BLOCO e o JavaScript cria uma NOVA ligação de `j` a cada iteração, de modo que cada closure captura sua própria cópia. O exemplo cobra dois conceitos ao mesmo tempo — escopo e event loop — e é um dos mais recorrentes em prova. Antes do ES6, a solução era criar um escopo artificial com função imediatamente invocada (IIFE), prática que `let` tornou desnecessária."
+          }
+        },
+        {
+          "titulo": "TypeScript",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Superconjunto tipado do JavaScript, desenvolvido pela Microsoft, que adiciona sistema de tipos estático verificado em tempo de compilação e transpila para JavaScript puro.",
+            "explicacao": "Ponto conceitual central: a verificação de tipos ocorre APENAS em tempo de compilação; o JavaScript gerado não carrega tipo algum, de modo que não há validação em tempo de execução — se o dado vier de uma API com formato diferente do declarado, nada impedirá o erro. Recursos cobrados: anotações de tipo em variáveis, parâmetros e retorno; tipos primitivos mais `any` (desliga a verificação, deve ser evitado), `unknown` (exige estreitamento antes do uso, alternativa segura a `any`), `never` e `void`; INTERFACES e TYPE ALIASES, com a diferença de que interfaces admitem declaração incremental (merging) e são preferidas para contratos de objeto; tipos de UNIÃO (`string | number`) e INTERSEÇÃO; genéricos; `enum`; tipos utilitários (`Partial`, `Required`, `Readonly`, `Pick`, `Omit`, `Record`); estreitamento por guardas de tipo; e o modo `strict` do `tsconfig.json`, que ativa `strictNullChecks` e correlatos.",
+            "exemplo": "interface Processo {\n  numero: string;\n  valorCausa?: number;   // opcional\n}\n\nfunction exibir(p: Processo): string {\n  return `${p.numero}: ${p.valorCausa.toFixed(2)}`; // ERRO de compilação\n}",
+            "explicacao_exemplo": "A última linha não compila com `strictNullChecks` ativo, e o erro é exatamente o ponto do exemplo: `valorCausa` foi declarado OPCIONAL com `?`, logo seu tipo real é `number | undefined`, e chamar `toFixed` sobre algo que pode ser `undefined` é inseguro. O compilador obriga a tratar o caso antes do uso — por exemplo com `p.valorCausa?.toFixed(2) ?? \"não informado\"` ou com uma guarda `if (p.valorCausa !== undefined)`. É assim que o TypeScript previne, em tempo de compilação, a classe de erro mais comum do JavaScript, o acesso a propriedade de valor indefinido. E vale reter a contrapartida: se esse objeto viesse de uma API, a declaração `Processo` seria apenas uma PROMESSA — o TypeScript não valida o JSON recebido, o que exige validação em tempo de execução por biblioteca própria."
+          }
+        },
+        {
+          "titulo": "React, React Native, Angular, jQuery, Vue.js",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de bibliotecas e frameworks de interface. REACT é uma biblioteca de UI baseada em componentes e DOM virtual; REACT NATIVE aplica o mesmo modelo a aplicativos móveis nativos; ANGULAR é um framework completo e opinativo baseado em TypeScript; VUE.JS é um framework progressivo; JQUERY é uma biblioteca legada de manipulação do DOM.",
+            "explicacao": "REACT: componentes funcionais com HOOKS (`useState`, `useEffect`, `useContext`, `useMemo`), JSX, fluxo de dados UNIDIRECIONAL (props descem, eventos sobem), DOM virtual com reconciliação e a obrigatoriedade da propriedade `key` em listas. REACT NATIVE: mesmos conceitos, renderizando componentes NATIVOS (não WebView), com uma única base de código para iOS e Android. ANGULAR: arquitetura MVC/MVVM com módulos, componentes, serviços e INJEÇÃO DE DEPENDÊNCIA nativa; data binding BIDIRECIONAL com `ngModel`; RxJS e observáveis; CLI robusta. VUE: curva de aprendizado suave, template com diretivas (`v-if`, `v-for`, `v-model`), reatividade e Composition API. JQUERY: consta do edital por causa de sistemas legados; resolvia incompatibilidades entre navegadores e simplificava seleção e AJAX, mas foi tornada dispensável por APIs nativas como `querySelector` e `fetch`. A comparação que a prova faz é entre data binding unidirecional (React) e bidirecional (Angular, Vue).",
+            "exemplo": "function Contador() {\n  const [n, setN] = useState(0);\n  useEffect(() => { document.title = `Total: ${n}`; }, [n]);\n  return <button onClick={() => setN(n + 1)}>{n}</button>;\n}",
+            "explicacao_exemplo": "O componente mostra os dois hooks fundamentais. `useState(0)` cria estado local e devolve o par valor/atualizador; o estado NÃO deve ser alterado diretamente (`n = n + 1` não funciona), apenas pelo `setN`, que agenda nova renderização. `useEffect` executa efeito colateral após a renderização, e o segundo argumento — o array de dependências `[n]` — define QUANDO ele reexecuta: aqui, sempre que `n` mudar. Os três casos que a prova cobra: array ausente faz o efeito rodar a cada renderização; array vazio `[]` faz rodar uma única vez, na montagem; e array com dependências faz rodar quando elas mudarem. Omitir o array por engano é a causa clássica de laço infinito de renderização, porque o efeito altera o estado que dispara o próprio efeito."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "09-desenvolvimento-web-e-mobile.2",
+      "titulo": "Back-end",
+      "itens": [
+        {
+          "titulo": "Node.js",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Ambiente de execução de JavaScript no servidor, construído sobre o motor V8 do Chrome, com modelo de entrada e saída NÃO BLOQUEANTE e orientado a eventos.",
+            "explicacao": "A arquitetura é o conteúdo central: Node.js usa uma ÚNICA thread principal para executar o código JavaScript, apoiada pelo EVENT LOOP e pela biblioteca libuv, que mantém um pool de threads para operações de entrada e saída. Quando uma operação de I/O é iniciada, a thread principal não espera — registra um callback e segue processando outras requisições; ao término, o callback é enfileirado e executado. Daí a consequência cobrada: Node é excelente para cargas INTENSIVAS EM I/O (APIs, proxies, aplicações com muitas conexões simultâneas) e inadequado para cargas INTENSIVAS EM CPU, pois um cálculo longo BLOQUEIA a thread principal e trava todas as requisições. As saídas para esse caso são o módulo `worker_threads`, o `cluster` ou a delegação a outro serviço. Fases do event loop: timers, pending callbacks, poll, check e close. Ecossistema: npm, módulos CommonJS (`require`) e ES (`import`), Express e Fastify como frameworks web, e `package.json` com versionamento semântico e `package-lock.json` para builds reprodutíveis.",
+            "exemplo": "Por que um endpoint que calcula um hash pesado em laço derruba o desempenho de toda a aplicação Node.js, enquanto um endpoint que consulta o banco não?",
+            "explicacao_exemplo": "Porque os dois usam recursos diferentes. A consulta ao banco é uma operação de I/O: a thread principal a despacha, registra o callback e fica imediatamente livre para atender outras requisições; o tempo de espera do banco não consome CPU do processo Node. Já o cálculo do hash em laço é trabalho de CPU executado NA PRÓPRIA thread principal — enquanto ele roda, o event loop não avança, nenhum callback é processado e todas as demais requisições ficam enfileiradas, inclusive as que só precisariam de I/O. É o chamado bloqueio do event loop. A solução é tirar o cálculo da thread principal, com `worker_threads`, ou movê-lo para um serviço separado. Essa distinção entre carga de I/O e carga de CPU é o ponto que a banca testa ao perguntar quando Node.js é adequado."
+          }
+        },
+        {
+          "titulo": "Python",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "No contexto de back-end web, Python é usado principalmente por meio dos frameworks Django (completo, com ORM, admin e autenticação integrados), Flask (minimalista) e FastAPI (moderno, assíncrono, com validação e documentação automáticas).",
+            "explicacao": "DJANGO adota o padrão MTV (Model-Template-View), variante do MVC, e traz \"baterias incluídas\": ORM próprio com migrações, painel administrativo gerado automaticamente, sistema de autenticação e permissões, e proteções nativas contra CSRF, XSS e injeção de SQL. FLASK é um microframework: fornece roteamento e pouco mais, deixando as escolhas de ORM e validação ao desenvolvedor. FASTAPI baseia-se em anotações de tipo e no Pydantic para validar entrada e saída, gera documentação OpenAPI automaticamente e suporta `async`/`await` nativamente sobre ASGI. Conceitos correlatos: WSGI (interface síncrona, usada por Django e Flask, servida por Gunicorn ou uWSGI) versus ASGI (interface assíncrona, usada por FastAPI, servida por Uvicorn); ambientes virtuais (`venv`) e `requirements.txt` para isolamento de dependências; e o GIL, que faz com que a escalabilidade em produção venha de múltiplos PROCESSOS (workers), não de threads.",
+            "exemplo": "Diferencie WSGI de ASGI e diga qual é exigido por uma aplicação que precisa manter WebSockets.",
+            "explicacao_exemplo": "WSGI é a interface clássica entre servidor web e aplicação Python, de natureza SÍNCRONA: cada requisição é atendida por um worker que fica ocupado do início ao fim do processamento. Isso funciona bem para requisições HTTP curtas, mas não comporta conexões de longa duração. ASGI é a sucessora assíncrona: suporta `async`/`await`, conexões persistentes e protocolos além do HTTP. Para manter WebSockets — conexão aberta e bidirecional — é obrigatório ASGI, servido por Uvicorn ou Daphne, porque sob WSGI cada conexão aberta imobilizaria um worker indefinidamente, esgotando o pool com poucas dezenas de clientes. Vale notar que o Django passou a suportar ASGI, de modo que a escolha deixou de ser por framework e passou a ser por interface de servidor."
+          }
+        },
+        {
+          "titulo": "JSP",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "JavaServer Pages, tecnologia Java para geração de conteúdo dinâmico no servidor, em que se escreve HTML com trechos de código Java embutidos. A página é traduzida para um SERVLET e compilada na primeira requisição.",
+            "explicacao": "Elementos da sintaxe, cobrados nominalmente: DIRETIVAS `<%@ page %>`, `<%@ include %>` e `<%@ taglib %>`; DECLARAÇÕES `<%! %>`, que viram atributos ou métodos do servlet; SCRIPTLETS `<% %>`, que entram no corpo do método de serviço; EXPRESSÕES `<%= %>`, que são impressas na resposta; e comentários `<%-- --%>`, que não chegam ao cliente. OBJETOS IMPLÍCITOS: `request`, `response`, `out`, `session`, `application`, `config`, `pageContext`, `page` e `exception`. Escopos de atributo: page, request, session e application. A EXPRESSION LANGUAGE (`${}`) e a JSTL (`c:forEach`, `c:if`, `c:choose`) foram criadas justamente para ELIMINAR scriptlets — o uso de código Java dentro da página é hoje considerado má prática, por misturar apresentação e lógica. Atenção a dois pontos: declarações `<%! %>` criam atributos de instância do servlet, COMPARTILHADOS entre requisições concorrentes, o que gera problema de thread safety; e JSP integra a plataforma Jakarta EE, com a migração do pacote `javax` para `jakarta`.",
+            "exemplo": "<%-- má prática --%>\n<% for (Processo p : lista) { %>\n   <li><%= p.getNumero() %></li>\n<% } %>\n\n<%-- recomendado --%>\n<c:forEach var=\"p\" items=\"${lista}\">\n   <li>${p.numero}</li>\n</c:forEach>",
+            "explicacao_exemplo": "As duas versões produzem a mesma saída, mas só a segunda é aceitável tecnicamente. A primeira usa SCRIPTLETS, misturando Java e marcação, o que dificulta a leitura, impede o reaproveitamento, quebra a separação entre camadas e não é editável por quem cuida do front-end. A segunda usa JSTL com Expression Language: `c:forEach` itera e `${p.numero}` resolve a propriedade chamando `getNumero()` automaticamente — repare que se escreve a PROPRIEDADE, não o método. Há ainda um ganho de segurança: a EL pode ser combinada com `c:out`, que escapa HTML e protege contra XSS, enquanto `<%= %>` imprime o conteúdo bruto. A questão típica pede qual trecho segue as boas práticas da tecnologia."
+          }
+        },
+        {
+          "titulo": "JSF",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "JavaServer Faces (hoje Jakarta Faces), framework de componentes de interface para aplicações web Java, baseado no padrão MVC e orientado a eventos, com estado mantido no servidor.",
+            "explicacao": "O conteúdo mais cobrado é o CICLO DE VIDA da requisição, com suas seis fases, nesta ordem: (1) RESTAURAR VISÃO (restore view), que recupera ou cria a árvore de componentes; (2) APLICAR VALORES DA REQUISIÇÃO (apply request values); (3) PROCESSAR VALIDAÇÕES (process validations), onde atuam conversores e validadores; (4) ATUALIZAR VALORES DO MODELO (update model values), que grava nos managed beans; (5) INVOCAR APLICAÇÃO (invoke application), que executa a ação; e (6) RENDERIZAR RESPOSTA (render response). Falhas de conversão ou validação desviam o fluxo diretamente para a fase 6, com as mensagens de erro, sem tocar no modelo — e é justamente esse desvio que a banca explora. Outros elementos: FACELETS como tecnologia de visão padrão (substituindo JSP); managed beans com escopos `@RequestScoped`, `@ViewScoped`, `@SessionScoped` e `@ApplicationScoped`; `f:ajax` para requisições parciais; navegação implícita e explícita; e bibliotecas de componentes como PrimeFaces e RichFaces.",
+            "exemplo": "Um formulário JSF tem um campo numérico obrigatório. O usuário envia texto não numérico. O que acontece com o managed bean?",
+            "explicacao_exemplo": "O bean NÃO é alterado. A conversão falha na fase 3 (processar validações), o JSF registra a mensagem de erro no contexto e salta diretamente para a fase 6 (renderizar resposta), devolvendo o formulário com a mensagem e os valores submetidos. As fases 4 (atualizar valores do modelo) e 5 (invocar aplicação) são PULADAS — ou seja, nem o modelo é contaminado com dado inválido, nem o método de ação é executado. É essa garantia que faz do ciclo de vida o coração do JSF: a integridade do modelo é assegurada por construção. A alternativa errada típica afirma que o valor chega ao bean e é validado depois, invertendo a ordem das fases 3 e 4."
+          }
+        },
+        {
+          "titulo": "ASP.NET Core e .NET",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "ASP.NET Core é o framework web multiplataforma da Microsoft, reescrito a partir do ASP.NET clássico, executado sobre o .NET (versão 5 em diante). Suporta APIs REST, aplicações MVC, Razor Pages, Blazor e gRPC.",
+            "explicacao": "Conceitos cobrados. INJEÇÃO DE DEPENDÊNCIA nativa, com os três tempos de vida: `Transient` (nova instância a cada solicitação do serviço), `Scoped` (uma por requisição HTTP) e `Singleton` (uma para toda a aplicação) — e o erro clássico de injetar um serviço `Scoped` dentro de um `Singleton`, que provoca vazamento de escopo. MIDDLEWARE: o pipeline de requisição é composto por delegados encadeados, e a ORDEM do registro importa, devendo `UseAuthentication` vir antes de `UseAuthorization`. CONFIGURAÇÃO em camadas, de `appsettings.json`, variáveis de ambiente e segredos de usuário, com `IOptions`. Hospedagem no Kestrel, geralmente atrás de um proxy reverso (IIS ou Nginx). MVC com roteamento por atributos e vinculação de modelo, filtros, e validação por anotações de dados. Entity Framework Core como ORM, com LINQ, migrações e as abordagens code-first e database-first. Minimal APIs para endpoints enxutos.",
+            "exemplo": "builder.Services.AddScoped<IProcessoService, ProcessoService>();\n...\napp.UseRouting();\napp.UseAuthentication();\napp.UseAuthorization();\napp.MapControllers();",
+            "explicacao_exemplo": "O registro `AddScoped` significa que cada requisição HTTP recebe UMA instância de `ProcessoService`, compartilhada por todos os componentes daquela requisição e descartada ao final — o tempo de vida adequado para serviços que usam `DbContext`, já que este não é seguro para uso concorrente. A ordem do pipeline não é decorativa: `UseRouting` precisa vir antes para que a rota seja identificada; `UseAuthentication` estabelece QUEM é o usuário, e só depois `UseAuthorization` decide SE ele pode acessar o recurso. Inverter essas duas linhas faz a autorização avaliar um usuário ainda não autenticado, e o resultado é um 401 ou 403 indevido em endpoints protegidos. É exatamente essa inversão que a FCC apresenta como distrator."
+          }
+        },
+        {
+          "titulo": "Web Services REST",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Estilo arquitetural definido por Roy Fielding em que recursos identificados por URIs são manipulados por meio dos métodos do próprio protocolo HTTP, com representações em JSON ou XML.",
+            "explicacao": "As seis RESTRIÇÕES do REST: cliente-servidor; SEM ESTADO (stateless — cada requisição carrega toda a informação necessária, e o servidor não guarda sessão); cacheável; interface uniforme; sistema em camadas; e código sob demanda (opcional). MÉTODOS e suas propriedades, que são o conteúdo mais cobrado: GET (seguro e idempotente), POST (nem seguro nem idempotente), PUT (idempotente, substitui o recurso inteiro), PATCH (parcial, NÃO necessariamente idempotente), DELETE (idempotente) e HEAD/OPTIONS. IDEMPOTÊNCIA significa que repetir a requisição produz o mesmo estado final; SEGURANÇA (safe) significa que não altera estado. CÓDIGOS DE STATUS: 200 OK, 201 Created (com cabeçalho `Location`), 204 No Content, 400 Bad Request, 401 Unauthorized (não autenticado), 403 Forbidden (autenticado mas sem permissão), 404 Not Found, 409 Conflict, 422 Unprocessable Entity, 429 Too Many Requests, 500 Internal Server Error. Boas práticas: URIs com substantivos no plural, versionamento, paginação, HATEOAS e documentação OpenAPI.",
+            "exemplo": "Classifique quanto à idempotência: enviar duas vezes `POST /processos` e enviar duas vezes `PUT /processos/123`.",
+            "explicacao_exemplo": "`POST /processos` NÃO é idempotente: cada envio cria um recurso novo, de modo que duas chamadas resultam em DOIS processos, com identificadores distintos — é exatamente o que acontece quando o usuário clica duas vezes em \"salvar\". `PUT /processos/123` É idempotente: a requisição substitui integralmente o recurso de identificador 123 pelo conteúdo enviado, e repeti-la deixa o recurso no mesmo estado final, sem criar duplicatas. A consequência prática é relevante para projeto de API: operações de criação devem prever proteção contra duplicidade — chave de idempotência enviada pelo cliente, ou restrição de unicidade no banco. Note ainda que idempotência não significa \"mesmo código de resposta\": um segundo DELETE pode devolver 404 em vez de 204 e continuar idempotente, porque o ESTADO final é o mesmo."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "09-desenvolvimento-web-e-mobile.3",
+      "titulo": "XML",
+      "itens": [
+        {
+          "titulo": "Criação e declaração",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "XML (eXtensible Markup Language) é uma metalinguagem de marcação para estruturar dados de forma hierárquica, legível por humanos e por máquinas, independente de plataforma e de aplicação.",
+            "explicacao": "A DECLARAÇÃO XML é a primeira linha, opcional mas recomendada: `<?xml version=\"1.0\" encoding=\"UTF-8\"?>`, admitindo ainda o atributo `standalone`. Regras de BOA FORMAÇÃO (well-formed), todas cobradas: exatamente UM elemento raiz; todas as tags fechadas, inclusive as vazias (`<tag/>`); aninhamento correto, sem cruzamento; nomes SENSÍVEIS A MAIÚSCULAS E MINÚSCULAS, de modo que `<Nome>` e `<nome>` são elementos distintos; valores de atributo sempre entre aspas; nomes não podem começar com número nem conter espaço, e o prefixo `xml` é reservado. Cinco ENTIDADES predefinidas substituem caracteres especiais: `&lt;`, `&gt;`, `&amp;`, `&apos;` e `&quot;`; blocos `CDATA` permitem incluir texto sem interpretação de marcação. Distinção essencial: documento BEM FORMADO respeita as regras sintáticas; documento VÁLIDO é, além disso, conforme a um DTD ou XML Schema. Tecnologias correlatas: XPath, XSLT, XQuery, DOM e SAX.",
+            "exemplo": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<processo numero=\"0001234-56.2026.5.04.0000\">\n  <parte tipo=\"reclamante\">João &amp; Cia</parte>\n  <parte tipo=\"reclamada\">Empresa X</parte>\n  <observacao><![CDATA[Valor < R$ 10.000,00]]></observacao>\n</processo>",
+            "explicacao_exemplo": "O documento é bem formado e ilustra três regras. Há um único elemento raiz, `processo`, e todos os elementos estão corretamente aninhados e fechados. O `&amp;` substitui o caractere `&`, que sozinho invalidaria o documento, pois inicia uma referência de entidade — este é o erro mais comum em XML gerado por concatenação de strings. E o bloco `CDATA` permite escrever `<` literalmente dentro de `observacao`, sem que o parser o interprete como abertura de tag; sem o CDATA, seria preciso escrever `&lt;`. Repare que o documento ser bem formado não significa que seja VÁLIDO: para isso, seria necessário um XML Schema declarando que `processo` deve conter elementos `parte` com atributo `tipo`, e confrontar o documento com ele."
+          }
+        },
+        {
+          "titulo": "Elementos e atributos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "ELEMENTO é a unidade estrutural do XML, delimitada por tag de abertura e de fechamento, podendo conter texto, outros elementos ou nada. ATRIBUTO é um par nome-valor declarado na tag de abertura, que qualifica o elemento.",
+            "explicacao": "A discussão clássica é QUANDO usar elemento e quando usar atributo. As diretrizes consolidadas: use ELEMENTO para DADOS — informação que pertence ao conteúdo, que pode se repetir, que pode ter estrutura interna ou que pode crescer no futuro; use ATRIBUTO para METADADOS — identificadores, tipos, unidades, referências. A razão técnica é que atributos têm limitações estruturais: não podem se repetir no mesmo elemento, não admitem estrutura hierárquica, não têm ordem garantida e não podem ser estendidos sem quebrar o esquema. Além disso, só aceitam texto. Outros conceitos cobrados: CONTEÚDO MISTO (texto e elementos no mesmo nível); elemento VAZIO; e NAMESPACES, declarados com `xmlns` ou `xmlns:prefixo`, que evitam colisão de nomes quando documentos de vocabulários distintos se combinam — e cuja regra é que o namespace padrão (`xmlns` sem prefixo) NÃO se aplica a atributos, apenas a elementos.",
+            "exemplo": "<!-- problemático -->\n<processo advogados=\"Ana, Bruno, Carla\"/>\n\n<!-- adequado -->\n<processo>\n  <advogado oab=\"12345\">Ana</advogado>\n  <advogado oab=\"67890\">Bruno</advogado>\n</processo>",
+            "explicacao_exemplo": "A primeira versão força todos os advogados num único atributo, separados por vírgula — e isso quebra em três frentes. Não há como adicionar informação por advogado, como o número da OAB, sem inventar uma segunda convenção de separação dentro do mesmo texto. Não há como um validador verificar a estrutura, pois para o XML aquilo é apenas uma string. E qualquer consumidor precisa fazer parsing manual da vírgula, tropeçando em nomes que a contenham. A segunda versão trata cada advogado como ELEMENTO repetível, com seu próprio atributo de metadado (`oab`), permitindo validação por esquema, consulta por XPath e extensão futura. A regra prática que a prova cobra: o que se repete ou tem estrutura é elemento; o que identifica ou qualifica é atributo."
+          }
+        },
+        {
+          "titulo": "XML Schema",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "XML Schema Definition (XSD) é a linguagem, recomendada pelo W3C, para descrever e restringir a estrutura e o conteúdo de documentos XML. Substituiu o DTD como mecanismo de validação.",
+            "explicacao": "As vantagens sobre o DTD, cobradas comparativamente: o XSD é escrito em XML (o DTD tem sintaxe própria); suporta TIPOS DE DADOS (`string`, `integer`, `decimal`, `date`, `boolean`) e permite criar tipos derivados com restrições; suporta NAMESPACES; e permite expressar cardinalidade precisa com `minOccurs` e `maxOccurs`, enquanto o DTD só dispõe dos indicadores `?`, `*` e `+`. Elementos principais: `xs:element`, `xs:attribute`, `xs:complexType` (elementos com filhos ou atributos), `xs:simpleType` (apenas conteúdo textual), `xs:sequence` (ordem obrigatória), `xs:choice` (uma entre as alternativas), `xs:all` (todos, em qualquer ordem) e `xs:restriction` com facetas como `pattern`, `minLength`, `maxLength`, `enumeration`, `minInclusive` e `maxInclusive`. Documentos declaram o esquema por `xsi:schemaLocation` ou `xsi:noNamespaceSchemaLocation`. Contexto de aplicação: é a base dos serviços SOAP/WSDL e dos formatos de interoperabilidade do Judiciário, como o MNI.",
+            "exemplo": "<xs:element name=\"valorCausa\">\n  <xs:simpleType>\n    <xs:restriction base=\"xs:decimal\">\n      <xs:minInclusive value=\"0\"/>\n    </xs:restriction>\n  </xs:simpleType>\n</xs:element>",
+            "explicacao_exemplo": "O esquema declara que `valorCausa` é um tipo SIMPLES — só conteúdo textual, sem filhos nem atributos — derivado de `xs:decimal` por RESTRIÇÃO, com a faceta `minInclusive` fixando zero como valor mínimo. O efeito prático é que um documento contendo `<valorCausa>-500</valorCausa>` será rejeitado na validação, e também o será `<valorCausa>abc</valorCausa>`, por não ser decimal. Nada disso seria expressável em DTD, que apenas declararia o elemento como `#PCDATA`, ou seja, texto qualquer — é precisamente essa a diferença que a prova pede ao comparar as duas tecnologias. Note ainda a escolha de `xs:decimal` e não `xs:float` para valor monetário, coerente com o cuidado visto em tipos primitivos."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "09-desenvolvimento-web-e-mobile.4",
+      "titulo": "Infraestrutura web",
+      "itens": [
+        {
+          "titulo": "Servidor de aplicações",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Software que provê o ambiente de execução para aplicações corporativas, oferecendo, além do atendimento HTTP, serviços de infraestrutura como contêiner de componentes, pool de conexões, transações distribuídas, segurança, mensageria e gerenciamento do ciclo de vida.",
+            "explicacao": "A diferença para o SERVIDOR WEB é o ponto cobrado: o servidor web entrega conteúdo HTTP, estático ou gerado; o servidor de aplicações acrescenta a implementação completa de uma especificação corporativa — Jakarta EE, no mundo Java — com contêiner EJB, JTA para transações, JMS para mensageria, JNDI para nomes e CDI para injeção. Exemplos de SERVIDORES DE APLICAÇÃO Jakarta EE completos: JBoss EAP e seu projeto comunitário WildFly, WebLogic, WebSphere, GlassFish e Payara — e, destes, JBoss EAP e WildFly constam expressamente deste edital, no tópico de serviços de rede. O Apache Tomcat e o Jetty são CONTÊINERES DE SERVLETS, não servidores de aplicação completos: implementam Servlet, JSP e WebSocket, mas não EJB nem JTA. No modelo de microsserviços da PDPJ-Br, a tendência é o servidor EMBUTIDO: o Spring Boot empacota um Tomcat dentro do próprio JAR executável, dispensando a instalação de um servidor externo e a implantação de arquivos WAR ou EAR.",
+            "exemplo": "Por que uma aplicação Spring Boot não precisa ser implantada em um JBoss, enquanto uma aplicação EJB precisa?",
+            "explicacao_exemplo": "Porque a Spring Boot inverte o modelo de empacotamento: em vez de a aplicação ser implantada DENTRO de um servidor instalado previamente, o servidor é embutido DENTRO da aplicação. O resultado é um JAR executável que sobe com `java -jar`, carregando seu próprio Tomcat, Jetty ou Undertow. Isso elimina o descompasso entre a versão do servidor em desenvolvimento e em produção, simplifica a conteinerização e se ajusta ao modelo de microsserviços, em que cada serviço escala de forma independente. Já uma aplicação baseada em EJB depende de serviços que só um servidor de aplicações completo oferece — contêiner EJB, transações distribuídas por JTA, pools gerenciados —, de modo que precisa de um JBoss EAP, WildFly ou equivalente para existir. É justamente essa dependência que a arquitetura da PDPJ-Br evita ao adotar Spring Boot."
+          }
+        },
+        {
+          "titulo": "Servidor web",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Software que recebe requisições HTTP e HTTPS e devolve respostas, servindo conteúdo estático diretamente e encaminhando requisições dinâmicas a outros processos. Exemplos: Apache HTTP Server, Nginx e IIS.",
+            "explicacao": "Funções cobradas: atendimento de conteúdo estático; hospedagem de múltiplos sites no mesmo endereço por VIRTUAL HOSTS, resolvidos pelo cabeçalho `Host`; terminação TLS; compressão; cache; registro de logs de acesso e de erro; e, sobretudo, atuação como PROXY REVERSO e BALANCEADOR DE CARGA diante de servidores de aplicação. Diferenças arquiteturais: o Apache tradicionalmente opera por processo ou thread por conexão (MPM prefork e worker), enquanto o Nginx usa modelo ORIENTADO A EVENTOS, com poucos processos tratando milhares de conexões — o que o torna mais eficiente em alta concorrência e a escolha usual para proxy reverso. O IIS é o servidor nativo do Windows Server, integrado ao Active Directory e ao ASP.NET. Em arquiteturas de microsserviços, o servidor web costuma ficar na borda, e os cabeçalhos `X-Forwarded-For` e `X-Forwarded-Proto` preservam o IP e o protocolo originais do cliente — detalhe cuja ausência quebra a geração de URLs e o registro de auditoria.",
+            "exemplo": "Em uma arquitetura com Nginx na borda e três instâncias de uma aplicação Spring Boot atrás dele, quais papéis o Nginx cumpre?",
+            "explicacao_exemplo": "Pelo menos quatro. Primeiro, TERMINAÇÃO TLS: o certificado fica centralizado no Nginx, e o tráfego interno pode seguir em HTTP simples dentro da rede controlada, simplificando a renovação. Segundo, BALANCEAMENTO DE CARGA entre as três instâncias, por rodízio ou por menor número de conexões, com verificação de integridade para retirar instâncias indisponíveis. Terceiro, PROXY REVERSO, escondendo a topologia interna e expondo uma única porta e um único endereço. Quarto, atendimento de CONTEÚDO ESTÁTICO, poupando as instâncias da aplicação. Em contrapartida, ele precisa repassar `X-Forwarded-For` e `X-Forwarded-Proto`; sem isso, a aplicação enxergará o IP do próprio Nginx em todos os acessos — o que inutiliza o log de auditoria — e poderá gerar links em HTTP, quebrando o redirecionamento."
+          }
+        },
+        {
+          "titulo": "Internet, extranet, intranet e portal",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Classificação de ambientes de rede segundo o alcance e o público. INTERNET é a rede pública mundial. INTRANET é a rede privada interna de uma organização. EXTRANET é a extensão controlada da intranet a parceiros externos. PORTAL é o ponto único de acesso que agrega conteúdos e serviços.",
+            "explicacao": "O ponto conceitual é que as três primeiras usam as MESMAS tecnologias — TCP/IP, HTTP, navegadores —, diferindo apenas pelo ALCANCE e pelo controle de acesso, e não por tecnologia própria. Afirmar que a intranet usa protocolos distintos é erro clássico. INTRANET: acesso restrito a usuários internos, normalmente autenticado contra o diretório corporativo, hospedando sistemas administrativos, normativos e comunicação interna. EXTRANET: acesso de terceiros autorizados — advogados, peritos, órgãos conveniados —, geralmente por VPN, autenticação forte ou certificado digital, com segregação de rede e exposição mínima. PORTAL: camada de agregação, com autenticação única (SSO), personalização por perfil e busca unificada. Aplicando ao Judiciário: o portal público do tribunal e a consulta processual são INTERNET; o sistema de gestão de pessoas é INTRANET; o acesso de advogados ao PJe com certificado digital funciona como EXTRANET; e a Resolução CNJ nº 574/2024, citada neste edital, institui um portal unificado para usuários internos.",
+            "exemplo": "Classifique: (a) consulta processual pública; (b) sistema de ponto eletrônico dos servidores; (c) peticionamento eletrônico por advogado com certificado digital.",
+            "explicacao_exemplo": "(a) é INTERNET: qualquer pessoa acessa, sem vínculo com a organização, em cumprimento ao princípio da publicidade — e por isso o sistema é desenhado para exposição pública, com proteção apenas dos processos sob segredo de justiça. (b) é INTRANET: o acesso é restrito ao público interno, autenticado contra o diretório corporativo, e o serviço não é exposto fora da rede do Tribunal. (c) é EXTRANET: o advogado é externo à organização, mas recebe acesso CONTROLADO e identificado a sistemas internos, mediante certificado digital ICP-Brasil. O critério de classificação é sempre a relação do usuário com a organização mais o nível de controle, nunca a tecnologia — os três casos rodam sobre HTTP e navegador."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "20-redacao",
+  "area": "Prova Discursiva",
+  "disciplina": "Redação",
+  "peso": null,
+  "prioridade": "alta",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "20-redacao.1",
+      "titulo": "Formato",
+      "itens": [
+        {
+          "titulo": "Texto dissertativo-argumentativo autoral",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Gênero em que o autor defende uma TESE sobre o tema proposto, sustentando-a com argumentos e evidências, em linguagem impessoal e na norma-padrão. \"Autoral\" significa que o texto deve ser de produção própria, e não paráfrase dos textos de apoio.",
+            "explicacao": "ESTRUTURA consagrada em três partes. INTRODUÇÃO: contextualiza o tema e apresenta a TESE de forma explícita, em uma ou duas frases — é o elemento que a banca procura primeiro, e sua ausência compromete o recorte temático. DESENVOLVIMENTO: dois ou três parágrafos, cada um com UM argumento, estruturado em tópico frasal (a afirmação), fundamentação (dados, exemplos, autoridade, raciocínio de causa e efeito) e fechamento que amarra o argumento à tese. CONCLUSÃO: retoma a tese de modo sintético e, se cabível, aponta encaminhamento — a FCC não exige proposta de intervenção nos moldes do ENEM, mas uma conclusão que apenas repita a introdução perde em progressão textual. Exigências de registro: IMPESSOALIDADE, com terceira pessoa, evitando \"eu acho\" e \"na minha opinião\"; objetividade; e abstenção de clichês, generalizações e apelos emocionais. ARGUMENTOS válidos: dados, fatos históricos, dispositivos legais, autoridade, comparação, causa e consequência. O texto deve ter TÍTULO apenas se a instrução pedir — acrescentar o que não foi solicitado nunca soma, e pode consumir linhas.",
+            "exemplo": "Sobre o tema \"os limites da liberdade de expressão nas redes sociais\", compare: (a) \"Acho que as pessoas falam demais na internet.\" (b) \"A liberdade de expressão, embora garantida constitucionalmente, encontra limite no respeito aos direitos de personalidade.\"",
+            "explicacao_exemplo": "A primeira não é tese, é opinião vaga em primeira pessoa: não delimita o objeto, não é passível de sustentação por argumentos e emprega registro coloquial impróprio ao gênero — um parágrafo inteiro construído sobre ela não teria como progredir. A segunda é TESE: toma posição clara, delimita o recorte (o limite é o respeito aos direitos de personalidade), reconhece a complexidade pela concessão em `embora`, e anuncia implicitamente a linha argumentativa, que pode desenvolver-se pela colisão de direitos fundamentais, pela responsabilização por dano moral e pelo papel das plataformas. Além disso, está em registro impessoal e na norma-padrão. O avaliador precisa identificar a tese na introdução para verificar, ao longo do texto, se ela foi sustentada — razão pela qual explicitá-la logo no primeiro parágrafo é decisão estratégica, não estilística."
+          }
+        },
+        {
+          "titulo": "20 a 30 linhas",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Extensão exigida pelo edital para a Prova Discursiva-Redação: mínimo de 20 e máximo de 30 linhas. Textos com até 7 linhas recebem nota ZERO, e o que exceder o limite máximo não é considerado na avaliação.",
+            "explicacao": "A regra tem consequências práticas de planejamento. Trinta linhas comportam, com folga, quatro parágrafos — introdução, dois de desenvolvimento e conclusão —, o que sugere a distribuição aproximada de 4 a 5 linhas na introdução, 9 a 10 em cada parágrafo de desenvolvimento e 4 a 5 na conclusão. Escrever próximo ao limite inferior reduz o espaço de fundamentação e prejudica justamente o critério de maior peso, a progressão textual (3,00); escrever além do máximo desperdiça esforço, pois o excedente simplesmente não é lido. Recomendações de execução: fazer um RASCUNHO com a tese e os tópicos frasais antes de redigir, pois reescrever a limpo consome tempo que a prova não tem; contar as linhas do rascunho para calibrar a extensão; evitar parágrafos de uma única linha, que não desenvolvem argumento, e parágrafos de doze linhas, que indicam ausência de divisão lógica; e reservar os minutos finais para releitura, dado que o bloco de norma-padrão vale 3,00 e erros de concordância e pontuação são os mais fáceis de corrigir nessa revisão.",
+            "exemplo": "Como distribuir 28 linhas entre os parágrafos de uma dissertação?",
+            "explicacao_exemplo": "Uma distribuição equilibrada seria: 4 linhas de introdução, contendo contextualização breve e a tese explícita; 10 linhas no primeiro argumento; 10 no segundo; e 4 na conclusão. O princípio por trás dos números é que o DESENVOLVIMENTO deve concentrar cerca de dois terços do texto, porque é nele que se realizam a interpretação crítica e a progressão textual, os dois critérios que somam 5,00 dos 7,00 do bloco \"Tema\". Introdução longa demais é o erro mais comum e mais custoso: gasta linhas contextualizando o óbvio e deixa os argumentos sem fundamentação, resultando em afirmações sem sustentação. Conclusão de uma linha, por sua vez, costuma ser mera repetição da tese, sem síntese nem fechamento, o que também penaliza a progressão. Um terceiro argumento só compensa se houver espaço para desenvolvê-lo — dois argumentos bem fundamentados valem mais que três enunciados superficialmente."
+          }
+        },
+        {
+          "titulo": "Tema de interesse geral, não ligado a TI",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Característica do tema da redação definida no edital: versará sobre assunto de interesse geral, e NÃO sobre o conteúdo específico do cargo — ou seja, não haverá tema de tecnologia da informação.",
+            "explicacao": "A informação tem impacto direto na preparação, e é frequentemente ignorada por candidatos de cargos técnicos. Como o tema é de interesse geral, o repertório útil vem de atualidades, Constituição Federal, direitos fundamentais, ética pública, meio ambiente, educação, saúde, trabalho, tecnologia em sua dimensão SOCIAL (privacidade, desinformação, inteligência artificial e emprego) e temas correlatos à função social do Judiciário. Recomendação de preparo: acompanhar temas recorrentes no noticiário e manter um repertório mínimo de dados, dispositivos legais e autores que possam ser mobilizados em mais de um tema — por exemplo, os princípios da administração pública do art. 37 da Constituição, a dignidade da pessoa humana do art. 1º, III, os objetivos da República do art. 3º, a LGPD e o Estatuto da Criança e do Adolescente. Cuidado decisivo: o texto deve atender ao RECORTE do tema proposto, e não ao assunto em geral — discorrer sobre \"tecnologia\" quando o tema é \"o impacto das redes sociais na formação de adolescentes\" caracteriza fuga parcial e penaliza o recorte temático.",
+            "exemplo": "Diante do tema \"o papel da tecnologia na ampliação do acesso à Justiça\", o candidato pode detalhar a arquitetura da PDPJ-Br?",
+            "explicacao_exemplo": "Pode mencioná-la como EXEMPLO concreto, mas não detalhá-la tecnicamente — e essa é a distinção que decide a nota. Citar que a digitalização dos processos e a plataforma nacional do Judiciário permitiram peticionamento remoto e consulta à distância, ampliando o alcance geográfico do serviço, é repertório legítimo e bem empregado, pois sustenta o argumento no recorte pedido, que é o ACESSO À JUSTIÇA. Já descrever microsserviços, Keycloak, mensageria ou API Gateway seria desvio: o avaliador não é técnico, o critério é a argumentação sobre o tema, e o detalhe técnico ocuparia linhas sem contribuir para a tese, podendo ainda sinalizar fuga parcial. A regra prática é usar o conhecimento técnico como EXEMPLO a serviço do argumento de interesse geral, jamais como objeto do texto. O mesmo vale para o excesso de jargão, que compromete a propriedade vocabular."
+          }
+        },
+        {
+          "titulo": "Nota mínima 4,80 para PcD (6,00 ampla concorrência)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Critério de aprovação na Prova Discursiva-Redação: a nota mínima é 6,00 em uma escala de 0 a 10 para a ampla concorrência e 4,80 para os candidatos que concorrem pelas reservas de vagas previstas no edital.",
+            "explicacao": "A nota reduzida de 4,80, correspondente a 48 por cento, aplica-se aos candidatos com deficiência e aos que concorrem às reservas para pretos e pardos, indígenas, quilombolas e pessoas trans, conforme as resoluções do CNJ citadas no edital. Pontos operacionais relevantes: a Redação é corrigida apenas para os candidatos classificados dentro de determinado limite nas provas objetivas — o edital prevê os 400 primeiros da ampla concorrência, além de todos os candidatos das reservas de vagas que tenham sido habilitados —, de modo que a aprovação na objetiva é pressuposto para que a redação sequer seja lida. A nota é composta pela soma dos critérios de TEMA (até 7,00) e NORMA-PADRÃO (até 3,00). A prova é ELIMINATÓRIA e classificatória: não alcançar o mínimo elimina, independentemente do desempenho na objetiva. Há ainda hipóteses de nota ZERO que independem da qualidade do texto: fuga ao tema, texto com até 7 linhas, não atendimento ao gênero, identificação do candidato, letra ilegível e uso de instrumento não permitido.",
+            "exemplo": "Um candidato acertou 55 das 60 questões objetivas, mas tirou 5,50 na redação. Qual a consequência?",
+            "explicacao_exemplo": "Está ELIMINADO, se concorre pela ampla concorrência. O excelente desempenho na objetiva não compensa a redação, porque a prova discursiva é ELIMINATÓRIA e tem nota mínima própria de 6,00 — não há média entre as duas etapas para fins de habilitação. A nota 5,50 fica abaixo do piso e encerra a participação, por mais que a pontuação objetiva o colocasse entre os primeiros colocados. Dois corolários estratégicos decorrem disso. Primeiro, a redação não é etapa secundária: dedicar-lhe treino regular, com textos escritos e corrigidos, tem retorno maior que acertar duas ou três questões adicionais na objetiva. Segundo, o mesmo candidato concorrendo por reserva de vagas, com piso de 4,80, estaria aprovado — e essa diferença de 1,20 ponto explica por que é essencial verificar com precisão a regra aplicável à própria inscrição."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "20-redacao.2",
+      "titulo": "Tema (até 7,00)",
+      "itens": [
+        {
+          "titulo": "Recorte temático (2,00)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Critério que avalia se o texto trata efetivamente do RECORTE proposto pelo enunciado, e não do assunto em sentido amplo, mantendo-se dentro dos limites temáticos delimitados pela banca.",
+            "explicacao": "A distinção decisiva é entre ASSUNTO e RECORTE. O assunto é o campo geral — por exemplo, \"meio ambiente\"; o recorte é o ângulo específico que a banca determinou — \"a responsabilidade compartilhada entre poder público e sociedade na gestão de resíduos sólidos urbanos\". Escrever sobre meio ambiente genericamente, sem tratar da responsabilidade compartilhada nem dos resíduos sólidos, é FUGA PARCIAL e consome boa parte dos 2,00 pontos. Estratégias para garantir o recorte: identificar no enunciado o substantivo núcleo e os seus delimitadores; reproduzir os termos-chave do recorte na TESE, ainda que com outras palavras, para sinalizar ao avaliador que ele foi compreendido; retomá-los nos tópicos frasais de cada parágrafo; e verificar, na releitura, se cada argumento serve ao recorte ou apenas ao assunto. Erros frequentes: tratar apenas um dos polos quando o enunciado propõe dois (falar só do poder público, ignorando a sociedade); substituir o recorte por outro mais confortável e já decorado; e abandonar o recorte a partir do segundo parágrafo, mantendo-o só na introdução.",
+            "exemplo": "Tema: \"os desafios da desinformação para a democracia brasileira\". Avalie: um texto inteiro sobre a importância da internet na sociedade contemporânea.",
+            "explicacao_exemplo": "Perderia a quase totalidade dos 2,00 pontos do recorte temático, e muito provavelmente comprometeria também a interpretação crítica. O recorte tem DOIS elementos articulados — a desinformação e seus efeitos sobre a DEMOCRACIA BRASILEIRA — e o texto descrito não trata de nenhum deles: fala da internet em geral, assunto vizinho porém distinto. Note que não se trata de fuga total, o que levaria à nota zero, e sim de fuga PARCIAL, por tangenciamento: o candidato escreveu sobre o campo temático sem atingir o ângulo pedido. A correção seria orientar cada parágrafo ao recorte — mecanismos de disseminação de notícias falsas, efeitos sobre processos eleitorais e sobre a confiança nas instituições, e o papel do Judiciário e das plataformas —, usando a internet apenas como meio pelo qual o fenômeno ocorre, nunca como objeto do texto."
+          }
+        },
+        {
+          "titulo": "Interpretação crítica dos textos de apoio (2,00)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Critério que avalia o uso qualificado da coletânea fornecida: espera-se que o candidato compreenda os textos de apoio, dialogue com eles e os mobilize a serviço da própria argumentação, em vez de copiá-los ou ignorá-los.",
+            "explicacao": "Os dois extremos são penalizados. CÓPIA ou paráfrase extensa descaracteriza a autoria e não demonstra interpretação; segundo os editais da banca, trechos copiados sequer são computados na contagem de linhas, de modo que o candidato pode ficar abaixo do mínimo sem perceber. IGNORAR a coletânea, por sua vez, desperdiça o repertório oferecido e sinaliza que a leitura não foi feita. O uso adequado é CRÍTICO: identificar a tese de cada texto, perceber se eles convergem ou se tensionam entre si, e posicionar-se — concordando com um, relativizando outro, articulando dados de um com o argumento de outro. Formas de incorporar: menção indireta (\"conforme indicam os dados apresentados na coletânea\"), citação curta entre aspas e devidamente integrada à frase, e contraposição (\"se por um lado o primeiro texto sustenta X, por outro convém observar que...\"). A coletânea é ponto de partida, não teto: acrescentar repertório próprio — dado, dispositivo legal, fato histórico — é o que diferencia a nota máxima nesse critério.",
+            "exemplo": "A coletânea traz um texto favorável ao trabalho remoto e outro apontando seus riscos à saúde mental. Qual a melhor abordagem?",
+            "explicacao_exemplo": "Reconhecer explicitamente a TENSÃO entre os dois e tomar posição fundamentada, em vez de escolher um e fingir que o outro não existe. A banca selecionou textos divergentes de propósito: é esse confronto que permite demonstrar interpretação crítica. Uma construção eficaz seria admitir o ganho de autonomia e de tempo apontado pelo primeiro texto, mas sustentar que ele só se realiza mediante condições específicas — direito à desconexão, limites de jornada, suporte institucional —, cuja ausência produz os efeitos sobre a saúde mental descritos pelo segundo. Assim a tese não nega nenhum dos textos: ela os RELACIONA, explicando sob que condições cada um se verifica. Ignorar o texto sobre saúde mental, ao contrário, revela leitura parcial; e limitar-se a resumir os dois sem se posicionar entrega exposição, não argumentação — o gênero exigido é dissertativo-ARGUMENTATIVO."
+          }
+        },
+        {
+          "titulo": "Progressão textual (3,00)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Critério de MAIOR peso no bloco Tema. Avalia se o texto AVANÇA, isto é, se cada parágrafo acrescenta informação nova e encadeada, construindo o raciocínio do início ao fim, sem circularidade nem saltos.",
+            "explicacao": "Progressão pressupõe a articulação entre TEMA (o já dado, a informação conhecida) e REMA (o novo, o que se acrescenta): cada período retoma algo do anterior e adiciona um elemento inédito. Os defeitos opostos: CIRCULARIDADE, quando o texto reformula a mesma ideia com outras palavras e não sai do lugar — a conclusão que apenas repete a introdução é o caso mais comum; e RUPTURA, quando o parágrafo seguinte inicia assunto sem ligação com o anterior, deixando ao leitor o trabalho de inferir o nexo. Mecanismos de progressão: tópico frasal claro em cada parágrafo, encadeamento lógico explicitado por conectivos adequados ao sentido pretendido (causa, consequência, contraste, adição, conclusão), ordenação dos argumentos por força crescente ou por relação de causa e efeito, e fechamento de parágrafo que prepare o seguinte. É importante não confundir este critério com o de COESÃO, pontuado em 1,60 no bloco de norma-padrão: coesão é a amarração LINGUÍSTICA, pelos mecanismos de referência e conexão; progressão é o avanço do CONTEÚDO. Um texto pode estar coeso e, ainda assim, não progredir.",
+            "exemplo": "Por que uma conclusão que apenas repete a introdução com outras palavras prejudica a progressão textual?",
+            "explicacao_exemplo": "Porque fecha o texto no mesmo ponto em que ele começou, anulando o percurso argumentativo. A conclusão é a última oportunidade de demonstrar avanço: ela deve SINTETIZAR o que os argumentos estabeleceram, mostrando que a tese não é mais uma afirmação inicial, e sim uma posição agora SUSTENTADA — e, quando cabível, apontar desdobramento, consequência ou encaminhamento. Repetir a introdução comunica ao avaliador que nada foi acrescentado no caminho, o que atinge o critério de maior peso justamente na parte do texto que ficou por último na leitura. A correção é simples de executar: em vez de reescrever a tese, retomá-la mencionando os argumentos que a sustentaram (\"pelas razões expostas — a colisão com direitos de personalidade e a responsabilidade das plataformas —, conclui-se que...\") e acrescentar uma projeção. Note que isso não exige proposta de intervenção, que a FCC não cobra, mas sim fechamento que some algo."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "20-redacao.3",
+      "titulo": "Norma-padrão (até 3,00)",
+      "itens": [
+        {
+          "titulo": "Propriedade vocabular (0,80)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Critério que avalia a adequação das palavras escolhidas ao sentido pretendido, ao registro formal exigido e ao contexto do tema, incluindo a precisão semântica e a variedade lexical.",
+            "explicacao": "Aspectos avaliados: PRECISÃO, usando a palavra que exprime exatamente a ideia, e não uma aproximada; ADEQUAÇÃO DE REGISTRO, com abstenção de coloquialismos (\"um monte de\", \"daí\", \"pra\", \"acabar com\"), gírias, abreviações e marcas de oralidade; VARIEDADE, evitando a repetição do mesmo vocábulo em períodos próximos, o que se resolve por sinônimos, hiperônimos ou reformulação — e não por palavras rebuscadas usadas fora de lugar. Erros frequentes: confusão entre parônimos (`iminente` e `eminente`, `tráfego` e `tráfico`, `descriminar` e `discriminar`, `ratificar` e `retificar`, `infligir` e `infringir`, `comprimento` e `cumprimento`); emprego de \"o mesmo\" como pronome substituindo substantivo, condenado na norma culta; uso de \"onde\" para o que não é lugar, no lugar de \"em que\" ou \"no qual\"; chavões (\"desde os primórdios da humanidade\", \"vivemos em um mundo globalizado\"); e PRECIOSISMO, isto é, palavra difícil empregada incorretamente, que desconta em vez de somar. Recomendação: preferir sempre o termo simples e exato ao termo pomposo e impreciso.",
+            "exemplo": "Corrija: \"O problema do assédio é eminente nas instituições, onde muitas vítimas não denunciam o mesmo por medo.\"",
+            "explicacao_exemplo": "Correção: \"O problema do assédio é IMINENTE nas instituições, EM QUE muitas vítimas não O denunciam por medo.\" São três desvios de propriedade vocabular, todos clássicos. `Eminente` significa notável, ilustre, de destaque — quem é eminente é o jurista, o professor; o que está prestes a ocorrer ou é premente é IMINENTE, e a troca entre os parônimos altera o sentido da frase. `Onde` indica LUGAR FÍSICO; referindo-se a \"instituições\" em sentido abstrato, o correto é \"em que\" ou \"nas quais\". E \"o mesmo\" usado como pronome, em substituição a um substantivo já mencionado, é condenado pela norma culta e pelo Manual de Redação da Presidência da República: a solução é o pronome oblíquo (\"não o denunciam\") ou a simples repetição do termo. Vale notar que, dependendo do sentido pretendido, \"iminente\" talvez não fosse a melhor escolha — \"recorrente\" ou \"persistente\" descreveriam melhor um problema já instalado."
+          }
+        },
+        {
+          "titulo": "Coesão textual (1,60)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Critério de maior peso no bloco de norma-padrão. Avalia os mecanismos LINGUÍSTICOS que amarram as partes do texto: referência, substituição, elipse, conexão e uso adequado de conectivos.",
+            "explicacao": "Mecanismos cobrados. COESÃO REFERENCIAL: pronomes, artigos e advérbios que retomam (anáfora) ou antecipam (catáfora) um termo — e cuja falha mais comum é a AMBIGUIDADE, quando o referente não é recuperável com segurança; sinônimos, hiperônimos e nominalizações como formas de retomada que evitam repetição e ainda acrescentam informação. SUBSTITUIÇÃO e ELIPSE, que omite o termo recuperável pelo contexto. COESÃO SEQUENCIAL: conectivos que explicitam a relação lógica, e aqui o erro grave é usar o conectivo de sentido INCORRETO — empregar \"portanto\" onde a relação é de contraste, ou \"no entanto\" onde é de adição, confunde o raciocínio e compromete também a progressão. Repertório mínimo por valor semântico: adição (além disso, ademais, outrossim); contraste (contudo, entretanto, todavia, não obstante, em contrapartida); causa (porque, visto que, uma vez que, dado que); consequência (por conseguinte, de modo que, razão pela qual); conclusão (portanto, logo, assim); exemplificação (a exemplo de, como ilustra); e concessão (embora, ainda que, conquanto). Também integram a coesão a paralelismo sintático e a pontuação que delimita as relações.",
+            "exemplo": "Identifique o problema: \"O juiz comunicou ao advogado que ele deveria apresentar os documentos.\"",
+            "explicacao_exemplo": "O problema é AMBIGUIDADE do pronome `ele`, que pode retomar tanto \"o juiz\" quanto \"o advogado\" — e, como ambos são sintaticamente candidatos possíveis, o leitor não tem como decidir qual é o referente. Em texto jurídico ou administrativo, essa indeterminação não é detalhe estilístico: ela muda quem tem o dever processual. As correções possíveis são a explicitação (\"...comunicou ao advogado que ESTE deveria apresentar os documentos\", já que `este` retoma o termo mais próximo, enquanto `aquele` retoma o mais distante), a reescrita com repetição do substantivo (\"...que o advogado deveria apresentar\"), ou a reorganização do período com discurso direto ou voz passiva. O princípio geral da coesão referencial é que todo pronome deve ter UM referente inequívoco, e, na dúvida, a clareza prevalece sobre a elegância de não repetir uma palavra."
+          }
+        },
+        {
+          "titulo": "Morfossintaxe (0,60)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Critério que avalia a correção gramatical das estruturas: concordância, regência, emprego de crase, colocação pronominal, flexão verbal e nominal, pontuação e estrutura sintática dos períodos.",
+            "explicacao": "Itens de maior incidência em correção de redação. CONCORDÂNCIA VERBAL: sujeito posposto, sujeito composto, casos de `haver` impessoal (que não se flexiona: \"houve muitos casos\", nunca \"houveram\"), `fazer` indicando tempo decorrido (\"faz dez anos\"), partícula apassivadora `se` (que exige verbo no plural: \"vendem-se casas\") e índice de indeterminação do sujeito (que exige singular: \"precisa-se de servidores\"). CONCORDÂNCIA NOMINAL: `anexo`, `obrigado`, `bastante`, `meio`, `menos` (invariável) e `é proibido`. REGÊNCIA: verbos de maior cobrança — `assistir` no sentido de presenciar exige preposição `a`; `visar` no sentido de ter por objetivo também; `implicar` no sentido de acarretar NÃO exige preposição; `obedecer` e `pagar` pedem objeto indireto; `preferir` dispensa intensificador. CRASE: ocorre diante de palavra feminina regida de `a`, com as regras e vedações próprias. COLOCAÇÃO PRONOMINAL: palavras atrativas exigem próclise. PONTUAÇÃO: nunca separar sujeito de predicado nem verbo de complemento por vírgula; oração adjetiva explicativa vem entre vírgulas, a restritiva não. PARALELISMO sintático e semântico entre termos coordenados.",
+            "exemplo": "Corrija: \"Houveram muitos casos de assédio, que implicaram em afastamentos, os quais a instituição precisou lidar.\"",
+            "explicacao_exemplo": "Correção: \"HOUVE muitos casos de assédio, que IMPLICARAM afastamentos, COM OS QUAIS a instituição precisou lidar.\" São três desvios distintos. Primeiro, `haver` no sentido de EXISTIR é impessoal e não tem sujeito, permanecendo sempre na terceira pessoa do singular — \"muitos casos\" é objeto direto, não sujeito, e por isso não provoca flexão; é o erro de concordância mais cobrado em provas. Segundo, `implicar` no sentido de acarretar é TRANSITIVO DIRETO e rejeita a preposição: implica afastamentos, e não \"implica em\". Terceiro, há erro de regência no pronome relativo: quem lida, lida COM algo, de modo que a preposição exigida pelo verbo precisa acompanhar o relativo — \"com os quais\", e não \"os quais\". Esse último é um dos desvios mais frequentes e menos percebidos em redações, porque a frase soa natural na oralidade."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

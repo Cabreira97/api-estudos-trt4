@@ -1,0 +1,264 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "07-programacao",
+  "area": "Conhecimentos Específicos",
+  "disciplina": "Programação",
+  "peso": 2,
+  "prioridade": "alta",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "07-programacao.1",
+      "titulo": "Linguagens",
+      "itens": [
+        {
+          "titulo": "Visual Basic",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Linguagem de programação da Microsoft, de sintaxe próxima do inglês, criada para desenvolvimento rápido de aplicações (RAD) com interface gráfica. Hoje existe como VB.NET, executando sobre a plataforma .NET.",
+            "explicacao": "Aparece no edital porque o Judiciário mantém sistemas legados escritos em VB6 e VB.NET. Características que a prova cobra: tipagem estática mas com opção `Option Strict Off` que permite conversões implícitas, fonte frequente de erro; declaração com `Dim nome As Tipo`; blocos delimitados por palavras-chave e não por chaves (`If ... Then ... End If`, `For ... Next`, `Do While ... Loop`, `Select Case`); índices de array definidos pelo limite SUPERIOR em VB6 (`Dim v(10)` cria 11 posições, de 0 a 10); e distinção entre `Sub` (não retorna valor) e `Function` (retorna). Em VB.NET, a passagem de parâmetros usa `ByVal` (padrão) e `ByRef`. Comparação de strings com `=` compara conteúdo, diferentemente de linguagens que comparariam referência. O operador de concatenação canônico é `&`, e usar `+` com tipos mistos gera comportamento ambíguo.",
+            "exemplo": "Dim total As Integer = 0\nFor i As Integer = 1 To 5\n    total = total + i\nNext\nConsole.WriteLine(total)",
+            "explicacao_exemplo": "O laço `For ... To ... Next` é inclusivo nos dois extremos: i assume 1, 2, 3, 4 e 5, somando 15. Essa inclusividade é o ponto que a banca explora, porque em C, Java e C# o laço equivalente normalmente usa `i < 5` e para em 4. Repare também que o bloco termina com `Next`, não com chave, e que a variável do laço pode ser declarada na própria cláusula (`For i As Integer`), recurso do VB.NET inexistente no VB6, onde ela precisaria ser declarada antes com `Dim`. Se a questão trouxesse `For i = 5 To 1`, o laço não executaria nenhuma vez, pois sem `Step -1` o incremento padrão é +1."
+          }
+        },
+        {
+          "titulo": "Delphi",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Ambiente de desenvolvimento da Embarcadero baseado na linguagem Object Pascal, voltado à construção de aplicações desktop e, mais recentemente, multiplataforma por meio do framework FireMonkey.",
+            "explicacao": "Também consta do edital pela presença em sistemas legados do Judiciário. Traços da linguagem cobrados em prova: estrutura de unidade dividida em seções `interface` (declarações públicas) e `implementation` (código); atribuição com `:=` e comparação com `=` — inversão em relação à maioria das linguagens, e distrator clássico; blocos com `begin ... end`, terminando a unidade com `end.`; declaração de variáveis em bloco `var` antes do corpo; tipos `string`, `Integer`, `Boolean`, `Real`, `Char`; `procedure` (sem retorno) e `function` (com retorno, atribuído à variável implícita `Result`); arrays com faixa explícita (`array[1..10] of Integer`); registros (`record`) e classes (`class`), com construtor `Create` e destrutor `Destroy`; e gerenciamento MANUAL de memória para objetos, exigindo `try ... finally obj.Free; end`. Não há coletor de lixo para objetos comuns, ao contrário de Java e C#.",
+            "exemplo": "var\n  i, soma: Integer;\nbegin\n  soma := 0;\n  for i := 1 to 5 do\n    soma := soma + i;\n  WriteLn(soma);\nend.",
+            "explicacao_exemplo": "O código soma 1 a 5 e imprime 15. Dois detalhes são típicos de prova. Primeiro, o uso de `:=` para ATRIBUIR e de `=` para COMPARAR: escrever `soma = soma + i` no Delphi não atribui nada, produz uma expressão booleana, e a banca costuma apresentar essa troca como se fosse válida. Segundo, as variáveis são declaradas em um bloco `var` ANTES do `begin`, não no meio do código — declarar dentro do corpo é erro de compilação nas versões clássicas da linguagem. Note ainda que o `for ... to ... do` é inclusivo em ambos os extremos, como no Visual Basic, e que o programa principal encerra com `end.` seguido de ponto, enquanto blocos internos encerram com `end;`."
+          }
+        },
+        {
+          "titulo": "PHP",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Linguagem interpretada de script, de tipagem dinâmica e fraca, concebida para desenvolvimento web no lado do servidor, com execução embutida em HTML.",
+            "explicacao": "Pontos cobrados: variáveis sempre prefixadas por `$`; tipagem DINÂMICA e FRACA, com conversão implícita (juggling) que produz resultados surpreendentes; distinção crucial entre `==` (compara valor após conversão de tipo) e `===` (compara valor E tipo), sendo o `===` a forma segura; arrays são na verdade MAPAS ORDENADOS, servindo simultaneamente como lista e dicionário; concatenação com ponto (`.`), não com `+`; aspas duplas interpolam variáveis e aspas simples não; superglobais `$_GET`, `$_POST`, `$_SESSION`, `$_SERVER`; escopo de função não enxerga variáveis globais sem a palavra `global` ou `$GLOBALS`. Na parte de segurança, que a FCC cruza com o tópico de segurança da informação: usar `prepared statements` do PDO contra injeção de SQL, `htmlspecialchars` contra XSS, e evitar `eval`, `extract` e inclusão dinâmica de arquivos. A partir do PHP 7 há declaração de tipos de parâmetro e retorno, e `declare(strict_types=1)` desliga a coerção.",
+            "exemplo": "<?php\nvar_dump(0 == \"a\");      // PHP 8: false\nvar_dump(\"1\" == \"01\");   // true\nvar_dump(\"1\" === \"01\");  // false\nvar_dump(null == false); // true\n?>",
+            "explicacao_exemplo": "O bloco mostra por que `===` é a comparação recomendada. Em `\"1\" == \"01\"`, ambas as strings são numéricas, então o PHP as converte para número e compara 1 com 1, retornando verdadeiro — resultado indesejado se a intenção era comparar textos. Com `===`, compara-se também o tipo e o conteúdo exato, e o resultado é falso. O caso `0 == \"a\"` mudou: até o PHP 7 retornava TRUE, porque a string não numérica era convertida para 0; no PHP 8 a regra foi corrigida e o inteiro passa a ser convertido para string, resultando falso. `null == false` é verdadeiro porque ambos são considerados \"vazios\" na comparação frouxa. A conclusão operacional é usar sempre `===` quando o tipo importa, e a banca cobra exatamente esse contraste."
+          }
+        },
+        {
+          "titulo": "Python",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Linguagem interpretada, de tipagem dinâmica e FORTE, multiparadigma, com sintaxe baseada em indentação significativa. É a linguagem de referência em automação, análise de dados e aprendizado de máquina.",
+            "explicacao": "Pontos cobrados: a INDENTAÇÃO define blocos, não chaves — e misturar tabulação com espaços gera `IndentationError`; tipagem dinâmica mas FORTE, de modo que `1 + \"1\"` levanta `TypeError`, ao contrário do PHP e do JavaScript; estruturas nativas `list` (mutável), `tuple` (imutável), `dict` (mapa) e `set` (conjunto); fatiamento com `[inicio:fim:passo]`, em que o fim é EXCLUSIVO; `range(a, b)` também exclui b; compreensões de lista; funções com argumentos nomeados e valores-padrão, com a armadilha clássica do argumento-padrão MUTÁVEL, avaliado uma única vez na definição; tudo é objeto, inclusive funções e classes; gerenciamento de memória por contagem de referências mais coletor de ciclos; e o GIL (Global Interpreter Lock), que impede paralelismo real de threads em CPU, razão pela qual se usa `multiprocessing` para trabalho intensivo de processamento.",
+            "exemplo": "def acumula(valor, lista=[]):\n    lista.append(valor)\n    return lista\n\nprint(acumula(1))  # [1]\nprint(acumula(2))  # [1, 2]  <- inesperado",
+            "explicacao_exemplo": "O resultado da segunda chamada é `[1, 2]`, e não `[2]`, porque o valor-padrão `[]` é avaliado UMA ÚNICA VEZ, no momento em que a função é definida, e não a cada chamada. A lista passa então a ser compartilhada por todas as invocações que omitem o parâmetro, acumulando estado entre elas. É a armadilha mais cobrada de Python em concursos. A correção idiomática é usar `None` como padrão e criar a lista dentro da função: `def acumula(valor, lista=None): if lista is None: lista = []`. Repare também no uso de `is None` em vez de `== None`, que é a comparação recomendada para singletons."
+          }
+        },
+        {
+          "titulo": "C",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Linguagem compilada, estruturada, de tipagem estática e nível relativamente baixo, com acesso direto à memória por ponteiros. Base histórica de sistemas operacionais e de boa parte das linguagens modernas.",
+            "explicacao": "O núcleo cobrado é PONTEIROS e MEMÓRIA. `*p` declara ponteiro e também desreferencia; `&x` obtém o endereço de x. Arrays e ponteiros são intercambiáveis em muitos contextos: `v[i]` equivale a `*(v + i)`. A memória dinâmica é MANUAL: `malloc`, `calloc`, `realloc` e `free`, com os erros clássicos de vazamento (esquecer o `free`), dupla liberação e uso após liberação (use-after-free). Strings são vetores de char terminados por `'\\0'`, e o estouro de buffer decorre de funções inseguras como `gets` e `strcpy`, que devem ser substituídas por `fgets` e `strncpy` — ponto de interseção direta com o tópico de segurança. Passagem de parâmetros é SEMPRE por valor; para alterar o original, passa-se o endereço. Outros temas: operadores de incremento prefixado e pós-fixado, precedência, `struct`, `union`, `typedef` e diretivas de pré-processador (`#include`, `#define`, `#ifdef`).",
+            "exemplo": "void troca(int a, int b) { int t = a; a = b; b = t; }\nvoid trocaOk(int *a, int *b) { int t = *a; *a = *b; *b = t; }\n\nint x = 1, y = 2;\ntroca(x, y);     // x=1, y=2  (nada mudou)\ntrocaOk(&x, &y); // x=2, y=1  (trocou)",
+            "explicacao_exemplo": "A primeira função não troca nada porque C passa parâmetros SEMPRE por valor: `a` e `b` são cópias locais de x e y, e trocá-las não afeta os originais, que permanecem 1 e 2. A segunda funciona porque recebe os ENDEREÇOS (`&x`, `&y`) e opera sobre o conteúdo apontado (`*a`, `*b`), alcançando as variáveis originais. É a demonstração canônica de que não existe passagem por referência nativa em C — o que existe é passar por valor um ponteiro, que dá acesso indireto ao original. A banca costuma apresentar a primeira versão e perguntar o valor final das variáveis, esperando que o candidato responda que houve troca."
+          }
+        },
+        {
+          "titulo": "Java",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Linguagem compilada para bytecode e executada pela JVM, orientada a objetos, de tipagem estática e forte, com gerenciamento automático de memória. É a linguagem oficial da PDPJ-Br.",
+            "explicacao": "É a linguagem mais importante deste edital, porque reaparece integralmente no tópico da PDPJ-Br. Pontos cobrados: tipos PRIMITIVOS (byte, short, int, long, float, double, char, boolean) versus tipos de REFERÊNCIA, com autoboxing entre eles; `==` compara REFERÊNCIA e `equals` compara CONTEÚDO, distinção que domina as questões sobre String; imutabilidade de String e o pool de strings literais, com `StringBuilder` para concatenação em laço; herança SIMPLES de classe e MÚLTIPLA de interfaces, que desde o Java 8 admitem métodos `default` e `static`; classes abstratas versus interfaces; `final`, `static`, modificadores de acesso (`private`, `default`/pacote, `protected`, `public`); coleções (`List`, `Set`, `Map` e implementações `ArrayList`, `LinkedList`, `HashSet`, `TreeSet`, `HashMap`); genéricos com apagamento de tipo (type erasure); exceções CHECKED versus UNCHECKED; e o contrato `equals`/`hashCode`, cuja violação quebra o funcionamento de `HashMap` e `HashSet`.",
+            "exemplo": "String a = \"abc\";\nString b = \"abc\";\nString c = new String(\"abc\");\nSystem.out.println(a == b);       // true\nSystem.out.println(a == c);       // false\nSystem.out.println(a.equals(c));  // true",
+            "explicacao_exemplo": "`a == b` é verdadeiro porque os dois literais idênticos são internados no POOL DE STRINGS da JVM, de modo que ambas as variáveis apontam para o MESMO objeto. `a == c` é falso porque `new String(\"abc\")` força a criação de um objeto novo no heap, fora do pool, e `==` compara endereços, não conteúdo. `a.equals(c)` é verdadeiro porque `equals` da classe String foi sobrescrito para comparar caractere a caractere. A lição é a regra que a prova cobra sem exceção: para comparar conteúdo de objetos use SEMPRE `equals`; reserve `==` para primitivos e para verificar identidade de referência. Esse trio de linhas é praticamente um clássico de concurso."
+          }
+        },
+        {
+          "titulo": "C#",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Linguagem orientada a objetos da Microsoft, de tipagem estática e forte, executada sobre o Common Language Runtime (CLR) da plataforma .NET. Sintaticamente próxima de Java.",
+            "explicacao": "As diferenças em relação a Java são justamente o que se cobra. PROPRIEDADES com `get`/`set` em vez de métodos getter e setter explícitos. STRUCTS como tipos de VALOR, distintos de classes, que são de referência. `var` para inferência de tipo local. Modificadores `virtual` e `override` explícitos — em Java todo método não final é virtual por padrão, enquanto em C# é preciso marcar `virtual` na base e `override` na derivada; omitir `override` produz ocultação (`new`), não sobrescrita. Parâmetros `ref` e `out` para passagem por referência, inexistentes em Java. `async`/`await` nativos. LINQ para consultas integradas à linguagem. Delegados e eventos. Tipos ANULÁVEIS com `?` e os operadores `??` (coalescência nula) e `?.` (acesso condicional). Diferentemente de Java, C# NÃO tem exceções checadas — todas são unchecked —, e o `finally` existe igualmente. Namespaces em vez de pacotes, e `using` tanto para importar quanto para descarte determinístico de recursos (`IDisposable`).",
+            "exemplo": "public class Processo {\n    public string Numero { get; set; }\n    public virtual string Resumo() => $\"Processo {Numero}\";\n}\npublic class ProcessoTrabalhista : Processo {\n    public override string Resumo() => $\"Reclamatória {Numero}\";\n}",
+            "explicacao_exemplo": "O exemplo reúne três marcas da linguagem. `Numero { get; set; }` é uma PROPRIEDADE autoimplementada: o compilador gera o campo privado e os acessores, dispensando o par getNumero/setNumero do estilo Java. `virtual` na classe base e `override` na derivada são OBRIGATÓRIOS para que haja polimorfismo — se `virtual` fosse omitido, o código nem compilaria com `override`; e se `override` fosse trocado por `new`, a chamada por referência da classe base executaria o método da BASE, não o da derivada, caracterizando ocultação em vez de sobrescrita. Já `$\"...\"` é a interpolação de strings. A exigência explícita de `virtual`/`override` é a diferença mais cobrada entre C# e Java."
+          }
+        },
+        {
+          "titulo": "Arcabouço .NET",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Plataforma de desenvolvimento e execução da Microsoft que fornece runtime, bibliotecas de classes e ferramentas para múltiplas linguagens. Evoluiu do .NET Framework (apenas Windows) para o .NET Core e, a partir da versão 5, para o .NET unificado e multiplataforma.",
+            "explicacao": "Componentes essenciais: CLR (Common Language Runtime), a máquina virtual que executa o código gerenciado, cuidando de coleta de lixo, segurança de tipos e tratamento de exceções; CIL ou MSIL (Common Intermediate Language), o bytecode para o qual todas as linguagens .NET compilam; compilação JIT, que traduz CIL para código nativo em tempo de execução, com opção AOT para inicialização mais rápida; CTS (Common Type System), que define os tipos comuns a todas as linguagens; CLS (Common Language Specification), o subconjunto de regras que garante interoperabilidade entre linguagens; BCL (Base Class Library), a biblioteca-padrão; e os ASSEMBLIES, unidades de implantação em `.dll` ou `.exe`, com metadados e manifesto. É essa arquitetura que permite a uma classe escrita em C# ser herdada por código em VB.NET. Para prova, importa a distinção: .NET FRAMEWORK é legado e só roda em Windows; .NET (5 em diante) é multiplataforma e é a base do ASP.NET Core, cobrado no tópico de desenvolvimento web.",
+            "exemplo": "Explique o caminho percorrido por um arquivo .cs até ser executado.",
+            "explicacao_exemplo": "O compilador C# (Roslyn) traduz o código-fonte para CIL, que é armazenado em um ASSEMBLY, junto com metadados que descrevem os tipos. Em tempo de execução, o CLR carrega o assembly, verifica a segurança de tipos e aciona o compilador JIT, que traduz a CIL em código de máquina NATIVO da arquitetura em que se está rodando, método a método, conforme são chamados. Durante a execução, o CLR gerencia a memória por coleta de lixo e trata exceções. Duas consequências que a prova explora: o mesmo assembly roda em arquiteturas diferentes porque a tradução final só ocorre no destino, e linguagens diferentes interoperam porque todas convergem para a mesma CIL e respeitam o CTS. Afirmar que o C# é compilado diretamente para código nativo em tempo de compilação é incorreto no fluxo padrão — isso só ocorre com AOT."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "07-programacao.2",
+      "titulo": "Fundamentos",
+      "itens": [
+        {
+          "titulo": "Sintaxe, palavras-chave e estrutura de um programa",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Sintaxe é o conjunto de regras formais que define quais sequências de símbolos constituem programas válidos. Palavras-chave são identificadores reservados pela linguagem. A estrutura de um programa é a organização mínima exigida para que ele seja compilável e executável.",
+            "explicacao": "Em prova, três eixos. (1) DELIMITAÇÃO DE BLOCOS: chaves em C, Java, C#, PHP e JavaScript; `begin/end` em Pascal e Delphi; palavras-chave de fechamento em Visual Basic (`End If`, `Next`, `End Sub`); INDENTAÇÃO em Python, onde ela é sintaticamente significativa. (2) PONTO DE ENTRADA: C, Java e C# exigem um `main` — em Java, obrigatoriamente `public static void main(String[] args)` dentro de uma classe; Python e PHP executam o arquivo de cima para baixo, sem exigir função de entrada. (3) PALAVRAS RESERVADAS não podem ser usadas como identificadores, e a banca costuma apresentar declarações como `int class = 5;` para testar isso. Vale distinguir ainda ERRO DE SINTAXE, detectado na compilação ou no parsing, de ERRO SEMÂNTICO, em que o programa compila mas faz a coisa errada, e de ERRO DE EXECUÇÃO.",
+            "exemplo": "public class Principal {\n    public static void main(String[] args) {\n        System.out.println(\"Olá\");\n    }\n}",
+            "explicacao_exemplo": "A assinatura do método de entrada em Java é rígida e cada palavra tem razão de ser: `public` para que a JVM possa chamá-lo de fora; `static` para que seja invocável sem que haja instância da classe; `void` porque nada é devolvido à JVM; `main` como nome fixo; e `String[] args` para receber os argumentos de linha de comando. Alterar qualquer um desses elementos — por exemplo, remover `static` ou trocar o tipo de retorno para `int` — faz o programa COMPILAR mas falhar na execução com `NoSuchMethodError`, porque a JVM não encontra o ponto de entrada esperado. Distinguir o que impede a compilação do que só falha em tempo de execução é exatamente o que a FCC testa nesse tipo de questão."
+          }
+        },
+        {
+          "titulo": "Compilação e execução",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "COMPILAÇÃO é a tradução do código-fonte para outra forma — código de máquina ou bytecode — antes da execução. INTERPRETAÇÃO é a tradução e execução instrução a instrução, em tempo de execução.",
+            "explicacao": "As fases clássicas de um compilador, cobradas nominalmente: ANÁLISE LÉXICA (quebra o texto em tokens), ANÁLISE SINTÁTICA (verifica a gramática e monta a árvore sintática), ANÁLISE SEMÂNTICA (verifica tipos e escopos), GERAÇÃO DE CÓDIGO INTERMEDIÁRIO, OTIMIZAÇÃO e GERAÇÃO DE CÓDIGO-ALVO. Depois vêm montagem e LIGAÇÃO (linking), que resolve referências externas e pode ser estática ou dinâmica. As categorias práticas: C e Delphi compilam para NATIVO, gerando executável dependente de plataforma; Java e C# compilam para BYTECODE/CIL, executado por máquina virtual, com JIT traduzindo para nativo em tempo de execução — o que dá portabilidade ao custo de aquecimento inicial; Python e PHP são INTERPRETADOS, embora o CPython gere bytecode intermediário em arquivos `.pyc`. Consequência cobrada: linguagens compiladas detectam erros de tipo antes da execução; interpretadas só os revelam quando a linha é alcançada.",
+            "exemplo": "Em Java, um erro de digitação no nome de um método é detectado quando? E em Python?",
+            "explicacao_exemplo": "Em Java, na COMPILAÇÃO: o compilador resolve as chamadas contra os tipos declarados e, não encontrando o método, interrompe com erro, antes de qualquer execução. Em Python, apenas em TEMPO DE EXECUÇÃO, e somente quando aquela linha for efetivamente alcançada — um método digitado errado dentro de um `if` que nunca é satisfeito jamais provocará erro. Daí duas implicações práticas que a prova explora: linguagens de tipagem estática e compilação antecipada oferecem rede de proteção automática, enquanto linguagens dinâmicas transferem essa responsabilidade para a bateria de TESTES AUTOMATIZADOS, o que explica a ênfase em cobertura de testes em projetos Python. Não se trata de uma ser melhor, e sim de onde o erro é capturado."
+          }
+        },
+        {
+          "titulo": "Tipos primitivos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Tipos de dados básicos fornecidos diretamente pela linguagem, que armazenam um único valor e, em geral, não são objetos.",
+            "explicacao": "Em Java, os oito primitivos e seus tamanhos são conteúdo de memorização: `byte` (8 bits, -128 a 127), `short` (16), `int` (32), `long` (64), `float` (32), `double` (64), `char` (16 bits, Unicode) e `boolean` (tamanho não especificado). Em C, os tamanhos dependem da ARQUITETURA e do compilador, garantindo-se apenas relações mínimas — razão pela qual se usam `stdint.h` e tipos como `int32_t` em código portável. Pontos cobrados: OVERFLOW silencioso, em que somar 1 ao maior `int` produz o menor valor negativo por complemento de dois; imprecisão de PONTO FLUTUANTE, pelo padrão IEEE 754, que torna `0.1 + 0.2` diferente de `0.3` e proíbe o uso de `float`/`double` para valores monetários, onde se deve usar `BigDecimal` em Java ou `decimal` em C#; conversão IMPLÍCITA (widening, segura) e EXPLÍCITA por cast (narrowing, com perda possível); e, em Java, o AUTOBOXING entre primitivos e suas classes invólucro (`int`/`Integer`).",
+            "exemplo": "System.out.println(0.1 + 0.2 == 0.3);          // false\nSystem.out.println(0.1 + 0.2);                 // 0.30000000000000004\nint max = Integer.MAX_VALUE;\nSystem.out.println(max + 1);                   // -2147483648",
+            "explicacao_exemplo": "A primeira comparação é falsa porque 0,1 e 0,2 não têm representação exata em base 2: são armazenados como aproximações, e a soma acumula o erro, produzindo 0,30000000000000004. Por isso não se comparam floats com `==`, e sim pela diferença absoluta contra uma tolerância (epsilon); e por isso valores monetários nunca devem usar ponto flutuante. A terceira linha mostra o OVERFLOW: somar 1 ao maior inteiro de 32 bits não gera erro nem exceção — o valor \"dá a volta\" e vira o menor negativo, por causa da aritmética de complemento de dois. Esse silêncio é o que torna o overflow perigoso e, em segurança, é a base de uma classe inteira de vulnerabilidades."
+          }
+        },
+        {
+          "titulo": "Declaração e inicialização de variáveis",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "DECLARAÇÃO é a introdução de um identificador com seu tipo; INICIALIZAÇÃO é a atribuição do primeiro valor. O escopo determina onde a variável é visível, e o tempo de vida, por quanto tempo existe.",
+            "explicacao": "Regras que a prova cobra. Em Java e C#, variáveis LOCAIS não recebem valor padrão e o compilador recusa seu uso antes da atribuição (erro de \"variável possivelmente não inicializada\"); já ATRIBUTOS de classe recebem padrão automático — 0 para numéricos, `false` para booleanos e `null` para referências. Em C, variáveis locais NÃO inicializadas contêm lixo de memória, e lê-las é comportamento indefinido, sem erro de compilação — diferença crítica. ESCOPO: de bloco (dentro de chaves), de método, de classe (atributos) e global. SOMBREAMENTO (shadowing) ocorre quando uma variável local tem o mesmo nome de um atributo, e resolve-se com `this`. Em Python não há declaração: a atribuição cria a variável, e o escopo é de função, com `global` e `nonlocal` para alterar o comportamento. Constantes: `final` em Java, `const`/`readonly` em C#, `#define`/`const` em C.",
+            "exemplo": "public class Conta {\n    private int saldo;              // atributo: inicia em 0\n    public void operar() {\n        int valor;                  // local: sem valor padrão\n        System.out.println(saldo);  // imprime 0\n        // System.out.println(valor); // ERRO de compilação\n    }\n}",
+            "explicacao_exemplo": "O atributo `saldo` imprime 0 porque atributos de instância recebem valor padrão automaticamente quando o objeto é criado — numéricos em 0, `boolean` em `false`, referências em `null`. Já a variável local `valor` não recebe padrão algum, e a tentativa de lê-la quebra a COMPILAÇÃO, não a execução: o compilador Java faz análise de atribuição definida e recusa o uso. A distinção é exatamente o que se cobra, e vale contrastar com C, onde o equivalente compilaria normalmente e imprimiria lixo de memória. Ou seja, a mesma construção é erro de compilação em Java e bug silencioso em C."
+          }
+        },
+        {
+          "titulo": "Literais e strings",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "LITERAL é um valor escrito diretamente no código-fonte — numérico, de caractere, de texto, booleano ou nulo. STRING é a sequência de caracteres, tratada em algumas linguagens como tipo primitivo e em outras como objeto.",
+            "explicacao": "Literais numéricos admitem notações alternativas: hexadecimal com `0x`, binário com `0b`, octal com `0` inicial em C e Java, e separador de milhar com sublinhado em Java e Python (`1_000_000`). Sufixos definem tipo: `L` para long, `f` para float, `d` para double. Cuidado cobrado: em Java, `float f = 1.5;` não compila, porque o literal decimal é `double` por padrão e exige `1.5f`. Em strings, os temas são: IMUTABILIDADE em Java, C# e Python, de modo que toda \"alteração\" cria um novo objeto — daí usar `StringBuilder` ou `join` em laços, sob pena de desempenho quadrático; sequências de ESCAPE (`\\n`, `\\t`, `\\\\`, `\\\"`); diferença entre aspas simples e duplas (em PHP e em shell, as duplas interpolam variáveis; em Java, aspas simples delimitam `char` e duplas, `String`); interpolação (`$\"...\"` em C#, f-strings em Python, template literals em JavaScript); e blocos de texto multilinha.",
+            "exemplo": "// Java\nString s = \"\";\nfor (int i = 0; i < 1000; i++) {\n    s += i;                 // cria 1000 objetos String\n}\n\nStringBuilder sb = new StringBuilder();\nfor (int i = 0; i < 1000; i++) {\n    sb.append(i);           // altera o mesmo buffer\n}",
+            "explicacao_exemplo": "O primeiro laço é ineficiente porque String é IMUTÁVEL: cada `s += i` não modifica o objeto existente, mas cria um novo, copiando todo o conteúdo anterior e descartando o antigo para o coletor de lixo. Com n concatenações, o custo total cresce de forma quadrática em relação ao tamanho. O segundo laço usa `StringBuilder`, que mantém um buffer interno mutável e apenas acrescenta ao final, com custo amortizado linear. A regra prática que a prova cobra é: concatenação pontual pode usar `+`; concatenação dentro de laço deve usar `StringBuilder` (ou `StringBuffer`, sua versão sincronizada para uso entre threads)."
+          }
+        },
+        {
+          "titulo": "Operadores e precedência",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Operadores são símbolos que representam operações sobre operandos. Precedência define qual operador é avaliado primeiro; associatividade define a ordem entre operadores de mesma precedência.",
+            "explicacao": "Categorias: ARITMÉTICOS (+, -, *, /, %), RELACIONAIS (==, !=, >, <, >=, <=), LÓGICOS (&&, ||, !), BIT A BIT (&, |, ^, ~, <<, >>, >>>), ATRIBUIÇÃO (=, +=, -=), TERNÁRIO (?:) e de incremento/decremento (++, --). Pontos cobrados: DIVISÃO INTEIRA, em que `7 / 2` resulta 3 em C, Java e C#, e `7 / 2` resulta 3.5 em Python 3, onde a divisão inteira exige `//`; o operador `%` com negativos, cujo sinal acompanha o dividendo nessas linguagens; CURTO-CIRCUITO, pelo qual `&&` e `||` não avaliam o segundo operando quando o resultado já está determinado, enquanto `&` e `|` avaliam ambos — base do idioma defensivo `if (obj != null && obj.metodo())`; e a diferença entre `++i` (pré-incremento, incrementa e devolve o novo valor) e `i++` (pós-incremento, devolve o valor antigo e depois incrementa). A precedência geral, do mais forte ao mais fraco: unários, multiplicativos, aditivos, deslocamento, relacionais, igualdade, bit a bit, lógicos, ternário, atribuição.",
+            "exemplo": "int i = 5;\nint a = i++;   // a = 5, i = 6\nint b = ++i;   // b = 7, i = 7\n\nSystem.out.println(2 + 3 * 4);        // 14\nSystem.out.println(7 / 2);            // 3\nSystem.out.println(-7 % 3);           // -1",
+            "explicacao_exemplo": "Em `a = i++`, o PÓS-incremento devolve o valor corrente (5) e só depois incrementa i para 6 — por isso `a` vale 5. Em `b = ++i`, o PRÉ-incremento altera i primeiro (de 6 para 7) e devolve o valor já atualizado, de modo que `b` vale 7. `2 + 3 * 4` é 14 porque a multiplicação tem precedência maior que a adição; quem responde 20 aplicou ordem de leitura. `7 / 2` é 3 porque ambos os operandos são inteiros e a divisão é inteira, truncando o resultado — para obter 3.5 seria preciso que ao menos um operando fosse de ponto flutuante. E `-7 % 3` é -1 porque, nessas linguagens, o resto herda o sinal do DIVIDENDO; em Python, o mesmo cálculo resulta 2, pois a regra ali é outra."
+          }
+        },
+        {
+          "titulo": "Controle de fluxo e repetição",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Estruturas que alteram a execução sequencial do programa: condicionais (`if`, `else`, `switch`), laços (`for`, `while`, `do-while`, `foreach`) e desvios (`break`, `continue`, `return`, `goto`).",
+            "explicacao": "Pontos cobrados: diferença entre `while` (testa ANTES, podendo executar zero vezes) e `do-while` (testa DEPOIS, executando ao menos uma vez); o `switch` e o FALL-THROUGH, pelo qual a ausência de `break` faz a execução prosseguir pelos casos seguintes — comportamento presente em C, Java e C#, mas não no `switch` do Visual Basic (`Select Case`), que não encadeia; `break` encerra o laço e `continue` pula para a próxima iteração; laços ANINHADOS e o uso de rótulos (`label`) em Java para romper o laço externo; e a inexistência de `switch` tradicional em Python, substituído por `if/elif/else` ou, a partir da versão 3.10, por `match/case` com correspondência estrutural. Vale ainda distinguir laços controlados por CONTADOR, por CONDIÇÃO e por SENTINELA, e reconhecer o laço infinito e o off-by-one, erro de uma unidade no limite, que é o defeito mais comum em código com índices.",
+            "exemplo": "int x = 2;\nswitch (x) {\n    case 1: System.out.println(\"um\");\n    case 2: System.out.println(\"dois\");\n    case 3: System.out.println(\"três\");\n    default: System.out.println(\"outro\");\n}",
+            "explicacao_exemplo": "A saída é `dois`, `três` e `outro` — três linhas, não uma. A execução entra no `case 2`, imprime \"dois\" e, por não encontrar `break`, CAI nos casos seguintes e executa também o `case 3` e o `default`, independentemente de suas condições. É o FALL-THROUGH, e a correção é inserir `break` ao final de cada caso. Note dois detalhes que a banca explora: o `default` não precisa ficar por último, mas é executado na queda esteja onde estiver; e o fall-through é às vezes DESEJADO, para agrupar casos que compartilham tratamento (`case 1: case 2: ... break;`). Questões sobre `switch` quase sempre giram em torno da ausência proposital do `break`."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "07-programacao.3",
+      "titulo": "Orientação a objetos",
+      "itens": [
+        {
+          "titulo": "Classes, interfaces, métodos e variáveis",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "CLASSE é o molde que define estado (atributos) e comportamento (métodos) de objetos. INTERFACE é um contrato que declara comportamentos sem implementá-los (ou com implementações padrão). OBJETO é a instância da classe.",
+            "explicacao": "Os quatro pilares da orientação a objetos são o eixo do tópico: ABSTRAÇÃO (representar o essencial do domínio), ENCAPSULAMENTO (ocultar o estado interno), HERANÇA (reaproveitar e especializar) e POLIMORFISMO (um mesmo contrato com comportamentos distintos). CLASSE ABSTRATA versus INTERFACE é a comparação mais cobrada: a abstrata pode ter estado (atributos de instância), construtor e métodos concretos, mas só se herda UMA; a interface não tem estado de instância, não tem construtor, e uma classe pode implementar VÁRIAS — desde o Java 8 ela admite métodos `default` e `static`, e desde o 9, métodos privados. Use abstrata quando houver relação \"é um tipo de\" com estado compartilhado; interface quando houver capacidade \"é capaz de\". Outros pontos: construtores e sua sobrecarga, `this` e `super`, membros `static` (pertencem à classe, não à instância) e a diferença entre variável de instância e variável de classe.",
+            "exemplo": "public abstract class Documento {\n    protected String numero;                 // estado: só classe abstrata tem\n    public abstract String tipo();           // sem corpo\n    public String identificacao() { return tipo() + \" \" + numero; }\n}\npublic interface Assinavel {\n    void assinar(String certificado);\n    default boolean exigeToken() { return true; }\n}\npublic class Peticao extends Documento implements Assinavel { /* ... */ }",
+            "explicacao_exemplo": "A classe `Documento` só pode ser abstrata — e não interface — porque mantém ESTADO (`numero`) e oferece um método concreto (`identificacao`) que reutiliza o abstrato. Já `Assinavel` é interface porque descreve uma CAPACIDADE que pode ser atribuída a classes de hierarquias diferentes, e seu `default` permite fornecer comportamento padrão sem quebrar implementações existentes. `Peticao` demonstra a regra central: `extends` aceita UMA classe, `implements` aceita VÁRIAS interfaces — é assim que Java contorna a ausência de herança múltipla. A questão típica pede justamente quando escolher cada uma, e o critério é a presença de estado e a necessidade de múltipla herança de contrato."
+          }
+        },
+        {
+          "titulo": "Encapsulamento e packages",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "ENCAPSULAMENTO é a ocultação do estado interno de um objeto, expondo apenas uma interface controlada de acesso. PACKAGES (pacotes) são agrupamentos lógicos de tipos relacionados, que também definem um nível de visibilidade.",
+            "explicacao": "Os modificadores de acesso em Java, do mais restrito ao mais aberto: `private` (só a própria classe); DEFAULT ou package-private, quando nenhum modificador é escrito (a própria classe e as do mesmo pacote); `protected` (as anteriores mais as subclasses, inclusive de outros pacotes); e `public` (qualquer um). Em C# o conjunto é análogo, com `internal` no lugar do default (visível no mesmo assembly) e `protected internal`. A prática canônica é declarar atributos `private` e expô-los por métodos de acesso, o que permite validar na escrita, calcular na leitura e alterar a representação interna sem quebrar quem usa a classe. Em Python não há modificadores reais: usa-se a convenção de um sublinhado para \"interno\" e dois sublinhados para acionar o name mangling, que dificulta mas não impede o acesso. Convenção de nomes de pacote: domínio invertido, como `br.jus.trt4.sistema.processo`.",
+            "exemplo": "public class Processo {\n    private double valorCausa;\n    public void setValorCausa(double v) {\n        if (v < 0) throw new IllegalArgumentException(\"valor negativo\");\n        this.valorCausa = v;\n    }\n    public double getValorCausa() { return valorCausa; }\n}",
+            "explicacao_exemplo": "O encapsulamento aqui não é formalidade: ele é o que torna o INVARIANTE da classe garantido. Como `valorCausa` é `private`, nenhum código externo consegue atribuir um valor negativo diretamente; o único caminho passa pelo `set`, que valida e rejeita. Se o atributo fosse `public`, qualquer parte do sistema poderia corrompê-lo, e não haveria um ponto único onde impor a regra. Ganha-se também liberdade de evolução: trocar `double` por `BigDecimal` internamente — o que, aliás, seria o correto para valores monetários — exigiria mudar apenas esta classe, não seus consumidores. A resposta errada clássica define encapsulamento como \"criar getters e setters para todos os atributos\", o que é o oposto: expor tudo por acessores automáticos anula o benefício."
+          }
+        },
+        {
+          "titulo": "Sobrecarga e sobrescrita",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "SOBRECARGA (overloading) é definir, na mesma classe, vários métodos com o mesmo nome e listas de parâmetros diferentes. SOBRESCRITA (overriding) é redefinir, na subclasse, um método herdado, com a MESMA assinatura.",
+            "explicacao": "A distinção é o item mais cobrado de orientação a objetos. SOBRECARGA é resolvida em TEMPO DE COMPILAÇÃO, pelo tipo declarado dos argumentos — chama-se polimorfismo estático ou ligação precoce. Varia o número, o tipo ou a ordem dos parâmetros; NÃO basta mudar o tipo de retorno, nem o nome dos parâmetros, sob pena de erro de compilação. SOBRESCRITA é resolvida em TEMPO DE EXECUÇÃO, pelo tipo real do objeto — polimorfismo dinâmico ou ligação tardia. Suas regras em Java: mesma assinatura; o tipo de retorno deve ser o mesmo ou COVARIANTE (subtipo); a visibilidade não pode ser reduzida; não se pode lançar exceções checadas novas ou mais abrangentes; métodos `private`, `static` e `final` não são sobrescritos — `static` sofre OCULTAÇÃO (hiding), não sobrescrita. Em C#, exige-se `virtual` na base e `override` na derivada. A anotação `@Override` em Java não é obrigatória, mas faz o compilador verificar se a sobrescrita é válida.",
+            "exemplo": "class Pai {\n    void mostrar(int x) { System.out.println(\"Pai int\"); }\n    void mostrar(String s) { System.out.println(\"Pai String\"); }  // sobrecarga\n}\nclass Filho extends Pai {\n    @Override\n    void mostrar(int x) { System.out.println(\"Filho int\"); }      // sobrescrita\n}\n\nPai p = new Filho();\np.mostrar(1);        // \"Filho int\"\np.mostrar(\"a\");      // \"Pai String\"",
+            "explicacao_exemplo": "`p.mostrar(1)` imprime \"Filho int\" embora a variável seja declarada como `Pai`: a SOBRESCRITA é resolvida em tempo de execução pelo tipo REAL do objeto, que é `Filho`. É isso que caracteriza o polimorfismo dinâmico, e é o mecanismo que permite programar contra a abstração. Já `p.mostrar(\"a\")` imprime \"Pai String\" porque `Filho` não redefiniu essa versão; a SOBRECARGA foi resolvida em tempo de compilação, escolhendo o método cuja assinatura corresponde ao argumento `String`, e a implementação encontrada é a herdada. O exemplo reúne as duas resoluções no mesmo objeto, que é precisamente o cenário que a banca monta para separar quem distingue os dois conceitos."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "07-programacao.4",
+      "titulo": "Outros",
+      "itens": [
+        {
+          "titulo": "Bibliotecas e componentes",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "BIBLIOTECA é um conjunto reutilizável de código invocado pela aplicação. COMPONENTE é uma unidade de software com interface bem definida, substituível e implantável de forma independente.",
+            "explicacao": "A distinção conceitual mais cobrada é entre BIBLIOTECA e FRAMEWORK, e ela se resolve pela INVERSÃO DE CONTROLE: na biblioteca, o seu código chama o código dela; no framework, o framework chama o seu código — é o \"princípio de Hollywood\", não nos chame, nós chamamos você. Spring, Angular e JSF são frameworks; Apache Commons e jQuery são bibliotecas. Temas correlatos: LIGAÇÃO ESTÁTICA (a biblioteca é copiada para dentro do executável, que fica maior mas autossuficiente) versus DINÂMICA (resolvida em tempo de carga ou execução, via `.dll` ou `.so`, com menor tamanho e atualização independente, ao custo do risco de incompatibilidade de versão); GERENCIADORES DE DEPENDÊNCIA (Maven e Gradle em Java, NuGet em .NET, pip em Python, Composer em PHP, npm em JavaScript); e o controle de dependências TRANSITIVAS, que é também questão de segurança — vulnerabilidade em dependência de terceiro é um dos itens do OWASP Top 10, cobrado no tópico de segurança deste mesmo edital.",
+            "exemplo": "Classifique como biblioteca ou framework: (a) Spring Boot; (b) Apache Commons Lang; (c) React; (d) jQuery.",
+            "explicacao_exemplo": "(a) Spring Boot é FRAMEWORK: você escreve classes anotadas e o contêiner as instancia, injeta dependências e invoca seus métodos no momento adequado — o controle do fluxo é dele. (b) Apache Commons Lang é BIBLIOTECA: você chama `StringUtils.isBlank(...)` quando quer, e o fluxo continua seu. (c) React é FRAMEWORK pela lógica de inversão de controle, pois o ciclo de renderização chama seus componentes, embora se apresente como biblioteca de UI — questões costumam aceitar essa ambiguidade, então atenha-se ao critério de quem chama quem. (d) jQuery é BIBLIOTECA: você invoca `$(...)` e segue. O teste decisivo é sempre: quem está no comando do fluxo de execução?"
+          }
+        },
+        {
+          "titulo": "Tratamento de exceções",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Mecanismo estruturado para sinalizar e tratar condições anormais em tempo de execução, separando o código de tratamento de erro do código do fluxo principal.",
+            "explicacao": "A estrutura é `try` (bloco protegido), `catch` (tratador por tipo), `finally` (executa SEMPRE, com ou sem exceção) e `throw`/`throws` (lançar e declarar). Em Java, a hierarquia parte de `Throwable`, dividindo-se em `Error` (falhas graves da JVM, como `OutOfMemoryError`, que não se deve capturar) e `Exception`, que por sua vez se divide em CHECKED (verificadas em compilação, obrigando a tratar ou declarar — por exemplo `IOException`, `SQLException`) e UNCHECKED, descendentes de `RuntimeException` (`NullPointerException`, `IllegalArgumentException`, `ArrayIndexOutOfBoundsException`), não verificadas em compilação. C#, Python e PHP só têm exceções do tipo unchecked. Pontos cobrados: a ordem dos `catch` vai do tipo MAIS ESPECÍFICO para o mais genérico, pois colocar `catch (Exception e)` primeiro torna os seguintes inalcançáveis e quebra a compilação; o `finally` executa inclusive quando há `return` no `try`; e `try-with-resources` em Java (e `using` em C#) fecha recursos automaticamente. Antipadrões que a prova aponta: capturar `Exception` genericamente e engolir a exceção com bloco vazio.",
+            "exemplo": "try {\n    int[] v = new int[2];\n    v[5] = 10;\n    return \"ok\";\n} catch (ArrayIndexOutOfBoundsException e) {\n    return \"erro de índice\";\n} finally {\n    System.out.println(\"finally sempre executa\");\n}",
+            "explicacao_exemplo": "A atribuição `v[5]` em um vetor de tamanho 2 lança `ArrayIndexOutOfBoundsException`, que é UNCHECKED — por isso o código compila mesmo sem `throws`. O `catch` específico captura a exceção e o método retorna \"erro de índice\". O ponto central é o `finally`: ele é executado ANTES de o método efetivamente retornar, de modo que a mensagem é impressa em qualquer cenário — com exceção, sem exceção, e mesmo havendo `return` dentro do `try`. É por isso que o `finally` é o lugar de liberar recursos. Um detalhe adicional que a banca explora: se o próprio `finally` contiver um `return`, ele SOBRESCREVE o retorno do `try` ou do `catch`, prática desaconselhada justamente por mascarar exceções."
+          }
+        },
+        {
+          "titulo": "Acesso a banco de dados",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de APIs e padrões pelos quais a aplicação se conecta a um SGBD, envia comandos e processa resultados. Em Java, o padrão base é o JDBC; em .NET, o ADO.NET; em PHP, o PDO; em Python, a PEP 249 (DB-API).",
+            "explicacao": "O fluxo típico do JDBC: carregar o driver, obter `Connection` (normalmente de um POOL, não criando conexão a cada requisição), criar `Statement` ou `PreparedStatement`, executar com `executeQuery` (SELECT, devolve `ResultSet`) ou `executeUpdate` (INSERT, UPDATE, DELETE, devolve contagem), percorrer o resultado e FECHAR os recursos na ordem inversa, de preferência com `try-with-resources`. O ponto mais cobrado, e que liga este item à segurança da informação, é o uso de `PreparedStatement` com parâmetros em vez de concatenação de strings: a consulta parametrizada é enviada ao banco com a estrutura já fixada, de modo que o valor fornecido pelo usuário nunca é interpretado como comando, o que elimina a INJEÇÃO DE SQL e ainda permite reaproveitar o plano de execução. Complementam o tema: transações com `setAutoCommit(false)`, `commit` e `rollback`; níveis de isolamento; e o mapeamento objeto-relacional por JPA e Hibernate, cobrado no tópico da PDPJ-Br.",
+            "exemplo": "// VULNERÁVEL\nString sql = \"SELECT * FROM usuario WHERE login = '\" + login + \"'\";\nstmt.executeQuery(sql);\n\n// SEGURO\nPreparedStatement ps = con.prepareStatement(\n    \"SELECT * FROM usuario WHERE login = ?\");\nps.setString(1, login);\nps.executeQuery();",
+            "explicacao_exemplo": "Na primeira versão, se o usuário informar `' OR '1'='1`, a string montada vira `SELECT * FROM usuario WHERE login = '' OR '1'='1'`, cuja condição é sempre verdadeira e retorna todos os registros — e variações do mesmo ataque permitem unir tabelas ou até alterar dados. A causa é a concatenação: o valor passa a fazer parte da ESTRUTURA do comando. Na versão segura, a consulta é enviada ao banco com a estrutura fixa e o `?` como marcador; o valor viaja separadamente e é tratado sempre como DADO, jamais como SQL, ainda que contenha aspas ou palavras-chave. Por isso a parametrização é a defesa primária contra injeção, e não a validação de entrada, que é apenas complementar."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

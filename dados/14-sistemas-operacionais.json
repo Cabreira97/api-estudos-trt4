@@ -1,0 +1,174 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "14-sistemas-operacionais",
+  "area": "Conhecimentos Específicos",
+  "disciplina": "Sistemas Operacionais",
+  "peso": 2,
+  "prioridade": "alta",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "14-sistemas-operacionais.1",
+      "titulo": "Teoria",
+      "itens": [
+        {
+          "titulo": "Processos e threads",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "PROCESSO é um programa em execução, com espaço de endereçamento próprio, recursos alocados e um contexto mantido pelo sistema operacional. THREAD é a unidade de execução dentro de um processo, que compartilha com as demais o espaço de memória e os recursos.",
+            "explicacao": "O PCB (Process Control Block) guarda identificador, estado, contador de programa, registradores, informações de memória, arquivos abertos e dados de escalonamento. Os ESTADOS do processo e suas transições são conteúdo de memorização: NOVO, PRONTO, EXECUTANDO, BLOQUEADO (ou em espera) e TERMINADO — note que de BLOQUEADO não se vai direto para EXECUTANDO, mas sempre para PRONTO. TROCA DE CONTEXTO é a gravação do contexto de um processo e a restauração de outro, operação que consome tempo sem produzir trabalho útil (sobrecarga). Diferenças cobradas: criar e trocar THREADS é mais barato que processos, porque não há troca de espaço de endereçamento; threads compartilham memória, o que facilita a comunicação e, ao mesmo tempo, cria condições de corrida; a falha de uma thread pode derrubar o processo inteiro, enquanto processos são isolados. Modelos de mapeamento: um-para-um, muitos-para-um e muitos-para-muitos. Em Linux, `fork` cria processo e `clone` sustenta threads; processos ZUMBIS são os que terminaram e cujo código de saída ainda não foi coletado pelo pai, e ÓRFÃOS são os que perderam o pai e passam a ser adotados pelo init.",
+            "exemplo": "Por que um servidor web com milhares de conexões simultâneas usa threads ou entrada e saída assíncrona, e não um processo por conexão?",
+            "explicacao_exemplo": "Porque o custo por processo é alto em três dimensões. MEMÓRIA: cada processo tem espaço de endereçamento próprio, com suas tabelas de página e pilha, o que para dez mil conexões significa consumo proibitivo. CRIAÇÃO: `fork` replica estruturas de controle e tabelas, custando muito mais que criar uma thread. TROCA DE CONTEXTO: alternar entre processos exige trocar o espaço de endereçamento, invalidando entradas da TLB e esfriando os caches, enquanto a troca entre threads do mesmo processo preserva esse estado. Threads reduzem os três custos, mas ainda consomem pilha e sofrem troca de contexto, o que levou ao modelo de ENTRADA E SAÍDA ASSÍNCRONA com poucas threads e laço de eventos, adotado por Nginx e Node.js: uma conexão aguardando rede não custa thread alguma, apenas um registro de estado. É o mesmo raciocínio visto no tópico de Node.js, agora pelo lado do sistema operacional."
+          }
+        },
+        {
+          "titulo": "Alocação de CPU",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Atividade do escalonador de decidir qual processo pronto recebe o processador e por quanto tempo, segundo uma política que busca equilibrar vazão, tempo de resposta, tempo de retorno e justiça.",
+            "explicacao": "A distinção primeira é entre escalonamento PREEMPTIVO, em que o sistema pode retirar a CPU de um processo em execução, e NÃO PREEMPTIVO ou cooperativo, em que o processo só a libera voluntariamente. ALGORITMOS cobrados: FCFS/FIFO (primeiro a chegar, primeiro a ser servido — não preemptivo, simples, sujeito ao efeito comboio, em que um processo longo atrasa todos); SJF (menor job primeiro — ótimo quanto ao tempo médio de espera, mas exige prever a duração e pode causar inanição dos longos); SRTF (versão preemptiva do SJF); PRIORIDADE (com risco de inanição, mitigado por ENVELHECIMENTO, que eleva gradualmente a prioridade de quem espera); ROUND-ROBIN (fatia de tempo circular — preemptivo e justo, com desempenho muito sensível ao tamanho do quantum: pequeno demais, a sobrecarga de troca domina; grande demais, degenera em FCFS); e FILAS MULTINÍVEL, com ou sem realimentação, que é o modelo dos sistemas reais. Métricas: tempo de espera, tempo de retorno (turnaround), tempo de resposta, vazão e utilização da CPU.",
+            "exemplo": "Processos: A (chegada 0, duração 7), B (chegada 2, duração 4), C (chegada 4, duração 1). Compare o tempo médio de espera em FCFS e em SJF não preemptivo.",
+            "explicacao_exemplo": "Em FCFS a ordem é A, B, C: A espera 0, B espera 7−2=5, C espera 11−4=7; a média é (0+5+7)/3 = 4,0. Em SJF não preemptivo, A começa em 0 e termina em 7 (não há preempção); nesse instante B e C já chegaram, e escolhe-se C, de duração 1, que espera 7−4=3 e termina em 8; depois B, que espera 8−2=6; a média é (0+3+6)/3 = 3,0. O SJF reduz o tempo médio de espera, e é demonstrável que ele é ÓTIMO nesse critério — resultado que a prova cobra. As ressalvas também: a duração futura não é conhecida na prática, sendo apenas estimada por médias exponenciais do histórico; e processos longos podem sofrer INANIÇÃO se os curtos continuarem chegando. Repare que a média menor não significa melhor para todos: B piorou de 5 para 6."
+          }
+        },
+        {
+          "titulo": "Comunicação e sincronização",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Mecanismos pelos quais processos e threads trocam informação (comunicação entre processos, IPC) e coordenam o acesso a recursos compartilhados, de modo a preservar a consistência (sincronização).",
+            "explicacao": "O problema de base é a CONDIÇÃO DE CORRIDA: quando dois fluxos acessam o mesmo dado e ao menos um escreve, o resultado passa a depender da ordem de execução. Chama-se REGIÃO CRÍTICA o trecho que acessa o recurso compartilhado, e sua solução deve satisfazer três requisitos: EXCLUSÃO MÚTUA, PROGRESSO e ESPERA LIMITADA. Mecanismos: MUTEX (exclusão mútua binária, com dono); SEMÁFORO, de Dijkstra, com as operações P/wait (decrementa, bloqueia se negativo) e V/signal (incrementa, libera), nas variantes binário e CONTADOR, que permite N acessos simultâneos; MONITOR, construção de linguagem com exclusão implícita e variáveis de condição — em Java, `synchronized` com `wait`/`notify`; barreiras; e espera ocupada (spinlock), aceitável apenas para seções muito curtas em multiprocessadores. IPC: memória compartilhada (rápida, exige sincronização explícita), troca de mensagens (send/receive, síncrona ou assíncrona), pipes, filas de mensagens, sockets e sinais. Problemas clássicos: produtor-consumidor, leitores-escritores e jantar dos filósofos.",
+            "exemplo": "Duas threads executam `saldo = saldo + 100` sobre um saldo inicial de 1000. Por que o resultado pode ser 1100 em vez de 1200?",
+            "explicacao_exemplo": "Porque `saldo = saldo + 100` não é uma operação ATÔMICA: ela se decompõe em ler o valor da memória para um registrador, somar 100 e escrever de volta. Se a primeira thread lê 1000 e é preemptada antes de escrever, a segunda lê o mesmo 1000, soma e grava 1100; quando a primeira retoma, ela ainda carrega 1000 em seu registrador, soma e grava 1100 de novo — uma das atualizações foi PERDIDA. É a condição de corrida clássica, e note que ela depende do entrelaçamento: o código pode funcionar corretamente milhares de vezes antes de falhar, o que torna o defeito difícil de reproduzir. A solução é tornar a sequência atômica, protegendo-a com mutex, semáforo ou bloco sincronizado, ou usando uma operação atômica de hardware do tipo compare-and-swap, como as das classes atômicas de Java. É o mesmo fenômeno da atualização perdida visto em transações de banco de dados."
+          }
+        },
+        {
+          "titulo": "Deadlocks e starvation",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "DEADLOCK (impasse) é a situação em que dois ou mais processos ficam bloqueados indefinidamente, cada um esperando um recurso retido por outro do mesmo conjunto. STARVATION (inanição) é a situação em que um processo, embora não bloqueado, nunca consegue acesso ao recurso porque é sistematicamente preterido.",
+            "explicacao": "As QUATRO CONDIÇÕES DE COFFMAN, necessárias e simultâneas para o impasse, são conteúdo de memorização: (1) EXCLUSÃO MÚTUA, o recurso não é compartilhável; (2) POSSE E ESPERA (hold and wait), o processo retém um recurso e espera por outro; (3) AUSÊNCIA DE PREEMPÇÃO, o recurso não pode ser retirado à força; (4) ESPERA CIRCULAR, há uma cadeia fechada de esperas. Basta quebrar UMA delas para impedir o impasse. Estratégias: PREVENÇÃO (negar estruturalmente uma das condições, por exemplo exigindo ordem global de aquisição, que quebra a espera circular); IMPEDIMENTO ou evitação (análise dinâmica, com o ALGORITMO DO BANQUEIRO, que só concede o recurso se o estado resultante for seguro); DETECÇÃO E RECUPERAÇÃO (grafo de alocação de recursos, com ciclo indicando impasse, seguido de aborto ou reversão); e a avestruz, que consiste em ignorar, adotada por sistemas de propósito geral. A distinção essencial: no impasse os processos estão BLOQUEADOS; na inanição, o processo está PRONTO mas nunca é escolhido, e a solução é envelhecimento ou política justa.",
+            "exemplo": "A thread 1 trava a conta A e depois pede a conta B; a thread 2 trava B e depois pede A. Como evitar o impasse?",
+            "explicacao_exemplo": "Quebrando a ESPERA CIRCULAR com uma ORDEM GLOBAL de aquisição: estabelece-se que os bloqueios são sempre tomados em ordem crescente de identificador de conta, de modo que ambas as threads travem primeiro A e depois B. A segunda thread, ao tentar travar A primeiro, apenas aguarda — não retém B enquanto espera, e não há ciclo possível. É a solução preferida por ser simples, local e sem custo de execução. As alternativas, que a prova também cobra: quebrar POSSE E ESPERA, exigindo que o processo adquira todos os recursos de uma vez ou nenhum, o que reduz a concorrência; quebrar a AUSÊNCIA DE PREEMPÇÃO usando tentativas com tempo limite (`tryLock`), em que a thread libera o que tem e recomeça, ao custo de possível `livelock` se ambas recuarem em sincronia; e, por fim, detectar e abortar, estratégia usada pelos SGBDs, que escolhem uma transação vítima e a revertem."
+          }
+        },
+        {
+          "titulo": "Gerenciamento de memória: alocação, segmentação, memória virtual e paginação",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de técnicas pelas quais o sistema operacional controla a memória principal: aloca espaço aos processos, traduz endereços lógicos em físicos, protege o espaço de cada processo e estende a memória disponível usando o disco.",
+            "explicacao": "ALOCAÇÃO CONTÍGUA e suas políticas de escolha de partição — first-fit, best-fit e worst-fit — produzem FRAGMENTAÇÃO EXTERNA (espaço livre disperso em blocos pequenos). PAGINAÇÃO divide a memória lógica em PÁGINAS e a física em QUADROS de tamanho igual, eliminando a fragmentação externa e gerando FRAGMENTAÇÃO INTERNA (sobra dentro da última página); a tradução usa TABELA DE PÁGINAS e é acelerada pela TLB, cache de traduções. SEGMENTAÇÃO divide por unidades LÓGICAS de tamanho variável — código, dados, pilha —, favorecendo proteção e compartilhamento, mas reintroduzindo fragmentação externa; sistemas reais combinam as duas. MEMÓRIA VIRTUAL permite executar processos maiores que a memória física, carregando páginas por DEMANDA; o acesso a página ausente provoca FALTA DE PÁGINA (page fault), que o sistema atende buscando-a no disco. ALGORITMOS DE SUBSTITUIÇÃO: ótimo (teórico), FIFO (sujeito à ANOMALIA DE BELADY, em que mais quadros podem aumentar as faltas), LRU e relógio (aproximação do LRU). THRASHING é o estado em que o sistema passa mais tempo paginando do que executando, combatido pelo modelo do CONJUNTO DE TRABALHO.",
+            "exemplo": "Um servidor começa a responder lentíssimo, com uso de CPU baixo e disco a 100%. O que está acontecendo e por que adicionar CPU não resolve?",
+            "explicacao_exemplo": "É THRASHING. A soma dos conjuntos de trabalho dos processos excede a memória física disponível, de modo que cada processo, ao ser escalonado, encontra suas páginas no disco e provoca falta de página; ele bloqueia esperando a leitura, outro processo entra e expulsa as páginas do primeiro, e o ciclo se repete. O resultado é exatamente o quadro descrito: a CPU fica OCIOSA porque quase todos os processos estão bloqueados em entrada e saída, enquanto o disco satura com paginação. Adicionar CPU não resolve porque o gargalo não é processamento — e, pior, se o sistema interpretar a baixa utilização da CPU como sinal para admitir MAIS processos, agravará o problema, que é o efeito perverso clássico. As soluções corretas são aumentar a memória física, reduzir o número de processos ativos ou diminuir o consumo de memória da aplicação, por exemplo ajustando o heap da JVM e o pool de conexões."
+          }
+        },
+        {
+          "titulo": "Entrada e saída; armazenamento secundário e terciário",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Subsistema responsável pela comunicação com os dispositivos periféricos e pela organização do armazenamento persistente. ARMAZENAMENTO SECUNDÁRIO é a memória não volátil de acesso direto (discos, SSD); TERCIÁRIO é o de arquivamento, de acesso mais lento e geralmente removível (fitas, bibliotecas ópticas).",
+            "explicacao": "Mecanismos de entrada e saída: POLLING (consulta cíclica, desperdiça CPU), INTERRUPÇÃO (o dispositivo avisa quando termina) e DMA (Direct Memory Access, em que o controlador transfere blocos direto para a memória, liberando a CPU) — a progressão entre os três é cobrada. Camadas: software de nível de usuário, independente de dispositivo, DRIVERS e tratadores de interrupção. Conceitos: buffering, caching, spooling e escalonamento de disco, com os algoritmos FCFS, SSTF, SCAN, C-SCAN e LOOK, que visavam reduzir o movimento do braço mecânico — e que perdem relevância em SSD, onde não há busca mecânica. Armazenamento: HDD com trilhas, setores e cilindros, versus SSD baseado em memória flash, com escrita por blocos, desgaste das células, TRIM e nivelamento de desgaste. NÍVEIS DE RAID, conteúdo clássico: RAID 0 (divisão, sem redundância, desempenho); RAID 1 (espelhamento); RAID 5 (paridade distribuída, tolera a perda de UM disco); RAID 6 (dupla paridade, tolera DOIS); RAID 10 (espelhamento mais divisão). Sistemas de arquivos: ext4, XFS, NTFS, e a distinção entre NAS (nível de arquivo) e SAN (nível de bloco).",
+            "exemplo": "Um arranjo RAID 5 com cinco discos de 4 TB oferece quanto espaço útil e tolera quantas falhas?",
+            "explicacao_exemplo": "Oferece 16 TB úteis e tolera UMA falha. O cálculo do RAID 5 é (n−1) multiplicado pela capacidade do menor disco: quatro discos de dados mais o equivalente a um disco consumido pela paridade, que é DISTRIBUÍDA entre todos, e não concentrada em um deles — concentrar a paridade é característica do RAID 4. Perdido um disco, os dados são reconstruídos a partir da paridade; perdido um segundo antes da reconstrução terminar, tudo se perde. É justamente esse o risco que a prova explora: com discos de grande capacidade, a reconstrução leva muitas horas de leitura intensiva de todos os discos restantes, elevando a chance de uma segunda falha exatamente nesse período — razão pela qual se recomenda RAID 6 em arranjos de discos grandes. E vale a advertência final: RAID não é backup, pois protege contra falha de hardware, não contra exclusão acidental, corrupção lógica ou ataque de ransomware."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "14-sistemas-operacionais.2",
+      "titulo": "Linux",
+      "itens": [
+        {
+          "titulo": "Red Hat e Oracle Linux: instalação, configuração e administração",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Distribuições Linux corporativas da família Red Hat Enterprise Linux (RHEL), sendo o Oracle Linux compatível em nível binário com o RHEL. São as distribuições-padrão em servidores do Judiciário.",
+            "explicacao": "Elementos cobrados: GERENCIAMENTO DE PACOTES com RPM e os gerenciadores `yum` e `dnf`, com repositórios, grupos de pacotes e módulos; SYSTEMD como sistema de inicialização, com `systemctl` (`start`, `stop`, `enable`, `status`), unidades de serviço, `journalctl` para logs e `targets` no lugar dos antigos runlevels; HIERARQUIA DE DIRETÓRIOS segundo o FHS — `/etc` (configuração), `/var` (dados variáveis e logs), `/usr` (programas), `/home`, `/opt`, `/proc` e `/sys` (pseudossistemas de arquivos do núcleo); PERMISSÕES no modelo usuário-grupo-outros, com notação octal, mais `setuid`, `setgid`, `sticky bit` e ACLs; LVM, com volumes físicos, grupos de volume e volumes lógicos, que permite redimensionar sem reparticionar; rede com NetworkManager e `nmcli`; FIREWALLD com zonas e serviços; e SELINUX, com os modos `enforcing`, `permissive` e `disabled`, contextos de segurança e booleanos — tema recorrente, porque desativá-lo é a saída errada diante de um problema de permissão.",
+            "exemplo": "Uma aplicação web não consegue gravar em /var/www/app, embora as permissões POSIX estejam corretas (usuário dono e modo 755). O que verificar?",
+            "explicacao_exemplo": "O contexto do SELINUX. Nas distribuições da família Red Hat, o SELinux aplica controle de acesso OBRIGATÓRIO sobre as permissões POSIX: mesmo que o dono e o modo estejam corretos, o acesso é negado se o contexto do arquivo não corresponder ao domínio do processo. Diagnostica-se com `ls -Z` para ver o contexto e com `ausearch -m AVC` ou `/var/log/audit/audit.log` para localizar a negação registrada. A correção é ajustar o contexto — por exemplo com `semanage fcontext` seguido de `restorecon` — ou habilitar o booleano pertinente, como `httpd_unified`. O que NÃO se deve fazer, e é o distrator clássico, é executar `setenforce 0` ou desabilitar o SELinux no arquivo de configuração: isso resolve o sintoma desativando uma camada inteira de proteção, justamente aquela que contém o dano caso o servidor web seja comprometido."
+          }
+        },
+        {
+          "titulo": "Utilitários e comandos padrão",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de programas de linha de comando que compõem o ambiente operacional do Linux, combináveis por redirecionamento e tubulação (pipes) segundo a filosofia de fazer uma coisa e fazê-la bem.",
+            "explicacao": "Grupos cobrados. ARQUIVOS E DIRETÓRIOS: `ls`, `cd`, `cp`, `mv`, `rm`, `mkdir`, `find`, `locate`, `ln` (ligação rígida versus simbólica), `chmod`, `chown`, `du`, `df`. TEXTO: `cat`, `less`, `head`, `tail` (com `-f` para acompanhar logs), `grep` (com `-i`, `-v`, `-r`, `-E`), `sed`, `awk`, `cut`, `sort`, `uniq`, `wc`, `tr`, `diff`. PROCESSOS: `ps aux`, `top`, `htop`, `kill` e `killall` (com os sinais TERM, padrão e educado, e KILL, que não pode ser capturado), `nice`/`renice`, `jobs`, `nohup`, `&`. REDE: `ip` (que substituiu `ifconfig`), `ss` (que substituiu `netstat`), `ping`, `traceroute`, `dig`, `curl`, `wget`, `scp`, `rsync`. SISTEMA: `uname`, `uptime`, `free`, `lsof`, `mount`, `crontab`, `systemctl`, `journalctl`, `tar`. Conceitos transversais: redirecionamento (`>`, `>>`, `2>`, `&>`), tubulação (`|`), encadeamento (`&&`, `||`, `;`), `xargs` e os descritores 0, 1 e 2 para entrada, saída e erro padrão.",
+            "exemplo": "Qual comando mostra as 5 origens de IP que mais aparecem em um log de acesso do Apache?",
+            "explicacao_exemplo": "`cut -d' ' -f1 access.log | sort | uniq -c | sort -rn | head -5`. A cadeia ilustra a composição de utilitários pequenos. O `cut` extrai o primeiro campo, delimitado por espaço, que no formato comum de log é o endereço de origem. O `sort` seguinte é OBRIGATÓRIO e é o ponto que a prova explora: `uniq` só agrupa linhas ADJACENTES, de modo que, sem a ordenação prévia, ocorrências do mesmo IP espalhadas pelo arquivo seriam contadas separadamente. O `uniq -c` então conta as repetições, o `sort -rn` ordena numericamente em ordem decrescente — sem o `-n` a ordenação seria alfabética, e 9 viria depois de 100 — e o `head -5` corta nos cinco primeiros. A mesma tarefa poderia ser feita em uma única chamada de `awk`, o que vale conhecer, mas a sequência acima é a resposta canônica em questões sobre encadeamento de comandos."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "14-sistemas-operacionais.3",
+      "titulo": "Windows",
+      "itens": [
+        {
+          "titulo": "Windows 11 e Windows 10 (legado)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Versões de estação de trabalho do sistema operacional da Microsoft. O Windows 10 encerrou seu suporte convencional em outubro de 2025, passando à condição de legado, e o Windows 11 é a versão corrente nos parques institucionais.",
+            "explicacao": "Elementos cobrados: REQUISITOS de hardware do Windows 11, com exigência de TPM 2.0 e Inicialização Segura (Secure Boot), que foram o principal obstáculo à migração; SISTEMA DE ARQUIVOS NTFS, com permissões (ACL), herança, auditoria, compressão, cotas e EFS; distinção entre permissões de COMPARTILHAMENTO e permissões NTFS, cuja combinação resulta sempre na mais RESTRITIVA; BITLOCKER para cifragem de disco, apoiado no TPM; CONTAS locais, de domínio e Microsoft, com UAC (Controle de Conta de Usuário) e elevação de privilégio; POLÍTICAS DE GRUPO (GPO) aplicadas pelo domínio; REGISTRO DO WINDOWS, com as chaves raiz HKLM e HKCU; ferramentas administrativas — Gerenciador de Tarefas, Visualizador de Eventos, Monitor de Recursos, `services.msc`, `msconfig`; WINDOWS UPDATE e anéis de atualização; e Windows Defender com firewall integrado. Para a prova, retenha a diferença entre perfil local e perfil móvel (roaming) e o papel do Hyper-V e do WSL.",
+            "exemplo": "Uma pasta compartilhada tem permissão de compartilhamento \"Alterar\" e permissão NTFS \"Leitura\" para o mesmo grupo. O que o usuário consegue fazer ao acessá-la pela rede?",
+            "explicacao_exemplo": "Apenas LER. Quando um recurso é acessado pela rede, as duas camadas de permissão são avaliadas e prevalece a MAIS RESTRITIVA do conjunto — aqui, a permissão NTFS de leitura limita o que a permissão de compartilhamento havia concedido. O raciocínio inverso também vale e é cobrado: se o compartilhamento desse \"Leitura\" e o NTFS desse \"Controle total\", o acesso pela rede continuaria restrito à leitura. E há um terceiro caso, que distingue quem entendeu o mecanismo: ao acessar a mesma pasta LOCALMENTE, sentado à máquina, a permissão de compartilhamento não se aplica de modo algum, e vale somente a NTFS. É por isso que a prática recomendada é conceder compartilhamento amplo e controlar o acesso de fato pelas ACLs NTFS, que valem nos dois caminhos."
+          }
+        },
+        {
+          "titulo": "Windows Server 2019, 2022 e 2025",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Versões do sistema operacional servidor da Microsoft, organizadas por FUNÇÕES (roles) e RECURSOS (features) instaláveis conforme o papel do servidor.",
+            "explicacao": "Modos de instalação: EXPERIÊNCIA DESKTOP, com interface gráfica, e SERVER CORE, sem interface, com menor superfície de ataque, menos atualizações e menor consumo — a opção recomendada para a maioria das funções, administrada remotamente. Funções principais: AD DS (Serviços de Domínio do Active Directory), DNS, DHCP, Serviços de Arquivo, IIS, Hyper-V, WSUS, AD CS (autoridade certificadora), AD FS (federação) e Serviços de Área de Trabalho Remota. Recursos de alta disponibilidade: Failover Clustering, Storage Spaces Direct e ReFS. Administração: Gerenciador do Servidor, Windows Admin Center, PowerShell Remoting e DSC. Novidades relevantes por versão: no 2019, contêineres aprimorados e Windows Defender ATP; no 2022, segurança reforçada com núcleo protegido (secured-core), TLS 1.3 e cifragem SMB AES-256; no 2025, melhorias em contêineres, hotpatching e integração com nuvem híbrida. Licenciamento por núcleos, com as edições Standard e Datacenter diferindo sobretudo nos direitos de virtualização.",
+            "exemplo": "Por que instalar um controlador de domínio em modo Server Core é considerado mais seguro?",
+            "explicacao_exemplo": "Porque reduz a SUPERFÍCIE DE ATAQUE de forma estrutural. Sem a camada de interface gráfica, o servidor não carrega navegador, Explorador de Arquivos, componentes multimídia nem boa parte das bibliotecas associadas — e código que não está instalado não pode ser explorado. Disso decorre uma consequência operacional igualmente valorizada: há menos componentes a corrigir, o que significa menos atualizações e, portanto, menos reinicializações em um servidor cuja indisponibilidade afeta a autenticação de toda a organização. Acrescente-se o menor consumo de memória e disco. O custo é administrativo: toda a gestão passa a ser remota, por PowerShell, Windows Admin Center ou consoles MMC apontando para o servidor, o que exige equipe habituada à linha de comando. Em um controlador de domínio, cuja função é estreita e bem definida, essa troca é claramente favorável."
+          }
+        },
+        {
+          "titulo": "Active Directory",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Serviço de diretório da Microsoft que armazena informações sobre objetos da rede — usuários, grupos, computadores, impressoras — e oferece autenticação e autorização centralizadas, baseado em LDAP, Kerberos e DNS.",
+            "explicacao": "ESTRUTURA LÓGICA, cobrada nominalmente: FLORESTA (forest), o limite de segurança máximo, que pode conter várias árvores; ÁRVORE (tree), conjunto de domínios com espaço de nomes DNS contíguo; DOMÍNIO, unidade de replicação e de política; UNIDADE ORGANIZACIONAL (OU), contêiner usado para delegar administração e aplicar GPOs — e que NÃO é limite de segurança. ESTRUTURA FÍSICA: sites e controladores de domínio, com replicação multimestre. Componentes: CATÁLOGO GLOBAL, com réplica parcial de todos os objetos da floresta; as cinco funções FSMO, únicas por escopo — Schema Master e Domain Naming Master na floresta; RID Master, PDC Emulator e Infrastructure Master em cada domínio; o esquema; e a confiança entre domínios. Autenticação por KERBEROS, com concessão de tíquetes pelo KDC, carimbo de tempo e, por isso, exigência de relógios sincronizados — tolerância padrão de cinco minutos. GPOs aplicam-se na ordem local, site, domínio e OU, prevalecendo a última, salvo bloqueio de herança ou imposição (enforced).",
+            "exemplo": "Usuários não conseguem autenticar após uma manutenção, com erro relacionado a Kerberos. O que verificar primeiro?",
+            "explicacao_exemplo": "A SINCRONIZAÇÃO DE RELÓGIO. O Kerberos usa carimbos de tempo para impedir ataques de repetição e, por padrão, rejeita qualquer autenticação cuja diferença de horário entre cliente e controlador de domínio exceda cinco minutos. Uma manutenção que altere o fuso, desative o serviço de tempo ou deixe o servidor sem fonte NTP confiável produz exatamente o sintoma descrito, mesmo com credenciais corretas e rede funcionando. A verificação é feita com `w32tm /query /status` e a correção, reapontando a hierarquia de tempo — que no AD tem como referência o controlador detentor da função PDC EMULATOR do domínio raiz da floresta, de onde todos os demais derivam seu horário. Em seguida, se o problema persistir, verifica-se a resolução DNS dos registros SRV do domínio, que é a segunda causa mais comum de falha de autenticação, pois sem eles o cliente não localiza o KDC."
+          }
+        },
+        {
+          "titulo": "PowerShell",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Interpretador de comandos e linguagem de script da Microsoft, construído sobre o .NET, cuja característica distintiva é operar com OBJETOS em vez de texto puro.",
+            "explicacao": "Conceitos cobrados: CMDLETS no padrão VERBO-SUBSTANTIVO (`Get-Process`, `Set-Service`, `New-Item`, `Remove-Item`), com nomes de verbos padronizados; PIPELINE que transporta OBJETOS, de modo que `Get-Process | Where-Object CPU -gt 100 | Select-Object Name, CPU` filtra por propriedade sem precisar analisar texto — diferença central em relação ao shell Unix; cmdlets de fluxo `Where-Object`, `ForEach-Object`, `Select-Object`, `Sort-Object`, `Group-Object` e `Measure-Object`; variáveis com `$`, tipagem do .NET e acesso direto a classes; `Get-Help`, `Get-Command` e `Get-Member`, sendo este último a ferramenta de descoberta das propriedades de um objeto; MÓDULOS e a PowerShell Gallery; REMOTING com `Enter-PSSession` e `Invoke-Command`, baseado em WinRM; POLÍTICA DE EXECUÇÃO (`Restricted`, `RemoteSigned`, `AllSigned`, `Unrestricted`), que é mecanismo de segurança contra execução acidental, e não barreira contra atacante; e as diferenças entre Windows PowerShell 5.1 e PowerShell 7, este multiplataforma. Formatos de saída: `ConvertTo-Json`, `Export-Csv`, `Out-File`.",
+            "exemplo": "Por que `Get-Process | Where-Object {$_.WorkingSet -gt 500MB}` é mais confiável que extrair colunas com ferramentas de texto?",
+            "explicacao_exemplo": "Porque o pipeline transporta OBJETOS, não linhas formatadas. Cada item recebido por `Where-Object` é um objeto de processo com propriedades tipadas, e `WorkingSet` é um número de bytes comparado numericamente com `500MB`, constante que o PowerShell converte automaticamente. Não há posição de coluna a acertar, nem separador a adivinhar, nem risco de o nome de um processo com espaço desalinhar os campos, nem dependência do idioma ou da largura do terminal — problemas que afetam qualquer abordagem baseada em recortar texto. Daí a regra prática que a prova cobra: `Format-Table` e similares devem ser o ÚLTIMO elemento do pipeline, pois convertem objetos em texto de apresentação e destroem as propriedades; colocar um `Format-*` no meio da cadeia é o erro clássico, que faz os filtros seguintes deixarem de funcionar."
+          }
+        },
+        {
+          "titulo": "WSUS",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Windows Server Update Services, função do Windows Server que permite ao administrador baixar, aprovar e distribuir internamente as atualizações da Microsoft, controlando o que é aplicado a cada conjunto de máquinas.",
+            "explicacao": "Funcionamento: o servidor WSUS sincroniza-se com o Microsoft Update, baixando metadados e, conforme a configuração, os próprios arquivos; os clientes são apontados ao WSUS por POLÍTICA DE GRUPO e passam a buscar atualizações nele, em vez de na internet. Conceitos cobrados: GRUPOS DE COMPUTADORES, que permitem implantação faseada — primeiro um grupo-piloto, depois os demais; APROVAÇÃO manual ou automática por classificação e produto; classificações de atualização (críticas, de segurança, definições, service packs, drivers); e relatórios de conformidade. Benefícios: economia de banda, pois cada arquivo é baixado uma única vez para toda a rede; CONTROLE sobre o que é aplicado, evitando que uma atualização defeituosa atinja o parque inteiro; e possibilidade de atender máquinas sem acesso direto à internet, o que é determinante em redes segregadas. Alternativas e complementos: Microsoft Intune, Configuration Manager e Windows Update for Business. Conceitos correlatos de segurança: gestão de patches, janela de manutenção e o risco de postergar correções críticas.",
+            "exemplo": "Por que um tribunal com 5.000 estações prefere WSUS a deixar cada máquina baixar atualizações diretamente da internet?",
+            "explicacao_exemplo": "Por três razões cumulativas. BANDA: cada pacote é baixado uma única vez pelo servidor e distribuído internamente — sem isso, uma atualização cumulativa de cerca de um gigabyte multiplicada por cinco mil estações saturaria o enlace e degradaria o acesso aos sistemas processuais, justamente no horário de expediente. CONTROLE: a aprovação permite implantação faseada, enviando a correção primeiro a um grupo-piloto e só depois ao restante, o que contém o dano de uma atualização defeituosa — que, aplicada simultaneamente a todo o parque, pode inviabilizar o atendimento. CONFORMIDADE: os relatórios de instalação mostram quais máquinas estão desatualizadas, informação exigível em auditoria de segurança da informação. Acrescente-se o alcance de estações em redes segregadas, sem saída direta para a internet, que de outro modo simplesmente não se atualizariam."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

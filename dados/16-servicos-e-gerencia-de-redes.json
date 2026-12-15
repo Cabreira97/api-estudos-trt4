@@ -1,0 +1,164 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "16-servicos-e-gerencia-de-redes",
+  "area": "Conhecimentos Específicos",
+  "disciplina": "Serviços e Gerência de Redes",
+  "peso": 2,
+  "prioridade": "media",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "16-servicos-e-gerencia-de-redes.1",
+      "titulo": "Serviços",
+      "itens": [
+        {
+          "titulo": "E-mail, DNS, DHCP, Web Proxy",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Serviços de infraestrutura de rede: correio eletrônico, resolução de nomes, atribuição automática de endereços e intermediação do acesso web.",
+            "explicacao": "CORREIO: SMTP transporta, POP3 e IMAP entregam ao usuário; a cadeia envolve MUA (cliente), MSA, MTA (servidor de transporte) e MDA. Antifraude por três registros DNS, que são conteúdo cobrado: SPF, que lista quais servidores podem enviar em nome do domínio; DKIM, que assina criptograficamente as mensagens; e DMARC, que define a política para falhas de SPF ou DKIM (`none`, `quarantine`, `reject`) e habilita relatórios. Combate a RETRANSMISSÃO ABERTA (open relay), que transforma o servidor em origem de spam. DHCP: fluxo DORA — Discover, Offer, Request, Acknowledge —, com escopo, concessão (lease), reserva por MAC e opções (gateway, DNS, servidor NTP); como usa difusão, exige RELAY AGENT (`ip helper-address`) para atender outras sub-redes. DNS: detalhado em tópico próprio; aqui importam a divisão entre servidor interno (zona privada) e externo, e o DNS dividido (split-horizon). WEB PROXY: intermedia o acesso de saída, com cache, filtro de conteúdo por categoria, autenticação do usuário e, sobretudo, LOG de navegação — que no serviço público é exigência de auditoria. Squid é a implementação típica; o proxy pode ser explícito ou transparente.",
+            "exemplo": "Por que um servidor DHCP em uma sub-rede não atende clientes de outra sub-rede, e como resolver?",
+            "explicacao_exemplo": "Porque o cliente, ao iniciar, ainda não tem endereço IP e envia o DHCPDISCOVER por DIFUSÃO (broadcast) — e roteadores, por definição, não propagam difusão entre redes, pois é justamente isso que separa domínios de broadcast. O pedido, portanto, morre na própria sub-rede. A solução é o RELAY AGENT, configurado na interface do roteador que atende a sub-rede remota (no padrão Cisco, `ip helper-address` apontando o servidor): ele recebe a difusão local e a reencaminha ao servidor DHCP como pacote UNICAST, preenchendo o campo `giaddr` com o endereço da própria interface, o que permite ao servidor identificar de qual escopo deve tirar o endereço. A resposta faz o caminho inverso. A alternativa, menos usual, é manter um servidor DHCP por sub-rede, o que multiplica pontos de administração sem ganho."
+          }
+        },
+        {
+          "titulo": "JBoss EAP e WildFly",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Servidores de aplicação Java EE/Jakarta EE. O WILDFLY é o projeto comunitário de código aberto; o JBOSS EAP é a distribuição corporativa da Red Hat, com suporte comercial e ciclo de vida estendido, derivada dele.",
+            "explicacao": "Arquitetura: núcleo modular baseado em JBoss Modules, com carregamento de classes isolado por módulo — o que resolve conflitos de bibliotecas, mas exige declarar dependências; subsistemas configuráveis (datasources, segurança, mensageria, web via Undertow, transações). MODOS DE OPERAÇÃO, que são o ponto cobrado: STANDALONE, com um único servidor configurado em `standalone.xml`; e DOMAIN, em que um Domain Controller centraliza a configuração de vários Host Controllers e grupos de servidores, permitindo gerir dezenas de instâncias com uma configuração única. Administração pelo console web e pela CLI (`jboss-cli`), com scripts idempotentes. Recursos: pool de conexões JDBC com validação, mensageria por ActiveMQ Artemis, clustering com replicação de sessão por Infinispan, e domínios de segurança (Elytron nas versões recentes). Para prova, retenha a distinção de implantação: WAR e EAR implantados em servidor instalado, modelo tradicional, em oposição ao JAR executável com servidor embutido do Spring Boot, adotado pela PDPJ-Br.",
+            "exemplo": "Quando o modo domain compensa em relação ao standalone?",
+            "explicacao_exemplo": "Compensa quando há muitas instâncias com configuração homogênea. No modo standalone, cada servidor tem seu próprio arquivo de configuração: alterar um parâmetro — um tempo limite de pool, uma origem de dados, um ajuste de JVM — exige editar e reiniciar cada instância, e qualquer esquecimento produz divergência silenciosa entre nós, que é a causa de falhas intermitentes difíceis de diagnosticar. No modo domain, a configuração reside no Domain Controller e é propagada aos grupos de servidores, de modo que a alteração é feita uma só vez e aplicada de forma consistente, com implantação coordenada de artefatos. O custo é a complexidade: o Domain Controller torna-se componente crítico e o modelo mental é mais pesado. Por isso, para poucas instâncias — ou em arquitetura conteinerizada, em que a uniformidade já vem da IMAGEM e da orquestração — o standalone é preferível, e é o que se usa com Kubernetes."
+          }
+        },
+        {
+          "titulo": "Apache HTTP Server e IIS",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Servidores web. O APACHE HTTP SERVER é de código aberto, multiplataforma e modular; o IIS (Internet Information Services) é o servidor web da Microsoft, integrado ao Windows Server.",
+            "explicacao": "APACHE: configuração em `httpd.conf` e arquivos incluídos, com diretivas organizadas em blocos `Directory`, `Location`, `VirtualHost` e `Files`; MPMs que definem o modelo de concorrência — `prefork` (um processo por conexão), `worker` (híbrido de processos e threads) e `event` (otimizado para conexões persistentes); módulos essenciais como `mod_ssl`, `mod_rewrite`, `mod_proxy`, `mod_headers` e `mod_security` (WAF); `.htaccess` para configuração por diretório, cômodo mas custoso em desempenho, por ser lido a cada requisição. IIS: gerenciado pelo IIS Manager e pelo `appcmd`, com sites, aplicações e DIRETÓRIOS VIRTUAIS; POOLS DE APLICAÇÃO, que isolam aplicações em processos distintos (`w3wp.exe`) com identidade e limites próprios, de modo que a falha de uma não derruba as demais; integração com Active Directory e autenticação Windows; configuração em `web.config`. Em ambos: VIRTUAL HOSTS resolvidos pelo cabeçalho `Host`, terminação TLS, compressão, cache e cabeçalhos de segurança (HSTS, CSP, `X-Content-Type-Options`). Comparação com Nginx: modelo de processos versus orientado a eventos.",
+            "exemplo": "Para que servem os pools de aplicação do IIS?",
+            "explicacao_exemplo": "Para ISOLAR aplicações em processos de trabalho distintos. Cada pool executa em seu próprio `w3wp.exe`, com identidade de segurança, versão de framework e limites de recursos próprios. Disso decorrem três ganhos que a prova cobra. ESTABILIDADE: se uma aplicação sofre vazamento de memória ou travamento, apenas o seu pool é afetado e reciclado, enquanto as demais seguem atendendo — sem isolamento, uma aplicação defeituosa derrubaria todas as hospedadas no servidor. SEGURANÇA: a identidade do pool define as permissões de sistema de arquivos e de banco daquela aplicação, permitindo aplicar menor privilégio e impedindo que uma comprometida alcance os dados de outra. OPERAÇÃO: é possível reciclar, parar ou ajustar o consumo de uma aplicação isoladamente, inclusive com reciclagem programada em horário de baixo uso. O conceito equivalente no Apache é a separação por instâncias ou por `mod_fcgid` com usuários distintos."
+          }
+        },
+        {
+          "titulo": "Desempenho, usuários, configuração e logs",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Atividades de administração de serviços de rede: acompanhar o desempenho, gerenciar contas e permissões, manter a configuração sob controle e tratar os registros de eventos.",
+            "explicacao": "DESEMPENHO: métricas dos quatro recursos fundamentais — CPU, memória, disco e rede —, mais métricas de aplicação (tempo de resposta, vazão, taxa de erro, saturação); estabelecimento de LINHA DE BASE para comparação; teste de carga e de estresse; identificação de gargalo. USUÁRIOS: diretório central (LDAP ou Active Directory), grupos e papéis, política de senhas, menor privilégio e revisão periódica de acessos, com atenção às CONTAS DE SERVIÇO e às contas órfãs de pessoas desligadas. CONFIGURAÇÃO: versionamento dos arquivos, gestão de mudanças, ambientes separados e infraestrutura como código. LOGS: níveis de severidade; centralização por syslog ou coletor; ROTAÇÃO (`logrotate`) para não esgotar o disco; RETENÇÃO conforme norma, pois no setor público o prazo é exigência de auditoria — o Marco Civil da Internet obriga a guarda de registros de conexão por um ano e de acesso a aplicações por seis meses; INTEGRIDADE dos registros, já que log alterável não serve como evidência; e proteção dos dados pessoais contidos neles, por força da LGPD. Correlação de eventos por SIEM.",
+            "exemplo": "Por que logs devem ser enviados a um servidor centralizado em vez de ficarem apenas na máquina que os gerou?",
+            "explicacao_exemplo": "Por quatro razões. INTEGRIDADE COMO PROVA: um atacante que obtém privilégio administrativo na máquina pode apagar ou adulterar os registros locais, justamente os que documentariam a invasão — enviados em tempo real a um servidor com acesso restrito e apenas de escrita, os eventos sobrevivem ao comprometimento da origem. CORRELAÇÃO: um ataque distribuído só se revela ao cruzar eventos de firewall, servidor web, banco e autenticação, o que exige os registros em um mesmo lugar e com relógios sincronizados por NTP. DISPONIBILIDADE: se o servidor falha, queima ou é reinstalado, os logs locais vão junto, e eles são necessários exatamente nesse momento. E CONFORMIDADE: a retenção por prazo determinado, exigida pelo Marco Civil e pelas normas de segurança, é inviável de garantir máquina a máquina. O contraponto a observar é que o repositório central concentra dados pessoais e passa a ser alvo de alto valor, exigindo controle de acesso rigoroso."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "16-servicos-e-gerencia-de-redes.2",
+      "titulo": "Gerência",
+      "itens": [
+        {
+          "titulo": "SNMP, agentes, gerentes e MIBs",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Simple Network Management Protocol é o protocolo padrão de gerência de redes, no qual um GERENTE consulta e configura AGENTES instalados nos dispositivos, com base em uma MIB que descreve os objetos gerenciáveis.",
+            "explicacao": "Componentes: GERENTE (estação de gerência, como Zabbix), AGENTE (software no dispositivo), MIB (Management Information Base, a base hierárquica de objetos) e os OIDs (identificadores de objeto, em notação de números separados por ponto), com a SMI definindo a estrutura. OPERAÇÕES: `GetRequest`, `GetNextRequest`, `GetBulkRequest` (a partir da versão 2c, para percorrer tabelas com eficiência), `SetRequest`, `Response` e TRAP — esta a única iniciada pelo AGENTE, para notificar eventos sem espera por consulta, à qual a versão 2c acrescenta o `Inform`, que exige confirmação. PORTAS: 161 no agente, 162 para traps. VERSÕES, e aqui está o ponto mais cobrado: v1 e v2c autenticam apenas por COMMUNITY STRING, transmitida em TEXTO CLARO — o que equivale a uma senha exposta na rede, sendo `public` e `private` os padrões notórios; a v3 acrescenta autenticação (MD5 ou SHA), criptografia (DES ou AES) e controle de acesso baseado em usuário, sendo a única aceitável em ambiente corporativo. Contrapõe-se ao monitoramento por agente proprietário e à telemetria por streaming.",
+            "exemplo": "Por que usar SNMPv2c com a community string \"public\" em um switch de produção é um risco de segurança?",
+            "explicacao_exemplo": "Porque a community string trafega em TEXTO CLARO e funciona como senha: qualquer pessoa com acesso ao segmento de rede pode capturá-la com um analisador de tráfego e, a partir daí, consultar o dispositivo livremente. Com a comunidade de leitura, obtém-se um mapa detalhado da rede — interfaces, endereços, tabelas de roteamento e ARP, vizinhos, versões de firmware e tempo de atividade —, que é exatamente o reconhecimento de que um atacante precisa. Pior: se houver comunidade de ESCRITA habilitada, torna-se possível derrubar interfaces, alterar configurações e, em alguns equipamentos, obter a configuração inteira. Agrava o quadro o fato de `public` e `private` serem os valores de fábrica, testados por qualquer varredura automatizada. As medidas corretas são migrar para SNMPv3 com autenticação e cifragem, restringir por lista de acesso quais endereços podem consultar, desabilitar a escrita e segregar a rede de gerência."
+          }
+        },
+        {
+          "titulo": "Tipos e níveis de serviço; QoS",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "NÍVEL DE SERVIÇO é o patamar de qualidade acordado para a entrega de um serviço de TI, formalizado em acordos. QUALIDADE DE SERVIÇO (QoS) é o conjunto de mecanismos de rede que prioriza e reserva recursos para diferentes classes de tráfego.",
+            "explicacao": "ACORDOS, com a distinção cobrada: SLA (Service Level Agreement), entre fornecedor e cliente, com metas e penalidades; OLA (Operational Level Agreement), interno, entre equipes da mesma organização; e UC (Underpinning Contract), com fornecedor terceiro — a lógica é que o SLA só se sustenta se os OLAs e UCs subjacentes forem compatíveis com ele. Indicadores: disponibilidade, tempo de resposta, tempo de atendimento e de solução, MTBF e MTTR. PARÂMETROS DE QoS: largura de banda, LATÊNCIA (atraso), JITTER (variação do atraso) e PERDA de pacotes — voz tolera pouca latência e quase nenhum jitter, mas sobrevive a perda baixa; transferência de arquivos tolera latência, mas não perda. MODELOS: SERVIÇOS INTEGRADOS (IntServ), com reserva por fluxo via RSVP, preciso porém não escalável; e SERVIÇOS DIFERENCIADOS (DiffServ), que marca os pacotes com DSCP e os trata por classe em cada salto — é o modelo adotado na prática. Mecanismos: classificação e marcação, enfileiramento (PQ, CBWFQ, LLQ), policiamento (descarta o excesso) e modelagem (shaping, que o retém e envia depois), e WRED contra sincronização global de TCP.",
+            "exemplo": "Diferencie policiamento (policing) de modelagem (shaping) de tráfego.",
+            "explicacao_exemplo": "Ambos limitam a taxa, mas tratam o excesso de maneira oposta. O POLICIAMENTO mede o tráfego e, ao exceder o limite, DESCARTA os pacotes excedentes — ou os remarca para uma classe inferior — imediatamente. Não exige buffer, não acrescenta atraso e é adequado na ENTRADA de um enlace, onde não se tem controle sobre quem envia; o efeito colateral é provocar retransmissões em TCP, com tráfego serrilhado. A MODELAGEM armazena o excedente em uma FILA e o transmite depois, suavizando as rajadas para que caibam na taxa contratada. Preserva os pacotes, evita retransmissões e produz fluxo mais regular, ao custo de ATRASO e JITTER adicionais, além de consumir memória — por isso é aplicada na SAÍDA, antes de entregar o tráfego à operadora. A consequência prática: para tráfego de voz, que é intolerante a jitter, prefere-se policiamento ou fila de baixa latência, nunca uma modelagem agressiva."
+          }
+        },
+        {
+          "titulo": "Métricas e avaliação de desempenho",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de grandezas que quantificam o comportamento de uma rede ou serviço e os métodos para coletá-las, interpretá-las e compará-las a uma referência.",
+            "explicacao": "MÉTRICAS DE REDE: largura de banda nominal e vazão efetiva (goodput, que desconta cabeçalhos e retransmissões); latência, medida de ida e volta pelo RTT; jitter; perda de pacotes; e utilização do enlace — com a observação de que enlaces acima de 70 a 80 por cento de utilização já apresentam enfileiramento e latência crescente, antes de qualquer saturação aparente. MÉTRICAS DE SERVIÇO, segundo o método dos quatro sinais de ouro: latência, tráfego, erros e saturação. Conceitos estatísticos, que ligam este item ao tópico de estatística do edital: a MÉDIA esconde o comportamento dos casos ruins, razão pela qual se usam PERCENTIS — o percentil 95 e o 99 descrevem o que os usuários de pior experiência enfrentam; e o desvio-padrão indica a regularidade. Ferramentas: `iperf` para vazão, `ping` e `mtr` para latência e perda, `traceroute` para caminho, SNMP e NetFlow ou sFlow para composição do tráfego. Práticas: estabelecer LINHA DE BASE em operação normal, monitorar tendência para planejamento de capacidade e aplicar a Lei de Little, que relaciona itens em sistema, taxa de chegada e tempo de permanência.",
+            "exemplo": "O tempo médio de resposta de um sistema é 200 ms, mas os usuários reclamam de lentidão. Como investigar?",
+            "explicacao_exemplo": "Olhando a DISTRIBUIÇÃO, não a média. Uma média de 200 ms é compatível com um cenário em que noventa por cento das requisições respondem em 50 ms e dez por cento levam 1,7 segundo — e são essas últimas que o usuário percebe e relata. A média é especialmente enganosa em distribuições assimétricas, que são a regra em sistemas computacionais. A investigação correta parte dos PERCENTIS: o percentil 50 (mediana) mostra a experiência típica, o 95 e o 99 mostram a cauda. Se a mediana for baixa e o percentil 99 for alto, procura-se a causa da cauda: pausas de coleta de lixo, esgotamento do pool de conexões, consultas sem índice disparadas apenas por certos parâmetros, concorrência por bloqueio no banco ou lentidão de um serviço dependente. É o mesmo raciocínio estatístico cobrado em Matemática e Raciocínio Lógico, aplicado à operação — e por isso a métrica de nível de serviço deve ser fixada em percentil, nunca em média."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "16-servicos-e-gerencia-de-redes.3",
+      "titulo": "Monitoramento",
+      "itens": [
+        {
+          "titulo": "Zabbix",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Plataforma de código aberto para monitoramento de infraestrutura, serviços e aplicações, com coleta de métricas, detecção de problemas por regras, notificação e visualização.",
+            "explicacao": "Arquitetura: SERVIDOR Zabbix, banco de dados (PostgreSQL ou MySQL), interface web e, opcionalmente, PROXIES, que coletam em redes remotas e aliviam o servidor — recurso relevante em organizações distribuídas, como um tribunal com unidades no interior. Conceitos cobrados: HOST e grupos de hosts; TEMPLATE, que reúne itens, gatilhos e gráficos reutilizáveis; ITEM, a métrica coletada, com sua chave e intervalo; TRIGGER, a expressão que define quando há problema, com severidades e possibilidade de DEPENDÊNCIA entre gatilhos — essencial para não gerar uma enxurrada de alertas quando um roteador cai e tudo atrás dele fica inalcançável; AÇÃO, que dispara notificação ou comando remoto; e ESCALONAMENTO. Modos de coleta: agente Zabbix (ativo, em que o agente envia, ou passivo, em que o servidor consulta), SNMP, IPMI, JMX, verificações simples e scripts externos. Recursos: DESCOBERTA de rede e descoberta de baixo nível, que cria itens automaticamente para interfaces e sistemas de arquivos; manutenção programada, que suprime alertas durante janelas; mapas e painéis.",
+            "exemplo": "Por que configurar dependência entre gatilhos é importante em uma rede com unidades remotas?",
+            "explicacao_exemplo": "Porque evita a tempestade de alertas que torna o monitoramento inútil. Se o enlace de uma vara do interior cai, todos os equipamentos daquela unidade — switches, servidor de arquivos, impressoras, estações, cada serviço monitorado em cada um — tornam-se inalcançáveis ao mesmo tempo, e o Zabbix dispararia dezenas ou centenas de notificações simultâneas. O efeito prático é duplo e grave: a equipe perde tempo precioso triando alertas redundantes em vez de atacar a causa, e passa a ignorar notificações por hábito, de modo que um alerta genuíno de outro sítio se perde no ruído — é a fadiga de alerta. Declarando que os gatilhos dos equipamentos DEPENDEM do gatilho de disponibilidade do enlace, o Zabbix suprime os dependentes enquanto o problema-pai estiver ativo, e a equipe recebe UM alerta que aponta a causa raiz. O mesmo raciocínio se aplica à manutenção programada, que suprime alertas durante janelas previstas."
+          }
+        },
+        {
+          "titulo": "Elasticsearch, Logstash, Kibana",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto conhecido como pilha ELK, voltado à centralização, indexação, busca e visualização de logs. ELASTICSEARCH é o motor de busca e armazenamento; LOGSTASH é o processador de ingestão; KIBANA é a interface de consulta e visualização.",
+            "explicacao": "ELASTICSEARCH: banco distribuído orientado a documentos JSON, construído sobre o Apache Lucene; conceitos de ÍNDICE, documento, mapeamento (schema), SHARDS primários e RÉPLICAS, que dão escalabilidade e tolerância a falha; consultas por DSL JSON; pesquisa por relevância e análise de texto com tokenização. LOGSTASH: processa em três estágios — `input` (origens: arquivo, syslog, Beats, fila), `filter` (transformação, com `grok` para extrair campos de texto não estruturado, `date` para normalizar carimbos de tempo, `mutate` e `geoip`) e `output` (destino). BEATS: coletores leves instalados nos servidores, como Filebeat e Metricbeat, que hoje substituem o Logstash na borda por consumirem muito menos recursos, deixando-o apenas onde há transformação pesada. KIBANA: descoberta, painéis, visualizações e alertas. Conceitos operacionais: ciclo de vida do índice (ILM), com fases quente, morna, fria e de exclusão, que é como se implementa a política de retenção; e o cuidado de não indexar dados pessoais desnecessários, por força da LGPD.",
+            "exemplo": "Para que serve o filtro grok do Logstash?",
+            "explicacao_exemplo": "Para transformar uma linha de log em TEXTO LIVRE num documento com CAMPOS estruturados. Uma entrada como `192.168.1.10 - - [15/Dec/2026:10:30:00 -0300] \"GET /processos HTTP/1.1\" 200 1234` é, para o sistema, apenas uma cadeia de caracteres: não há como filtrar por código de status nem agrupar por endereço de origem. O `grok` aplica padrões nomeados — na prática, expressões regulares já prontas e combináveis — e extrai `clientip`, `timestamp`, `verb`, `request`, `response` e `bytes` como campos próprios, tipados. Só então se torna possível consultar \"todas as requisições com status 500 na última hora\", agrupar por rota ou construir painéis. Sem essa etapa, o Elasticsearch armazena texto pesquisável, mas não dados analisáveis. Complementam o `grok` o filtro `date`, que converte o carimbo extraído no campo de tempo do documento, e o `geoip`, que enriquece o endereço com localização."
+          }
+        },
+        {
+          "titulo": "Grafana",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Plataforma de visualização e observabilidade que consulta múltiplas fontes de dados e as apresenta em painéis unificados, com suporte a alertas.",
+            "explicacao": "Característica distintiva: o Grafana NÃO armazena métricas — ele consulta fontes externas, o que permite reunir, em um mesmo painel, dados de Prometheus, Elasticsearch, Zabbix, InfluxDB, PostgreSQL, Loki e outros. Conceitos: DATA SOURCE; DASHBOARD, composto de painéis; VARIÁVEIS DE MODELO (template variables), que tornam o painel reutilizável, permitindo escolher servidor, ambiente ou serviço em uma lista suspensa em vez de duplicar painéis; tipos de visualização (série temporal, estatística, medidor, tabela, mapa de calor, log); ALERTING unificado, com regras, pontos de contato e políticas de notificação; anotações, que marcam eventos como implantações sobre os gráficos; e provisionamento por arquivos versionados, que permite tratar painéis como código. Produtos associados: LOKI, para logs, com indexação por rótulos em vez do conteúdo inteiro, o que o torna mais econômico que o Elasticsearch; e TEMPO, para rastreamento distribuído. Conceito-chave: os TRÊS PILARES DA OBSERVABILIDADE — métricas, logs e traços —, cuja correlação é o que permite partir de um gráfico anômalo e chegar à requisição específica que falhou.",
+            "exemplo": "Qual a diferença entre monitoramento e observabilidade?",
+            "explicacao_exemplo": "MONITORAMENTO responde a perguntas que você já sabia fazer: define-se de antemão o que medir e qual limite dispara alerta — uso de CPU acima de 90 por cento, serviço fora do ar, disco cheio. É indispensável e cobre as falhas conhecidas. OBSERVABILIDADE é a propriedade de conseguir investigar, a partir dos dados emitidos pelo sistema, perguntas que NÃO foram previstas — por que as requisições de um órgão específico, em um endpoint específico, ficaram lentas apenas nas últimas duas horas. Isso exige dados de alta cardinalidade e a correlação dos três pilares: a MÉTRICA mostra que a latência subiu, o TRAÇO distribuído mostra em qual serviço da cadeia o tempo é gasto, e o LOG daquela requisição específica mostra o erro concreto. Monitoramento é o alarme; observabilidade é a capacidade de investigar. A distinção é cobrada com frequência, e sistemas distribuídos como a PDPJ-Br dependem da segunda, porque as falhas possíveis são numerosas demais para serem todas previstas."
+          }
+        },
+        {
+          "titulo": "Prometheus",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Sistema de monitoramento e banco de dados de séries temporais, criado na SoundCloud e mantido pela CNCF, voltado a métricas numéricas, com modelo de coleta por PUXAMENTO (pull) e linguagem de consulta própria, o PromQL.",
+            "explicacao": "Modelo de coleta: o Prometheus RASPA (scrape) periodicamente endpoints HTTP que expõem métricas em formato texto — tipicamente `/metrics` —, em oposição ao modelo de empurramento (push) do Zabbix ativo e do StatsD; a descoberta de alvos é automática em Kubernetes. Consequência cobrada: para trabalhos efêmeros, que terminam antes da raspagem, existe o PUSHGATEWAY. Modelo de dados: cada série é identificada por nome da métrica mais RÓTULOS (labels), e é a combinação de rótulos que permite segmentar — com a ressalva de que rótulos de alta cardinalidade, como identificador de usuário, explodem o consumo de memória. TIPOS DE MÉTRICA: COUNTER (só cresce, reiniciando em zero; usa-se sempre com a função `rate`), GAUGE (sobe e desce), HISTOGRAM (distribui valores em baldes, permitindo calcular percentis aproximados com `histogram_quantile`) e SUMMARY. Componentes: ALERTMANAGER, que agrupa, silencia e roteia alertas; EXPORTERS (`node_exporter`, `postgres_exporter`, `blackbox_exporter`); e o Micrometer com o Actuator do Spring Boot expondo as métricas da aplicação.",
+            "exemplo": "Por que se escreve `rate(http_requests_total[5m])` em vez de consultar `http_requests_total` diretamente?",
+            "explicacao_exemplo": "Porque `http_requests_total` é um CONTADOR: seu valor é o total acumulado desde que o processo subiu, e por isso só cresce. Consultá-lo diretamente informa algo pouco útil — por exemplo, 4.812.339 requisições desde a última reinicialização — e um gráfico desse valor é apenas uma reta ascendente, idêntica em períodos de pico e de calmaria. O que interessa é a TAXA, ou seja, quantas requisições por segundo estão ocorrendo agora, e é isso que `rate` calcula, derivando o contador na janela indicada de cinco minutos. A função tem ainda uma propriedade essencial: ela DETECTA a reinicialização do contador, quando o valor cai para zero após um reinício do processo, e corrige o cálculo em vez de produzir uma taxa negativa absurda. Daí a regra prática que a prova cobra: contadores sempre com `rate` ou `increase`; `gauge` é que se consulta diretamente."
+          }
+        },
+        {
+          "titulo": "Fluentd",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Coletor de logs de código aberto, mantido pela CNCF, que unifica a coleta, o processamento e o encaminhamento de registros de diferentes origens para diferentes destinos, usando JSON como formato interno comum.",
+            "explicacao": "Arquitetura de plugins em quatro categorias: INPUT (origens — arquivo com `tail`, syslog, HTTP, encaminhamento), PARSER (interpretação do formato bruto), FILTER (transformação, enriquecimento e exclusão de campos) e OUTPUT (destinos — Elasticsearch, S3, Kafka, Loki). Conceitos: TAG, que identifica o fluxo e orienta o roteamento pelas diretivas `match`; BUFFER, em memória ou em arquivo, que sustenta nova tentativa quando o destino está indisponível — o buffer em ARQUIVO é o que evita perda de log se o coletor for reiniciado; e configuração declarativa. FLUENT BIT é a versão enxuta, escrita em C, com consumo de memória muito menor, usada como agente em cada nó, encaminhando ao Fluentd agregador — arranjo padrão em Kubernetes, onde roda como DaemonSet, lendo os logs de todos os contêineres do nó e enriquecendo-os com metadados do cluster (namespace, pod, contêiner). Compara-se ao Logstash: Fluentd é mais leve e tem posição consolidada no ecossistema de contêineres; o Logstash é mais robusto em transformações complexas.",
+            "exemplo": "Em um cluster Kubernetes, por que o Fluent Bit roda como DaemonSet?",
+            "explicacao_exemplo": "Porque o DaemonSet garante exatamente UMA instância em CADA nó do cluster, inclusive nos nós acrescentados depois — que é precisamente o que a coleta de logs exige. O agente monta o diretório do hospedeiro onde o runtime grava a saída padrão de todos os contêineres daquele nó e passa a ler dali, de modo que uma única instância atende a todos os pods locais, qualquer que seja a aplicação. Alternativas são piores: um contêiner acompanhante (sidecar) em cada pod multiplicaria o consumo de memória por centenas de pods e exigiria alterar cada implantação; e um Deployment com poucas réplicas não teria acesso aos arquivos dos demais nós, pois esses arquivos são locais. O agente ainda enriquece cada registro com metadados do cluster — namespace, nome do pod, contêiner e rótulos —, que são justamente os campos pelos quais se filtra depois, já que em um cluster o pod que gerou a linha é efêmero e seu nome, por si, diz pouco."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

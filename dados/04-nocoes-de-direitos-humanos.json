@@ -1,0 +1,354 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "04-nocoes-de-direitos-humanos",
+  "area": "Conhecimentos Gerais",
+  "disciplina": "Noções de Direitos Humanos",
+  "peso": 1,
+  "prioridade": "media",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "04-nocoes-de-direitos-humanos.1",
+      "titulo": "Teoria geral",
+      "itens": [
+        {
+          "titulo": "Evolução histórica",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Trajetória de afirmação dos direitos humanos, dos antecedentes remotos às declarações modernas e ao sistema internacional construído após 1945.",
+            "explicacao": "Os marcos que a FCC cobra, em ordem: Magna Carta (1215), primeiro limite escrito ao poder do monarca; Habeas Corpus Act (1679); Bill of Rights inglês (1689); Declaração de Direitos da Virgínia (1776) e Declaração de Independência dos EUA (1776); Declaração dos Direitos do Homem e do Cidadão (França, 1789), marco dos direitos de liberdade; Constituição Mexicana (1917) e Constituição de Weimar (1919), marcos dos direitos SOCIAIS; e, após a Segunda Guerra, a Carta da ONU (1945) e a Declaração Universal dos Direitos Humanos (1948), que inauguram a fase de INTERNACIONALIZAÇÃO. O eixo interpretativo é o chamado \"processo de generalização, internacionalização e especificação\": primeiro os direitos se estendem a todos, depois ultrapassam as fronteiras do Estado, e por fim se especializam em grupos determinados (mulheres, crianças, pessoas com deficiência). O divisor de águas conceitual é o pós-Holocausto: a ideia de que a dignidade humana não é concessão do Estado, e que violações dentro de um país deixam de ser assunto exclusivamente interno.",
+            "exemplo": "Questão típica: \"A Constituição Mexicana de 1917 e a Constituição de Weimar de 1919 são marcos da afirmação de quais direitos?\"",
+            "explicacao_exemplo": "A resposta é: dos direitos SOCIAIS, econômicos e culturais — os chamados direitos de segunda dimensão. Essas duas constituições foram as primeiras a positivar direitos trabalhistas, previdenciários e educacionais em nível constitucional, deslocando o Estado da posição de mero abstencionista para a de prestador. O distrator comum é apontar a Declaração Francesa de 1789, que é marco dos direitos de LIBERDADE (primeira dimensão), ou a DUDH de 1948, que é marco da internacionalização e abrange ambas as dimensões. Para a Justiça do Trabalho, esse ponto tem peso adicional: é dessa matriz que descende a proteção constitucional do trabalho no Brasil."
+          }
+        },
+        {
+          "titulo": "Fundamentos filosóficos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Correntes de pensamento que buscam justificar por que os seres humanos têm direitos — isto é, qual é o alicerce da titularidade desses direitos.",
+            "explicacao": "As três matrizes principais. JUSNATURALISMO: os direitos preexistem ao Estado, decorrem da natureza humana ou da razão, e a lei apenas os reconhece; é a matriz das declarações do século XVIII. POSITIVISMO JURÍDICO: só é direito o que está posto em norma válida; os direitos humanos existem na medida em que o ordenamento os consagra — crítica clássica é que essa matriz não impediu o direito nazista. MORALISMO ou pós-positivismo: os direitos se fundam em valores morais objetivos reconhecidos intersubjetivamente, com a dignidade da pessoa humana como núcleo. Duas contribuições costumam ser cobradas nominalmente: Kant, que formula a dignidade como o imperativo de tratar a humanidade sempre também como FIM e nunca apenas como meio, de onde vem a ideia de que a pessoa tem dignidade e não preço; e Norberto Bobbio, para quem o problema contemporâneo dos direitos humanos não é mais fundamentá-los, e sim PROTEGÊ-LOS — tese que aparece quase literalmente em provas.",
+            "exemplo": "Afirmação de prova: \"Para Bobbio, o grande desafio contemporâneo dos direitos humanos é encontrar um fundamento absoluto que os justifique.\"",
+            "explicacao_exemplo": "A afirmação está ERRADA, e é um distrator recorrente. Bobbio sustenta exatamente o oposto em \"A Era dos Direitos\": a busca por um fundamento absoluto é ilusória e, depois da DUDH, politicamente desnecessária, porque já existe consenso universal declarado sobre quais são esses direitos. O problema passou a ser de EFETIVIDADE — como garantir, na prática, direitos que todos reconhecem no papel. Também é dele a tese de que os direitos humanos são históricos, nascem de lutas concretas e não de uma dedução atemporal, o que afasta sua posição do jusnaturalismo clássico. Reconhecer essa inversão (fundamentar versus proteger) resolve a questão sem necessidade de ler a obra."
+          }
+        },
+        {
+          "titulo": "Fontes, classificação, princípios, características e gerações",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "O conjunto conceitual básico da disciplina: de onde vêm as normas de direitos humanos (fontes), como se organizam (classificação e gerações), que princípios as regem e que atributos as distinguem das demais normas.",
+            "explicacao": "FONTES: tratados e convenções, costume internacional, princípios gerais de direito, decisões judiciais e doutrina (art. 38 do Estatuto da Corte Internacional de Justiça), além das resoluções de organismos internacionais, que formam o chamado soft law. CARACTERÍSTICAS, cobradas quase sempre em lista: universalidade, inerência, indivisibilidade, interdependência, imprescritibilidade, inalienabilidade, irrenunciabilidade, inviolabilidade, efetividade, vedação do retrocesso e, atenção, RELATIVIDADE — nenhum direito humano é absoluto, nem a vida, pois a CF admite pena de morte em caso de guerra declarada. PRINCÍPIOS: dignidade da pessoa humana, prevalência dos direitos humanos nas relações internacionais (art. 4º, II, da CF), proibição do retrocesso e, no plano interpretativo, o PRO PERSONA ou pro homine, que manda aplicar a norma mais favorável à pessoa, seja ela interna ou internacional. GERAÇÕES, na formulação de Karel Vasak inspirada no lema francês: primeira, liberdade (civis e políticos, prestação negativa); segunda, igualdade (sociais, econômicos e culturais, prestação positiva); terceira, fraternidade ou solidariedade (direitos difusos: paz, meio ambiente, desenvolvimento, autodeterminação dos povos). Bobbio fala em quarta geração ligada à engenharia genética; Paulo Bonavides a define como democracia, informação e pluralismo, e acrescenta uma quinta, a paz.",
+            "exemplo": "Assinale a alternativa incorreta: (a) Os direitos humanos são indivisíveis e interdependentes. (b) Os direitos humanos são absolutos, não admitindo restrição. (c) Os direitos humanos são imprescritíveis.",
+            "explicacao_exemplo": "A incorreta é a (b). A característica reconhecida é a RELATIVIDADE ou limitabilidade: direitos humanos podem ser restringidos quando colidem entre si ou com interesses públicos legítimos, desde que observada a proporcionalidade e preservado o núcleo essencial. O exemplo canônico está na própria Constituição, que veda a pena de morte \"salvo em caso de guerra declarada\" (art. 5º, XLVII, a), relativizando o direito à vida. As alternativas (a) e (c) estão corretas: indivisibilidade significa que não se pode escolher entre direitos civis e sociais, pois formam um bloco único, e imprescritibilidade significa que não se perdem pelo decurso do tempo. Trocar \"relativos\" por \"absolutos\" é o distrator mais frequente do tema."
+          }
+        },
+        {
+          "titulo": "Interpretação dos tratados",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Regras e métodos para fixar o sentido das normas internacionais de direitos humanos, estabelecidos sobretudo pela Convenção de Viena sobre o Direito dos Tratados de 1969 (promulgada no Brasil pelo Decreto nº 7.030/2009) e pela prática dos órgãos de supervisão.",
+            "explicacao": "A regra geral da Convenção de Viena (art. 31) manda interpretar o tratado de BOA-FÉ, segundo o sentido comum dos termos, no CONTEXTO e à luz do seu OBJETO E FINALIDADE. Como meios suplementares (art. 32), admitem-se os trabalhos preparatórios e as circunstâncias da conclusão, mas só quando a interpretação geral deixar o sentido ambíguo ou conduzir a resultado absurdo. Em direitos humanos, somam-se princípios próprios: a interpretação PRO PERSONA, que determina a prevalência da norma mais protetiva; a interpretação EVOLUTIVA, segundo a qual os tratados são instrumentos vivos, a serem lidos conforme as condições atuais — tese firmada pela Corte Interamericana e pela Corte Europeia; a MÁXIMA EFETIVIDADE; e a vedação de interpretação que suprima direitos reconhecidos em outra norma, regra expressa no art. 29 da Convenção Americana. Atenção a um ponto: a Convenção de Viena admite reservas, mas não as incompatíveis com o objeto e a finalidade do tratado.",
+            "exemplo": "A Corte Interamericana reconheceu que a expressão \"família\", na Convenção Americana de 1969, abrange uniões entre pessoas do mesmo sexo, embora isso não estivesse no horizonte dos redatores. Que princípio interpretativo sustenta essa conclusão?",
+            "explicacao_exemplo": "A interpretação EVOLUTIVA, combinada com o princípio pro persona. A Corte entende os tratados de direitos humanos como \"instrumentos vivos\", cujo sentido acompanha a evolução das condições de vida e dos padrões de proteção, em vez de ficar congelado na intenção original de 1969. Se prevalecesse o recurso aos trabalhos preparatórios — meio apenas SUPLEMENTAR na Convenção de Viena —, a conclusão seria restritiva. O raciocínio aparece na Opinião Consultiva nº 24/2017 e é citado em provas como exemplo de que, em direitos humanos, a interpretação histórica cede à teleológica sempre que esta amplia a proteção."
+          }
+        },
+        {
+          "titulo": "Colisão entre direitos humanos: teorias para resolução",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de técnicas para decidir casos em que dois ou mais direitos fundamentais incidem sobre a mesma situação apontando soluções opostas — por exemplo, liberdade de imprensa contra privacidade.",
+            "explicacao": "O ponto de partida é a distinção de Robert Alexy entre REGRAS e PRINCÍPIOS: regras são mandamentos definitivos, aplicados por subsunção, e o conflito entre elas se resolve por critérios de validade (hierarquia, cronologia, especialidade), invalidando uma delas; princípios são mandamentos de OTIMIZAÇÃO, cumpríveis em graus, e sua colisão se resolve por PONDERAÇÃO no caso concreto, sem que nenhum perca validade. A ponderação se operacionaliza pela PROPORCIONALIDADE, em três exames sucessivos: ADEQUAÇÃO (a medida serve ao fim?), NECESSIDADE (não há meio menos gravoso igualmente eficaz?) e PROPORCIONALIDADE EM SENTIDO ESTRITO (o benefício compensa o sacrifício?). Complementam o quadro: a CONCORDÂNCIA PRÁTICA de Konrad Hesse, que busca harmonizar os bens em conflito com sacrifício mínimo de cada um; a dimensão de peso de Ronald Dworkin; e a garantia do NÚCLEO ESSENCIAL, que impede o esvaziamento do direito preterido. A ponderação é sempre situacional: nenhum direito tem precedência abstrata e permanente sobre outro.",
+            "exemplo": "Um jornal pretende divulgar documentos sigilosos que expõem a vida privada de um servidor, alegando interesse público. Como se resolve a colisão entre liberdade de informação e privacidade?",
+            "explicacao_exemplo": "Não se declara nenhum dos direitos inválido: ambos continuam vigentes, e a solução é de ponderação no caso concreto. Aplica-se a proporcionalidade: a divulgação é ADEQUADA ao fim de informar? Existe meio menos gravoso, como divulgar o fato sem expor dados pessoais identificáveis, com igual eficácia informativa — teste da NECESSIDADE, que costuma ser decisivo? E, no exame estrito, o ganho informativo da sociedade supera o dano à intimidade? O resultado varia conforme o conteúdo: se os documentos revelam irregularidade funcional, o interesse público tende a prevalecer; se expõem apenas a vida íntima sem relevância coletiva, prevalece a privacidade. A resposta errada típica é afirmar que a liberdade de imprensa, por ser direito de primeira dimensão, prevalece sempre — o que contraria a inexistência de hierarquia abstrata entre princípios."
+          }
+        },
+        {
+          "titulo": "Tratados internacionais frente à CF/1988",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Regime de incorporação e de hierarquia dos tratados de direitos humanos no ordenamento brasileiro, definido pelo art. 5º, parágrafos 2º e 3º, da Constituição e pela jurisprudência do Supremo Tribunal Federal.",
+            "explicacao": "O procedimento de incorporação tem quatro etapas: assinatura pelo Presidente da República, aprovação pelo Congresso Nacional por decreto legislativo, ratificação e depósito no plano internacional, e promulgação por decreto presidencial. Quanto à HIERARQUIA, o STF fixou no RE 466.343 (2008) a tese da SUPRALEGALIDADE: tratados de direitos humanos aprovados pelo rito ORDINÁRIO situam-se acima das leis ordinárias e abaixo da Constituição, paralisando a eficácia da legislação infraconstitucional conflitante. Já os aprovados pelo rito do art. 5º, parágrafo 3º — dois turnos em cada Casa e três quintos dos votos, exigência incluída pela Emenda Constitucional nº 45/2004 — equivalem a EMENDAS CONSTITUCIONAIS. Até hoje apenas dois instrumentos passaram por esse rito: a Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo (Decreto nº 6.949/2009) e o Tratado de Marraqueche, sobre acesso a obras publicadas por pessoas com deficiência visual (Decreto nº 9.522/2018). Tratados que não versam sobre direitos humanos têm status de lei ordinária. O parágrafo 2º do art. 5º, por sua vez, estabelece a cláusula de abertura material: os direitos expressos na Constituição não excluem outros decorrentes do regime, dos princípios ou dos tratados.",
+            "exemplo": "Qual foi a consequência prática do reconhecimento da supralegalidade da Convenção Americana sobre a prisão civil do depositário infiel?",
+            "explicacao_exemplo": "A Constituição autoriza, no art. 5º, LXVII, a prisão civil do depositário infiel, e leis ordinárias a regulamentavam. A Convenção Americana (art. 7º, item 7) só admite prisão civil por dívida alimentar. Ao reconhecer a Convenção como norma SUPRALEGAL, o STF não revogou o dispositivo constitucional — ele continua escrito —, mas PARALISOU a eficácia de toda a legislação ordinária que dava operacionalidade a essa prisão, tornando-a inaplicável. O resultado foi a Súmula Vinculante nº 25: \"É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade de depósito\". É o exemplo que a banca usa para mostrar a diferença entre revogar a Constituição (o que a supralegalidade não faz) e esvaziar a lei que a concretiza (o que ela faz)."
+          }
+        },
+        {
+          "titulo": "Controle de convencionalidade",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Verificação da compatibilidade das normas e atos internos com os tratados internacionais de direitos humanos ratificados pelo Estado e com a interpretação que deles fazem os órgãos internacionais competentes.",
+            "explicacao": "Há duas modalidades. O controle de convencionalidade INTERNACIONAL (ou concentrado) é exercido pela Corte Interamericana de Direitos Humanos, que afere se o Estado violou a Convenção Americana. O controle INTERNO (ou difuso) deve ser exercido de ofício por TODOS os juízes e tribunais nacionais, tese firmada pela Corte no caso Almonacid Arellano e outros contra o Chile (2006) e reiterada em Trabalhadores da Fazenda Brasil Verde contra o Brasil (2016). No Brasil, a sistematização doutrinária é de Valerio Mazzuoli, que distingue o controle de convencionalidade CONCENTRADO, cabível quando o tratado tem status de emenda constitucional e pode servir de parâmetro em ADI, do DIFUSO, aplicável aos tratados supralegais em qualquer processo. A consequência é que uma lei pode ser constitucional e ainda assim inconvencional, devendo ter sua aplicação afastada. Não confundir com o controle de constitucionalidade: muda o PARÂMETRO — ali a Constituição, aqui o tratado.",
+            "exemplo": "Uma lei ordinária brasileira é compatível com a Constituição, mas contraria dispositivo da Convenção Americana sobre Direitos Humanos. Pode o juiz de primeiro grau deixar de aplicá-la?",
+            "explicacao_exemplo": "Pode, e deve. Trata-se de controle de convencionalidade DIFUSO, que a Corte Interamericana considera dever de ofício de todo juiz nacional, independentemente de provocação da parte. Como a Convenção Americana tem status supralegal no Brasil, ela se sobrepõe à lei ordinária e paralisa sua eficácia no ponto de conflito, ainda que a lei resista ao teste de constitucionalidade. A resposta errada típica é afirmar que só o STF poderia fazê-lo, confundindo convencionalidade difusa com controle concentrado de constitucionalidade. Note o encadeamento com o tema anterior: é exatamente esse raciocínio que produziu a inaplicabilidade da prisão do depositário infiel."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "04-nocoes-de-direitos-humanos.2",
+      "titulo": "Sistema global (ONU)",
+      "itens": [
+        {
+          "titulo": "Declaração Universal dos Direitos Humanos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Documento adotado pela Assembleia Geral da ONU em 10 de dezembro de 1948, por meio da Resolução 217 A (III), com 30 artigos, que enuncia o catálogo básico de direitos civis, políticos, econômicos, sociais e culturais reconhecidos a todas as pessoas.",
+            "explicacao": "Ponto decisivo e muito cobrado: a DUDH NÃO é um tratado — é uma resolução da Assembleia Geral, desprovida de força vinculante originária, e por isso não se fala em ratificação ou em promulgação por decreto. Sua obrigatoriedade atual é sustentada por duas vias: a de que seu conteúdo se consolidou como COSTUME INTERNACIONAL e integra o jus cogens, e a de que ela foi juridicizada pelos dois Pactos de 1966. Estrutura: preâmbulo e 30 artigos; os arts. 1º e 2º trazem os fundamentos (liberdade, igualdade, fraternidade, não discriminação); os arts. 3º a 21 cuidam dos direitos civis e políticos; os arts. 22 a 27, dos direitos econômicos, sociais e culturais; os arts. 28 a 30, dos deveres e da ordem internacional. O conjunto DUDH + PIDCP + PIDESC é chamado de CARTA INTERNACIONAL DOS DIREITOS HUMANOS. A declaração também inaugura expressamente a indivisibilidade entre as duas categorias de direitos.",
+            "exemplo": "Afirmação: \"A Declaração Universal dos Direitos Humanos de 1948 foi incorporada ao direito brasileiro por decreto presidencial e tem status supralegal.\"",
+            "explicacao_exemplo": "A afirmação está ERRADA em ambas as partes. A DUDH não passou por processo de incorporação porque não é tratado: resoluções da Assembleia Geral não se ratificam nem se promulgam. Consequentemente, não se discute para ela o status de supralegalidade do RE 466.343, que se aplica a tratados. Sua força normativa no Brasil decorre do reconhecimento de seu conteúdo como costume internacional e do fato de seus direitos terem sido positivados nos Pactos de 1966, estes sim promulgados — PIDCP pelo Decreto nº 592/1992 e PIDESC pelo Decreto nº 591/1992. Esse é um dos distratores mais recorrentes da disciplina."
+          }
+        },
+        {
+          "titulo": "PIDCP e protocolos facultativos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Pacto Internacional sobre Direitos Civis e Políticos, adotado pela ONU em 1966 e em vigor desde 1976, que confere força de tratado à parte civil e política da DUDH. No Brasil, promulgado pelo Decreto nº 592/1992.",
+            "explicacao": "O PIDCP tem aplicação IMEDIATA: os Estados se obrigam a respeitar e garantir desde logo os direitos nele previstos, diferentemente do PIDESC, cuja implementação é progressiva. Cria o COMITÊ DE DIREITOS HUMANOS, composto por 18 peritos independentes, encarregado de examinar relatórios periódicos dos Estados e, nas hipóteses admitidas, comunicações individuais. Conteúdo: direito à vida, proibição da tortura e da escravidão, liberdade e segurança pessoal, devido processo, liberdade de pensamento, consciência, religião, expressão, reunião e associação, direitos políticos e igualdade perante a lei; o art. 4º admite DERROGAÇÃO em situações excepcionais, mas lista direitos inderrogáveis, como a vida, a proibição da tortura e a legalidade penal. São dois os protocolos facultativos: o PRIMEIRO institui o mecanismo de petições individuais ao Comitê (Brasil aderiu em 2009, Decreto nº 311/2009); o SEGUNDO visa à abolição da pena de morte (Brasil aderiu com reserva que ressalva a pena em tempo de guerra, Decreto nº 2.754/1998).",
+            "exemplo": "Diferencie a natureza da obrigação assumida no PIDCP e no PIDESC.",
+            "explicacao_exemplo": "No PIDCP, a obrigação é de resultado e de cumprimento IMEDIATO: o Estado deve, desde a ratificação, respeitar e assegurar os direitos civis e políticos, pois sua maioria exige abstenção, não gasto orçamentário. No PIDESC, a obrigação é de implementação PROGRESSIVA, \"até o máximo dos recursos disponíveis\", porque direitos a saúde, educação e moradia dependem de prestação material. Essa diferença, contudo, não autoriza inércia: o PIDESC impõe obrigações de efeito imediato — a não discriminação e a adoção de medidas deliberadas e concretas — e a proibição do retrocesso. A FCC explora o contraste pedindo que se identifique qual pacto admite realização progressiva, e a resposta é sempre o PIDESC."
+          }
+        },
+        {
+          "titulo": "PIDESC e protocolos facultativos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais, adotado em 1966, em vigor desde 1976, promulgado no Brasil pelo Decreto nº 591/1992.",
+            "explicacao": "Consagra direitos ao trabalho e a condições justas de trabalho, à sindicalização e à greve, à previdência social, à proteção da família, a um nível de vida adequado (alimentação, vestuário e moradia), à saúde, à educação e à participação na vida cultural. A cláusula central é o art. 2º, parágrafo 1º: cada Estado se compromete a adotar medidas, isoladamente e mediante cooperação internacional, \"até o máximo de seus recursos disponíveis\", para assegurar PROGRESSIVAMENTE o pleno exercício desses direitos. O órgão de supervisão é o COMITÊ DE DIREITOS ECONÔMICOS, SOCIAIS E CULTURAIS, com 18 peritos, criado não pelo Pacto mas por resolução do ECOSOC em 1985 — detalhe que a banca já cobrou. Seu Protocolo Facultativo, de 2008, institui o mecanismo de comunicações individuais; o Brasil assinou mas NÃO o ratificou, o que é cobrado como pegadinha. Para a Justiça do Trabalho, o Pacto é fonte direta na interpretação de direitos trabalhistas, ao lado das convenções da OIT.",
+            "exemplo": "Afirmação: \"A realização progressiva prevista no PIDESC autoriza o Estado a reduzir o nível de proteção social já alcançado, desde que invoque restrição orçamentária.\"",
+            "explicacao_exemplo": "A afirmação está ERRADA. A progressividade opera em um único sentido: ela admite que a plena realização leve tempo, mas veda o RETROCESSO. Medidas regressivas são presumidamente incompatíveis com o Pacto e só se admitem se o Estado demonstrar que foram adotadas após consideração de todas as alternativas, que são temporárias, não discriminatórias e que preservam o núcleo essencial do direito — ônus argumentativo pesado, fixado pelo Comitê no Comentário Geral nº 3. Invocar genericamente falta de recursos não cumpre esse ônus. O princípio da vedação do retrocesso social, derivado daí, é frequentemente cobrado em conjunto com as características dos direitos humanos."
+          }
+        },
+        {
+          "titulo": "Convenção contra a discriminação racial",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Convenção Internacional sobre a Eliminação de Todas as Formas de Discriminação Racial, adotada pela ONU em 1965 e em vigor desde 1969. O Brasil a ratificou em 1968 e a promulgou pelo Decreto nº 65.810/1969.",
+            "explicacao": "Define discriminação racial, no art. 1º, como qualquer distinção, exclusão, restrição ou preferência baseada em raça, cor, descendência ou origem nacional ou étnica que tenha por objeto OU POR RESULTADO anular ou restringir o reconhecimento e o exercício de direitos em igualdade de condições. A expressão \"ou por resultado\" é decisiva: ela abrange a discriminação INDIRETA, aquela produzida por norma ou prática neutra na aparência mas desigual no efeito. O art. 1º, parágrafo 4º, ressalva expressamente as MEDIDAS ESPECIAIS de promoção — fundamento convencional das ações afirmativas e das cotas, inclusive as previstas neste edital —, esclarecendo que não constituem discriminação desde que não conduzam à manutenção de direitos desiguais separados e sejam temporárias. O órgão de supervisão é o Comitê para a Eliminação da Discriminação Racial (CERD), com 18 peritos, o mais antigo dos comitês de tratados.",
+            "exemplo": "Um concurso reserva percentual de vagas a candidatos pretos e pardos. Isso configura discriminação racial vedada pela Convenção de 1965?",
+            "explicacao_exemplo": "Não. O art. 1º, parágrafo 4º, da Convenção qualifica expressamente como legítimas as \"medidas especiais\" destinadas a assegurar progresso adequado a grupos raciais que delas necessitem para gozar os direitos em igualdade de condições. São as ações afirmativas. A licitude depende de dois requisitos: a medida não pode criar direitos permanentemente separados para grupos distintos e deve cessar quando alcançados seus objetivos — daí seu caráter temporário. No Brasil, foi esse o fundamento convencional invocado pelo STF ao julgar constitucional a política de cotas (ADPF 186 e ADC 41). A alternativa errada da banca costuma tratar cotas como \"discriminação positiva vedada\", ignorando a ressalva do parágrafo 4º."
+          }
+        },
+        {
+          "titulo": "Convenção contra a discriminação da mulher e protocolo",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW), adotada pela ONU em 1979, em vigor desde 1981. O Brasil ratificou em 1984 com reservas quanto à família, retirou as reservas em 1994 e promulgou integralmente pelo Decreto nº 4.377/2002.",
+            "explicacao": "Conhecida como a \"Carta Internacional dos Direitos da Mulher\", a CEDAW obriga os Estados a eliminar a discriminação na vida política, econômica, social, cultural e civil, inclusive por meio da modificação de PADRÕES SOCIOCULTURAIS de conduta (art. 5º), e prevê, no art. 4º, medidas especiais temporárias de aceleração da igualdade de fato. O órgão de supervisão é o Comitê CEDAW, com 23 peritas e peritos. Seu PROTOCOLO FACULTATIVO, de 1999, promulgado no Brasil pelo Decreto nº 4.316/2002, criou dois mecanismos: o de COMUNICAÇÕES individuais e o de INVESTIGAÇÃO de violações graves ou sistemáticas. No sistema interamericano, o instrumento correspondente é a Convenção de Belém do Pará (1994, Decreto nº 1.973/1996), sobre violência contra a mulher, que foi o fundamento da responsabilização internacional do Brasil no caso Maria da Penha perante a Comissão Interamericana — origem direta da Lei nº 11.340/2006.",
+            "exemplo": "Qual a relação entre o caso Maria da Penha Maia Fernandes e a legislação brasileira?",
+            "explicacao_exemplo": "Após mais de quinze anos de impunidade no processo interno, o caso foi levado à Comissão Interamericana de Direitos Humanos, que em 2001 (Relatório nº 54/01) responsabilizou o Brasil por violação dos deveres de prevenir, punir e erradicar a violência doméstica, com base na Convenção Americana e na Convenção de Belém do Pará, recomendando medidas legislativas. A resposta do Estado foi a Lei nº 11.340/2006, que leva o nome da vítima. O caso é o exemplo brasileiro mais cobrado de como o sistema internacional produz efeito concreto no ordenamento interno. Note dois detalhes técnicos que a banca explora: quem decidiu foi a COMISSÃO, não a Corte, e o instrumento aplicado foi regional (Belém do Pará), não a CEDAW, que é global."
+          }
+        },
+        {
+          "titulo": "Convenção sobre os direitos da criança e protocolos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Convenção sobre os Direitos da Criança, adotada pela ONU em 20 de novembro de 1989 e promulgada no Brasil pelo Decreto nº 99.710/1990. É o tratado de direitos humanos com maior número de ratificações no mundo.",
+            "explicacao": "Define criança como todo ser humano menor de 18 anos, salvo se a lei nacional fixar maioridade anterior. Seus quatro princípios estruturantes são: não discriminação; MELHOR INTERESSE DA CRIANÇA como consideração primordial em todas as decisões que a afetem; direito à vida, à sobrevivência e ao desenvolvimento; e respeito à OPINIÃO da criança, assegurada sua participação nos assuntos que lhe digam respeito. Consagra a DOUTRINA DA PROTEÇÃO INTEGRAL, que substituiu a antiga doutrina da situação irregular do Código de Menores e inspirou o art. 227 da Constituição e o Estatuto da Criança e do Adolescente (Lei nº 8.069/1990). O órgão de supervisão é o Comitê sobre os Direitos da Criança, com 18 peritos. São três os protocolos facultativos: sobre envolvimento de crianças em conflitos armados e sobre venda de crianças, prostituição e pornografia infantis (ambos de 2000, promulgados pelos Decretos nº 5.006 e 5.007 de 2004), e sobre procedimento de comunicações (2011), este NÃO ratificado pelo Brasil.",
+            "exemplo": "Em que consiste a passagem da doutrina da situação irregular para a doutrina da proteção integral?",
+            "explicacao_exemplo": "Na doutrina da SITUAÇÃO IRREGULAR, vigente no Brasil sob o Código de Menores de 1979, a criança e o adolescente eram OBJETO de intervenção estatal, e apenas aqueles em \"situação irregular\" — abandonados, infratores, carentes — entravam no foco da lei, com medidas de caráter tutelar e indistinto. Na doutrina da PROTEÇÃO INTEGRAL, inaugurada pela Convenção de 1989 e pelo art. 227 da CF, toda criança é SUJEITO DE DIREITOS, titular de proteção prioritária e integral, independentemente de sua condição, com garantias processuais próprias e separação entre a questão social e a prática de ato infracional. A inversão é de titularidade: de objeto de tutela a sujeito de direito. É a formulação que a FCC cobra quase literalmente."
+          }
+        },
+        {
+          "titulo": "Convenção sobre os direitos da pessoa com deficiência e protocolo",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Convenção Internacional sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo, adotados pela ONU em 2007 e promulgados no Brasil pelo Decreto nº 6.949/2009.",
+            "explicacao": "É o instrumento mais importante do tema para esta prova por uma razão formal: foi o PRIMEIRO tratado aprovado pelo rito do art. 5º, parágrafo 3º, da Constituição — dois turnos em cada Casa do Congresso e três quintos dos votos —, de modo que tem STATUS DE EMENDA CONSTITUCIONAL, e não apenas supralegal. O segundo e único outro instrumento com esse status é o Tratado de Marraqueche (Decreto nº 9.522/2018). No mérito, a Convenção consolida o MODELO SOCIAL de deficiência: esta não está na pessoa, mas resulta da interação entre impedimentos de longo prazo de natureza física, mental, intelectual ou sensorial e as BARREIRAS do ambiente que obstruem a participação plena em igualdade de condições. Daí decorrem os conceitos de ADAPTAÇÃO RAZOÁVEL, cuja negativa configura discriminação, de DESENHO UNIVERSAL e de acessibilidade. No Brasil, a Convenção fundamenta a Lei Brasileira de Inclusão (Lei nº 13.146/2015), que alterou inclusive o regime das incapacidades no Código Civil.",
+            "exemplo": "Quantos e quais tratados internacionais têm, no Brasil, status de emenda constitucional?",
+            "explicacao_exemplo": "Dois. A Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo (Decreto nº 6.949/2009) e o Tratado de Marraqueche, sobre acesso a obras publicadas para pessoas cegas, com deficiência visual ou outras dificuldades de acesso ao texto impresso (Decreto nº 9.522/2018). Os demais tratados de direitos humanos ratificados pelo Brasil, inclusive a Convenção Americana e os Pactos de 1966, são SUPRALEGAIS, porque aprovados antes da Emenda Constitucional nº 45/2004 ou pelo rito ordinário. Esse número — dois — é cobrado com frequência, e o distrator costuma incluir a Convenção Americana ou a DUDH na lista."
+          }
+        },
+        {
+          "titulo": "Convenção do patrimônio mundial, cultural e natural (Estocolmo)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Convenção para a Proteção do Patrimônio Mundial, Cultural e Natural, adotada pela UNESCO em Paris, em 1972, e promulgada no Brasil pelo Decreto nº 80.978/1977. É o instrumento que criou a Lista do Patrimônio Mundial.",
+            "explicacao": "Atenção a uma imprecisão do próprio edital, que associa esta Convenção à expressão \"Declaração de Estocolmo\": são documentos DISTINTOS do mesmo ano de 1972. A DECLARAÇÃO DE ESTOCOLMO resultou da Conferência das Nações Unidas sobre o Meio Ambiente Humano, realizada na Suécia em junho de 1972, e é o marco inaugural do direito internacional do ambiente, reconhecendo em seu Princípio 1 o direito a um meio ambiente de qualidade que permita vida digna — a raiz do direito humano ao meio ambiente, de terceira dimensão. A CONVENÇÃO DO PATRIMÔNIO MUNDIAL foi adotada pela UNESCO em novembro de 1972, em Paris, e institui o dever de identificar, proteger e transmitir às gerações futuras o patrimônio cultural (monumentos, conjuntos, sítios) e natural de valor universal excepcional, criando o Comitê do Patrimônio Mundial e o Fundo correspondente. Como o edital cita as duas coisas em um só item, convém estudar ambas: a Declaração pelo ângulo dos princípios ambientais e a Convenção pelo da proteção cultural.",
+            "exemplo": "Questão: \"O marco inicial do direito internacional do meio ambiente, que reconheceu o direito a um meio ambiente de qualidade como condição de vida digna, é...\"",
+            "explicacao_exemplo": "A resposta é a Declaração de Estocolmo de 1972, resultante da Conferência das Nações Unidas sobre o Meio Ambiente Humano. Seu Princípio 1 enuncia o direito fundamental a condições de vida adequadas em um meio ambiente de qualidade, e seu Princípio 21 firma a soberania sobre os recursos naturais combinada ao dever de não causar dano ambiental transfronteiriço. Responder \"Convenção do Patrimônio Mundial\" seria erro de objeto: esta protege bens culturais e naturais de valor excepcional, não o meio ambiente como direito difuso. Também não cabe apontar a Rio-92, que é desdobramento posterior e consagrou o desenvolvimento sustentável, nem a Convenção sobre Diversidade Biológica, que é de 1992 e tem objeto específico."
+          }
+        },
+        {
+          "titulo": "Convenção sobre a diversidade biológica",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Tratado adotado durante a Conferência das Nações Unidas sobre Meio Ambiente e Desenvolvimento — a Rio-92 —, aberto a assinaturas no Rio de Janeiro em 1992 e promulgado no Brasil pelo Decreto nº 2.519/1998.",
+            "explicacao": "Tem três objetivos expressos, e eles são cobrados como tríade: a CONSERVAÇÃO da diversidade biológica, o USO SUSTENTÁVEL de seus componentes e a REPARTIÇÃO JUSTA E EQUITATIVA DOS BENEFÍCIOS derivados da utilização dos recursos genéticos. Reconhece a soberania dos Estados sobre seus recursos biológicos, superando a ideia anterior de que seriam patrimônio comum da humanidade, e condiciona o acesso a esses recursos ao consentimento prévio informado. Protege expressamente o conhecimento tradicional associado de povos indígenas e comunidades locais (art. 8º, j), ponto de interseção com os direitos desses grupos. Seus dois protocolos: o Protocolo de Cartagena (2000), sobre biossegurança e movimento transfronteiriço de organismos vivos modificados, e o Protocolo de Nagoia (2010), sobre acesso e repartição de benefícios, que o Brasil ratificou apenas em 2021. No direito interno, o tema é regulado pela Lei nº 13.123/2015.",
+            "exemplo": "Uma empresa estrangeira pretende usar um princípio ativo extraído de planta amazônica, cujo uso medicinal é conhecido há gerações por comunidade indígena. O que a Convenção exige?",
+            "explicacao_exemplo": "A Convenção exige consentimento prévio informado do Estado detentor do recurso — reconhecida a soberania brasileira sobre a biodiversidade — e, por força do art. 8º, j, respeito e repartição de benefícios com os detentores do conhecimento tradicional associado, ou seja, a comunidade indígena. Os três objetivos da Convenção incidem de uma vez: conservação, uso sustentável e repartição equitativa. A exploração sem essas condições configura BIOPIRATARIA. A resposta errada típica trata a biodiversidade como patrimônio comum da humanidade, de livre acesso — concepção que a Convenção de 1992 expressamente abandonou ao afirmar a soberania estatal sobre os recursos."
+          }
+        },
+        {
+          "titulo": "Declaração da ONU sobre os direitos dos povos indígenas",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Declaração adotada pela Assembleia Geral da ONU em 13 de setembro de 2007, após mais de duas décadas de negociação, com 46 artigos sobre os direitos individuais e coletivos dos povos indígenas.",
+            "explicacao": "Como declaração, não é tratado e não passa por ratificação — sua força é de soft law, embora largamente reconhecida. Seus eixos são: AUTODETERMINAÇÃO, entendida como direito de determinar livremente sua condição política e buscar seu desenvolvimento, exercida na forma de autonomia ou autogoverno em assuntos internos, sem direito de secessão; direito às TERRAS, territórios e recursos tradicionalmente ocupados; direito à CONSULTA PRÉVIA, LIVRE E INFORMADA antes da adoção de medidas que os afetem, com vistas a obter consentimento; proibição da assimilação forçada e da remoção dos territórios sem consentimento; e direito à própria cultura, língua, espiritualidade e formas de organização. No plano vinculante, o instrumento correspondente é a CONVENÇÃO Nº 169 DA OIT (1989), promulgada no Brasil pelo Decreto nº 10.088/2019, que é tratado e cuja consulta prévia tem eficácia jurídica direta — distinção que a prova explora. No direito interno, o art. 231 da CF reconhece aos indígenas a organização social, costumes, línguas, crenças e os direitos originários sobre as terras que tradicionalmente ocupam.",
+            "exemplo": "Qual a diferença de natureza jurídica entre a Declaração da ONU de 2007 e a Convenção nº 169 da OIT quanto à consulta prévia?",
+            "explicacao_exemplo": "A Declaração de 2007 é resolução da Assembleia Geral: não é tratado, não se ratifica, e sua força é persuasiva, de soft law, ainda que possa cristalizar costume internacional. A Convenção nº 169 da OIT, de 1989, é TRATADO, foi ratificada pelo Brasil e está promulgada pelo Decreto nº 10.088/2019, de modo que a consulta prévia, livre e informada nela prevista é obrigação jurídica exigível, com status supralegal. Por isso, quando se discute judicialmente a nulidade de licenciamento por ausência de consulta a comunidade indígena, o fundamento vinculante é a Convenção 169, e a Declaração entra como reforço interpretativo. Confundir declaração com convenção é o erro central do tema."
+          }
+        },
+        {
+          "titulo": "Carta da ONU e Estatuto da Corte Internacional de Justiça (Decreto nº 19.841/1945)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Tratado constitutivo da Organização das Nações Unidas, assinado em São Francisco em 26 de junho de 1945, do qual o Estatuto da Corte Internacional de Justiça é anexo integrante. No Brasil, promulgado pelo Decreto nº 19.841, de 22 de outubro de 1945.",
+            "explicacao": "A Carta inaugura a fase de internacionalização dos direitos humanos: embora não traga catálogo de direitos, menciona-os no preâmbulo e nos arts. 1º, 13, 55, 56 e 68, estabelecendo como propósito a cooperação para promover o respeito universal aos direitos humanos. Órgãos principais: Assembleia Geral, Conselho de Segurança (15 membros, sendo 5 permanentes com direito a veto), Conselho Econômico e Social (ECOSOC), Conselho de Tutela, Secretariado e Corte Internacional de Justiça. A CIJ, sediada em Haia, tem 15 juízes com mandato de 9 anos, julga litígios ENTRE ESTADOS e emite pareceres consultivos; pessoas físicas não têm acesso a ela. O art. 38 do seu Estatuto é a referência clássica sobre as FONTES do direito internacional: convenções, costume, princípios gerais de direito e, como meio auxiliar, decisões judiciais e doutrina. Não confundir a CIJ com o Tribunal Penal Internacional, que julga indivíduos e tem outro tratado constitutivo.",
+            "exemplo": "Distinga a Corte Internacional de Justiça do Tribunal Penal Internacional.",
+            "explicacao_exemplo": "A Corte Internacional de Justiça é órgão JUDICIÁRIO PRINCIPAL DA ONU, criada pela própria Carta de 1945, sediada em Haia, com 15 juízes, e julga controvérsias entre ESTADOS, além de emitir pareceres consultivos; indivíduos não são partes perante ela. O Tribunal Penal Internacional foi criado pelo Estatuto de Roma de 1998, não é órgão da ONU, também se situa em Haia, e julga PESSOAS FÍSICAS pelos crimes de genocídio, contra a humanidade, de guerra e de agressão, de forma complementar às jurisdições nacionais. São, portanto, distintos quanto à origem, à composição, à competência e ao sujeito julgado. A banca costuma afirmar que o TPI é órgão da ONU — e isso está errado."
+          }
+        },
+        {
+          "titulo": "Estatuto de Roma - Tribunal Penal Internacional (Decreto nº 4.388/2002)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Tratado adotado em Roma em 17 de julho de 1998, em vigor desde 1º de julho de 2002, que criou o Tribunal Penal Internacional. No Brasil, promulgado pelo Decreto nº 4.388/2002; a Emenda Constitucional nº 45/2004 inseriu o art. 5º, parágrafo 4º, pelo qual o Brasil se submete à jurisdição de TPI a cuja criação tenha manifestado adesão.",
+            "explicacao": "O TPI julga pessoas FÍSICAS maiores de 18 anos por quatro crimes: GENOCÍDIO, crimes CONTRA A HUMANIDADE, crimes DE GUERRA e crime de AGRESSÃO. Seus princípios estruturantes são a COMPLEMENTARIDADE — o Tribunal só atua quando o Estado com jurisdição não quer ou não pode genuinamente processar —, a IMPRESCRITIBILIDADE desses crimes, a IRRELEVÂNCIA DA QUALIDADE OFICIAL (chefes de Estado não têm imunidade) e a responsabilidade dos superiores hierárquicos. Prevê pena de prisão de até 30 anos ou PERPÉTUA em casos de extrema gravidade, o que gera o debate, muito cobrado, sobre compatibilidade com o art. 5º, XLVII, b, da CF, que veda penas de caráter perpétuo: a doutrina majoritária e a posição oficial brasileira resolvem o ponto afirmando que a vedação se dirige ao legislador interno, não à jurisdição internacional à qual o Brasil aderiu soberanamente. Também se discute a entrega (surrender) de nacionais ao TPI, distinta da extradição, esta sim vedada pelo art. 5º, LI.",
+            "exemplo": "Afirmação: \"O Tribunal Penal Internacional pode julgar um crime de guerra já processado com seriedade pela Justiça nacional do Estado competente.\"",
+            "explicacao_exemplo": "A afirmação está ERRADA, por força do princípio da COMPLEMENTARIDADE. O TPI não é instância revisora nem concorrente: sua jurisdição é subsidiária e só se ativa quando o Estado não tem capacidade ou não tem vontade genuína de investigar e punir — por exemplo, quando o processo interno é simulado para blindar o acusado, ou quando há colapso do sistema judiciário. Se houve processo nacional genuíno, incide ainda a vedação do bis in idem prevista no próprio Estatuto. É o oposto do que a banca sugere ao descrever o TPI como \"tribunal de superposição\" ou \"última instância internacional\". Note a diferença em relação ao sistema interamericano, em que a Corte julga o ESTADO, e não o indivíduo."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "04-nocoes-de-direitos-humanos.3",
+      "titulo": "Sistema interamericano",
+      "itens": [
+        {
+          "titulo": "Declaração Americana dos Direitos e Deveres do Homem",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Declaração aprovada na IX Conferência Internacional Americana, em Bogotá, em abril de 1948, na mesma ocasião em que se criou a Organização dos Estados Americanos. Foi o primeiro instrumento internacional de caráter geral sobre direitos humanos.",
+            "explicacao": "O dado mais cobrado é cronológico: a Declaração Americana é ANTERIOR à Declaração Universal — abril de 1948 contra dezembro de 1948 —, o que faz dela, e não da DUDH, o primeiro documento internacional de alcance geral em direitos humanos. Como o nome indica, enuncia não apenas direitos (arts. 1º a 28) mas também DEVERES da pessoa (arts. 29 a 38): perante a sociedade, os filhos e os pais, de instrução, de votar, de obedecer à lei, de servir à comunidade, de pagar impostos, de trabalhar. Essa simetria entre direitos e deveres é marca distintiva do sistema interamericano. Embora originalmente sem força vinculante, a Corte Interamericana reconheceu, na Opinião Consultiva nº 10/1989, que ela integra o conteúdo normativo da Carta da OEA e, portanto, vincula todos os Estados membros — inclusive os que não ratificaram a Convenção Americana, caso dos Estados Unidos, Canadá e Cuba, cujas violações a Comissão examina com base nela.",
+            "exemplo": "Questão: \"O primeiro instrumento internacional de caráter geral a enunciar direitos humanos foi a Declaração Universal dos Direitos Humanos, de dezembro de 1948.\"",
+            "explicacao_exemplo": "A afirmação está ERRADA. Esse pioneirismo pertence à Declaração Americana dos Direitos e Deveres do Homem, aprovada em Bogotá em abril de 1948, oito meses antes da DUDH. É uma das pegadinhas mais recorrentes da disciplina, porque a intuição associa a primazia ao sistema global. Uma segunda particularidade reforça a distinção: a Declaração Americana trata também de DEVERES da pessoa humana, o que a DUDH faz apenas de forma incidental no art. 29. E, pela Opinião Consultiva nº 10/1989 da Corte Interamericana, ela produz efeitos jurídicos por integrar a Carta da OEA, sendo o parâmetro usado pela Comissão para os Estados que não aderiram ao Pacto de San José."
+          }
+        },
+        {
+          "titulo": "Convenção Americana sobre Direitos Humanos",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Também chamada Pacto de San José da Costa Rica, adotada em 1969 e em vigor desde 1978. O Brasil a ratificou em 1992 e a promulgou pelo Decreto nº 678/1992; o reconhecimento da competência contenciosa da Corte veio depois, pelo Decreto Legislativo nº 89/1998 e pelo Decreto nº 4.463/2002.",
+            "explicacao": "É o tratado central do sistema interamericano. Consagra sobretudo direitos CIVIS E POLÍTICOS (arts. 3º a 25), remetendo os direitos sociais ao desenvolvimento progressivo do art. 26 — lacuna suprida depois pelo Protocolo de San Salvador. Dispositivos de alta incidência em prova: art. 4º, direito à vida, com proteção \"em geral, desde a concepção\" e restrições severas à pena de morte, que não pode ser restabelecida onde abolida nem estendida a novos crimes; art. 7º, item 7, que só admite prisão civil por DÍVIDA ALIMENTAR — base da Súmula Vinculante nº 25 do STF; art. 8º, garantias judiciais, de onde se extrai o direito ao duplo grau e o prazo razoável; art. 13, liberdade de pensamento e expressão, com vedação da censura prévia e da exigência de diploma para jornalismo, fundamento da decisão do STF no RE 511.961; art. 25, proteção judicial efetiva; e art. 29, regra interpretativa pro persona. O Pacto cria dois órgãos de supervisão: a Comissão e a Corte Interamericanas.",
+            "exemplo": "Por que a Convenção Americana é chamada de norma supralegal no Brasil, e não de emenda constitucional?",
+            "explicacao_exemplo": "Porque foi aprovada pelo rito ORDINÁRIO de incorporação, em 1992, muito antes de a Emenda Constitucional nº 45/2004 criar o rito especial do art. 5º, parágrafo 3º, da Constituição. Como não passou pelos dois turnos em cada Casa com três quintos dos votos, não adquiriu status de emenda. O STF, no RE 466.343 de 2008, firmou para ela e para os demais tratados de direitos humanos nessa situação a tese da SUPRALEGALIDADE: acima das leis ordinárias, abaixo da Constituição. Somente a Convenção sobre os Direitos das Pessoas com Deficiência e o Tratado de Marraqueche alcançaram o status constitucional. Incluir a Convenção Americana entre os tratados equivalentes a emenda é erro clássico de prova."
+          }
+        },
+        {
+          "titulo": "Protocolo de San Salvador",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Protocolo Adicional à Convenção Americana sobre Direitos Humanos em Matéria de Direitos Econômicos, Sociais e Culturais, adotado em San Salvador em 1988, em vigor desde 1999 e promulgado no Brasil pelo Decreto nº 3.321/1999.",
+            "explicacao": "Existe porque a Convenção Americana de 1969 praticamente não tratou de direitos sociais, limitando-se ao desenvolvimento progressivo do art. 26. O Protocolo supre essa lacuna consagrando direitos ao trabalho e a condições justas, equitativas e satisfatórias de trabalho, à sindicalização e à greve, à previdência social, à saúde, ao meio ambiente sadio, à alimentação, à educação, aos benefícios da cultura, à proteção da família, da criança, do idoso e da pessoa com deficiência. O ponto que a banca mais cobra é a limitação do mecanismo de proteção: o art. 19, item 6, admite PETIÇÃO INDIVIDUAL à Comissão e eventual acesso à Corte apenas em relação a DOIS direitos — o direito de ASSOCIAÇÃO SINDICAL (art. 8º, a) e o direito à EDUCAÇÃO (art. 13). Os demais são supervisionados apenas por relatórios periódicos. Para a Justiça do Trabalho, o Protocolo é fonte relevante por positivar regionalmente o direito ao trabalho e à liberdade sindical.",
+            "exemplo": "Um Estado-parte descumpre o direito à saúde previsto no Protocolo de San Salvador. Cabe petição individual à Comissão Interamericana com base nesse dispositivo?",
+            "explicacao_exemplo": "Não com base direta no Protocolo. O art. 19, item 6, restringe o sistema de petições individuais aos direitos de associação sindical e à educação; o direito à saúde é acompanhado apenas pelo sistema de relatórios. Na prática, a Corte Interamericana tem contornado essa limitação por duas vias: a justiciabilidade direta do art. 26 da Convenção Americana, firmada a partir do caso Lagos del Campo contra o Peru (2017), e a proteção reflexa, examinando o direito social pelo viés do direito à vida ou à integridade pessoal. Mas, para a questão objetiva, a resposta esperada é a restrição literal do art. 19, item 6 — dois direitos apenas."
+          }
+        },
+        {
+          "titulo": "Comissão e Corte Interamericana: composição, funcionamento, atribuições e decisões",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Os dois órgãos de supervisão do sistema interamericano. A COMISSÃO Interamericana de Direitos Humanos é órgão da OEA, sediada em Washington, com 7 membros. A CORTE Interamericana de Direitos Humanos é órgão jurisdicional criado pela Convenção Americana, sediada em San José da Costa Rica, com 7 juízes.",
+            "explicacao": "COMISSÃO: 7 membros eleitos pela Assembleia Geral da OEA a título pessoal, mandato de 4 anos, uma reeleição. Atua em relação a TODOS os Estados membros da OEA. Funções: promover a observância dos direitos humanos, receber e processar petições individuais, elaborar relatórios de país e temáticos, realizar visitas in loco, solicitar medidas cautelares e — ponto decisivo — é a ÚNICA legitimada, ao lado dos Estados, a submeter casos à Corte. O indivíduo NÃO tem acesso direto à Corte. Requisitos de admissibilidade da petição: esgotamento dos recursos internos (com exceções, como demora injustificada), prazo de 6 meses da notificação da decisão final e ausência de litispendência internacional. CORTE: 7 juízes eleitos pelos Estados-partes da Convenção, mandato de 6 anos, uma reeleição; exerce competência CONTENCIOSA, apenas sobre Estados que a tenham reconhecido expressamente, e CONSULTIVA, por meio de opiniões. Suas sentenças são definitivas, inapeláveis e obrigatórias, e podem determinar reparações amplas: indenização, restituição, reabilitação, satisfação e garantias de não repetição.",
+            "exemplo": "Uma pessoa teve direito violado pelo Estado brasileiro e esgotou os recursos internos. Pode acionar diretamente a Corte Interamericana?",
+            "explicacao_exemplo": "Não. O indivíduo não tem legitimidade para peticionar diretamente à Corte: ele apresenta PETIÇÃO À COMISSÃO, que examina a admissibilidade, tenta solução amistosa e, se o Estado não cumprir suas recomendações, pode então submeter o caso à Corte — e só a Comissão ou outro Estado-parte podem fazê-lo. Admitido o caso, a vítima passa a ter legitimidade processual autônoma para apresentar petições, argumentos e provas (locus standi), mas isso não equivale a ius standi, o acesso direto, que no sistema europeu existe e no interamericano não. Esse é o ponto mais cobrado sobre o funcionamento do sistema, e o distrator padrão afirma exatamente o contrário."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "04-nocoes-de-direitos-humanos.4",
+      "titulo": "Proteção e grupos vulneráveis",
+      "itens": [
+        {
+          "titulo": "Mecanismos de proteção nacional e internacional",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de instrumentos judiciais, administrativos e internacionais destinados a tornar exigíveis os direitos humanos quando violados.",
+            "explicacao": "No plano NACIONAL, os principais são as ações constitucionais: habeas corpus, habeas data, mandado de segurança individual e coletivo, mandado de injunção, ação popular e ação civil pública, além do controle concentrado de constitucionalidade (ADI, ADC, ADPF) e do controle de convencionalidade difuso. Somam-se os órgãos de garantia: Ministério Público, Defensoria Pública, Conselho Nacional de Justiça e os conselhos de direitos. Há ainda o INCIDENTE DE DESLOCAMENTO DE COMPETÊNCIA (federalização), do art. 109, parágrafo 5º, da CF, inserido pela Emenda nº 45/2004: em caso de grave violação de direitos humanos, o Procurador-Geral da República pode requerer ao Superior Tribunal de Justiça o deslocamento do caso para a Justiça Federal, a fim de assegurar o cumprimento de obrigações internacionais. No plano INTERNACIONAL, atuam os órgãos de tratados da ONU (comitês com relatórios e comunicações individuais), os procedimentos especiais e a Revisão Periódica Universal do Conselho de Direitos Humanos, e, no âmbito regional, a Comissão e a Corte Interamericanas. A regra de articulação é a SUBSIDIARIEDADE: o sistema internacional só atua após o esgotamento dos recursos internos.",
+            "exemplo": "Em que consiste o incidente de deslocamento de competência e quem pode suscitá-lo?",
+            "explicacao_exemplo": "É o mecanismo do art. 109, parágrafo 5º, da Constituição, pelo qual casos de GRAVE violação de direitos humanos saem da Justiça estadual e passam à Justiça Federal. A legitimidade é exclusiva do PROCURADOR-GERAL DA REPÚBLICA, e o julgamento compete ao SUPERIOR TRIBUNAL DE JUSTIÇA, em qualquer fase do inquérito ou processo. São três os requisitos reconhecidos pelo STJ: gravidade da violação, risco de responsabilização internacional do Brasil por descumprimento de tratado, e incapacidade ou inércia das instâncias locais. O caso mais citado é o IDC nº 2, do assassinato do promotor Thiago Faria Soares, deferido em 2013; o primeiro, o IDC nº 1, sobre o homicídio da missionária Dorothy Stang, foi indeferido. Os distratores comuns atribuem a legitimidade ao Ministro da Justiça ou a competência ao STF."
+          }
+        },
+        {
+          "titulo": "Mulher, negro, criança e adolescente, idoso, pessoa com deficiência",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Núcleo dos chamados direitos humanos ESPECIFICADOS: proteções dirigidas a grupos historicamente vulnerabilizados, com normas próprias nos planos internacional e interno.",
+            "explicacao": "O mapa normativo mínimo. MULHER: CEDAW (1979, Decreto nº 4.377/2002), Convenção de Belém do Pará (1994, Decreto nº 1.973/1996), Lei Maria da Penha (Lei nº 11.340/2006) e Lei do Feminicídio (Lei nº 13.104/2015). NEGRO: Convenção contra a Discriminação Racial (1965, Decreto nº 65.810/1969), Estatuto da Igualdade Racial (Lei nº 12.288/2010), Lei nº 7.716/1989 (crimes de preconceito, com injúria racial equiparada a racismo pela Lei nº 14.532/2023) e Lei de Cotas no serviço público (Lei nº 12.990/2014, substituída pela Lei nº 15.142/2025, que elevou a reserva a 30%). CRIANÇA E ADOLESCENTE: Convenção de 1989, art. 227 da CF e ECA (Lei nº 8.069/1990). IDOSO: Estatuto da Pessoa Idosa (Lei nº 10.741/2003, com a denominação dada pela Lei nº 14.423/2022) e Convenção Interamericana sobre os Direitos Humanos dos Idosos (2015, ratificada pelo Brasil pelo Decreto nº 11.696/2023). PESSOA COM DEFICIÊNCIA: Convenção de 2007 com status de emenda (Decreto nº 6.949/2009) e Lei Brasileira de Inclusão (Lei nº 13.146/2015). O eixo conceitual comum é a IGUALDADE MATERIAL: tratar desigualmente os desiguais na medida da desigualdade, o que legitima ações afirmativas.",
+            "exemplo": "Relação direta com este concurso: por que o edital do TRT4 reserva vagas e admite nota mínima inferior para candidatos cotistas?",
+            "explicacao_exemplo": "Porque essas medidas são AÇÕES AFIRMATIVAS, expressamente autorizadas pelo art. 1º, parágrafo 4º, da Convenção contra a Discriminação Racial e pelo art. 4º da CEDAW, e constitucionalmente validadas pelo STF (ADPF 186 e ADC 41) como concretização da igualdade material. No edital, isso aparece em duas camadas: a reserva de vagas por categoria e a regra, fundada nas Resoluções CNJ nº 516/2023 e nº 512/2023, de que se considera habilitado o cotista que obtiver nota 20% inferior à da ampla concorrência — 4,80 em vez de 6,00. A lógica é a mesma das demais medidas especiais: são temporárias, instrumentais e destinadas a corrigir desigualdade histórica de acesso, não a criar regimes permanentemente separados."
+          }
+        },
+        {
+          "titulo": "Pessoas em situação de rua, povos indígenas, LGBT, quilombolas",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Grupos cuja proteção específica se construiu mais recentemente, em boa parte por via jurisprudencial e infralegal, e que o edital arrola expressamente.",
+            "explicacao": "PESSOAS EM SITUAÇÃO DE RUA: Política Nacional instituída pelo Decreto nº 7.053/2009; no STF, a ADPF 976 fixou obrigações da União e dos entes quanto a políticas públicas e vedou práticas de \"arquitetura hostil\" e recolhimento forçado de pertences. POVOS INDÍGENAS: art. 231 da CF, Convenção nº 169 da OIT (Decreto nº 10.088/2019), Declaração da ONU de 2007; no STF, o RE 1.017.365 (Tema 1.031) rejeitou a tese do MARCO TEMPORAL, firmando que o direito originário independe de ocupação em 5 de outubro de 1988. LGBT: não há lei específica de criminalização, mas o STF, na ADO 26 e no MI 4.733, enquadrou a LGBTfobia no conceito de racismo social da Lei nº 7.716/1989 até que sobrevenha lei; a ADPF 132 e a ADI 4.277 reconheceram a união homoafetiva como entidade familiar; a Resolução CNJ nº 175/2013 obriga os cartórios à habilitação e celebração do casamento civil. QUILOMBOLAS: art. 68 do ADCT, Decreto nº 4.887/2003 — cuja constitucionalidade o STF confirmou na ADI 3.239, validando o critério da AUTOATRIBUIÇÃO e a desapropriação como instrumento de titulação.",
+            "exemplo": "O que decidiu o STF sobre o critério de identificação das comunidades quilombolas na ADI 3.239?",
+            "explicacao_exemplo": "O STF julgou improcedente a ação e manteve integralmente o Decreto nº 4.887/2003, validando dois pontos centrais. Primeiro, o critério da AUTOATRIBUIÇÃO: é a própria comunidade que se identifica como remanescente de quilombo, em consonância com a Convenção nº 169 da OIT, que adota a autoidentificação como critério fundamental — afastou-se, portanto, a exigência de laudo antropológico como condição constitutiva. Segundo, a possibilidade de DESAPROPRIAÇÃO de imóveis particulares incidentes sobre os territórios, com indenização, como meio de efetivar a titulação do art. 68 do ADCT. A Corte também rejeitou a tese de marco temporal para quilombolas. É julgado de citação frequente ao lado do Tema 1.031, sobre terras indígenas."
+          }
+        },
+        {
+          "titulo": "Sem-teto, sem-terra, imigrantes e refugiados",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Grupos ligados ao acesso à moradia, à terra e à mobilidade humana forçada, com regimes jurídicos próprios no direito brasileiro e internacional.",
+            "explicacao": "MORADIA E TERRA: o direito à moradia é direito social expresso no art. 6º da CF (incluído pela Emenda nº 26/2000); a função social da propriedade (arts. 5º, XXIII, e 186) fundamenta a reforma agrária e a política urbana do Estatuto da Cidade (Lei nº 10.257/2001), com instrumentos como usucapião especial e concessão de uso. REFUGIADOS: Convenção de 1951 e Protocolo de 1967, internalizados pelos Decretos nº 50.215/1961 e nº 70.946/1972; no Brasil, a Lei nº 9.474/1997 — pioneira na América Latina — define refugiado por perseguição em razão de raça, religião, nacionalidade, grupo social ou opinião política, E TAMBÉM, ampliando a Convenção na linha da Declaração de Cartagena de 1984, por grave e generalizada violação de direitos humanos. A lei cria o CONARE e consagra o princípio do NON-REFOULEMENT, a proibição de devolver a pessoa a território onde sua vida ou liberdade estejam ameaçadas. MIGRANTES: a Lei de Migração (Lei nº 13.445/2017) substituiu o Estatuto do Estrangeiro, trocando a lógica de segurança nacional pela de direitos humanos, e prevê a ACOLHIDA HUMANITÁRIA — base do tratamento dado ao fluxo venezuelano.",
+            "exemplo": "Qual a principal ampliação que a Lei nº 9.474/1997 traz em relação ao conceito de refugiado da Convenção de 1951?",
+            "explicacao_exemplo": "A Convenção de 1951 define refugiado por FUNDADO TEMOR DE PERSEGUIÇÃO em razão de raça, religião, nacionalidade, pertencimento a grupo social ou opinião política — exigindo, portanto, perseguição individualizada. O art. 1º, III, da Lei nº 9.474/1997 acrescenta uma hipótese objetiva: é também refugiada a pessoa que, devido a GRAVE E GENERALIZADA VIOLAÇÃO DE DIREITOS HUMANOS em seu país, é obrigada a deixá-lo para buscar refúgio em outro. Essa ampliação incorpora a Declaração de Cartagena de 1984 e dispensa a demonstração de perseguição pessoal, permitindo reconhecimento com base na situação do país de origem. Foi o fundamento do reconhecimento em larga escala de venezuelanos pelo CONARE a partir de 2019. Não confundir com a acolhida humanitária da Lei de Migração, que é instituto distinto, de natureza migratória e não de refúgio."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    },
+    {
+      "id": "04-nocoes-de-direitos-humanos.5",
+      "titulo": "Normas do Judiciário",
+      "itens": [
+        {
+          "titulo": "Resolução CNJ nº 492/2023 (perspectiva de gênero)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Resolução do Conselho Nacional de Justiça que estabelece como diretriz obrigatória a adoção do Protocolo para Julgamento com Perspectiva de Gênero por todos os órgãos do Poder Judiciário brasileiro e institui o Comitê de Incentivo à Participação Institucional Feminina no Poder Judiciário.",
+            "explicacao": "A Resolução incorpora o Protocolo elaborado em 2021 pelo grupo de trabalho do CNJ e o torna de observância obrigatória, determinando ainda sua inclusão nos cursos de formação inicial e continuada da magistratura. Julgar com perspectiva de gênero não significa decidir a favor da mulher: significa identificar e neutralizar estereótipos e assimetrias de poder que possam distorcer a apreciação dos fatos e das provas, examinando o contexto de desigualdade estrutural, revisando a distribuição do ônus probatório quando necessário e evitando revitimização. O fundamento convencional está na CEDAW, na Convenção de Belém do Pará e na jurisprudência da Corte Interamericana (notadamente o caso González e outras, \"Campo Algodoeiro\", contra o México, de 2009). A outra frente da Resolução é institucional: o Comitê de Incentivo à Participação Institucional Feminina atua sobre a sub-representação de mulheres nos tribunais, dialogando com a Resolução CNJ nº 525/2023, que prevê reserva de vagas para mulheres nas listas de promoção por merecimento.",
+            "exemplo": "Em uma reclamatória trabalhista por assédio sexual, a trabalhadora é a única testemunha dos fatos. Como a perspectiva de gênero orienta o julgamento?",
+            "explicacao_exemplo": "O Protocolo orienta o juízo a considerar que o assédio ocorre tipicamente na clandestinidade, sem testemunhas, e que exigir prova direta equivaleria a tornar o direito inexequível. Daí decorrem três consequências práticas: valorizar o depoimento da vítima quando coerente e compatível com os demais elementos, em vez de descartá-lo por ser interessado; considerar a assimetria de poder entre as partes na relação de emprego, inclusive o receio de represália; e conduzir a instrução sem revitimização, evitando perguntas sobre vida pregressa, vestimenta ou comportamento sexual, que acionam estereótipos. O que NÃO decorre é inversão automática do resultado em favor da trabalhadora: a perspectiva de gênero é método de análise da prova e do contexto, não regra de procedência. Essa distinção — método versus resultado — é o que a banca costuma testar."
+          }
+        },
+        {
+          "titulo": "Resolução CSJT nº 368/2023 (equidade de raça, gênero e diversidade)",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Resolução do Conselho Superior da Justiça do Trabalho que institui o Programa de Equidade de Raça, Gênero e Diversidade no âmbito da Justiça do Trabalho de primeiro e segundo graus.",
+            "explicacao": "É norma específica do ramo trabalhista e, por isso, de leitura obrigatória para este concurso. O Programa se estrutura em eixos que combinam atuação interna e externa: promoção da equidade na composição dos quadros e nas funções de chefia; coleta e divulgação de dados desagregados por raça, gênero e demais marcadores, como condição para diagnóstico; capacitação permanente de magistrados e servidores; enfrentamento ao assédio e à discriminação no ambiente de trabalho do próprio Tribunal; e estímulo à adoção de boas práticas pelas empresas jurisdicionadas. Prevê a criação de unidades ou comissões responsáveis pela política em cada Tribunal Regional, com apresentação de planos de ação e relatórios periódicos ao CSJT. Articula-se com a Resolução CNJ nº 492/2023, com a Resolução CSJT nº 360/2023 — que trata da prevenção à violência, ao assédio e à discriminação e consta do item de Noções de Legislação deste mesmo edital — e com o Protocolo para Julgamento com Perspectiva de Gênero.",
+            "exemplo": "Diferencie o objeto da Resolução CSJT nº 368/2023 e o da Resolução CSJT nº 360/2023, ambas cobradas neste edital.",
+            "explicacao_exemplo": "A Resolução nº 368/2023 é PROMOCIONAL: institui o Programa de Equidade de Raça, Gênero e Diversidade, voltado a ampliar a representatividade, produzir dados, capacitar e disseminar boas práticas — atua sobre a composição e a cultura institucional. A Resolução nº 360/2023 é PROTETIVA e procedimental: estabelece a Política de Prevenção e Enfrentamento da Violência, do Assédio e de Todas as Formas de Discriminação na Justiça do Trabalho, com canais de denúncia, fluxos de apuração, medidas protetivas e responsabilização. Uma promove equidade; a outra enfrenta a violação já ocorrida ou iminente. Como as duas aparecem em blocos diferentes do edital — a 368 em Direitos Humanos e a 360 em Noções de Legislação —, confundi-las é erro provável, e a banca pode explorar exatamente a troca dos objetos."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

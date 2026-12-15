@@ -1,0 +1,168 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "topicos": [
+    {
+      "id": "01-lingua-portuguesa",
+      "arquivo": "01-lingua-portuguesa.json",
+      "area": "Conhecimentos Gerais",
+      "disciplina": "Língua Portuguesa",
+      "peso": 1,
+      "prioridade": "alta"
+    },
+    {
+      "id": "02-matematica-e-raciocinio-logico",
+      "arquivo": "02-matematica-e-raciocinio-logico.json",
+      "area": "Conhecimentos Gerais",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "peso": 1,
+      "prioridade": "media"
+    },
+    {
+      "id": "03-nocoes-de-legislacao",
+      "arquivo": "03-nocoes-de-legislacao.json",
+      "area": "Conhecimentos Gerais",
+      "disciplina": "Noções de Legislação",
+      "peso": 1,
+      "prioridade": "alta"
+    },
+    {
+      "id": "04-nocoes-de-direitos-humanos",
+      "arquivo": "04-nocoes-de-direitos-humanos.json",
+      "area": "Conhecimentos Gerais",
+      "disciplina": "Noções de Direitos Humanos",
+      "peso": 1,
+      "prioridade": "media"
+    },
+    {
+      "id": "05-processo-de-desenvolvimento-de-software",
+      "arquivo": "05-processo-de-desenvolvimento-de-software.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Processo de Desenvolvimento de Software",
+      "peso": 2,
+      "prioridade": "media"
+    },
+    {
+      "id": "06-gestao-e-governanca-de-ti",
+      "arquivo": "06-gestao-e-governanca-de-ti.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Gestão e Governança de TI",
+      "peso": 2,
+      "prioridade": "alta"
+    },
+    {
+      "id": "07-programacao",
+      "arquivo": "07-programacao.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Programação",
+      "peso": 2,
+      "prioridade": "alta"
+    },
+    {
+      "id": "08-banco-de-dados",
+      "arquivo": "08-banco-de-dados.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Banco de Dados",
+      "peso": 2,
+      "prioridade": "media"
+    },
+    {
+      "id": "09-desenvolvimento-web-e-mobile",
+      "arquivo": "09-desenvolvimento-web-e-mobile.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Desenvolvimento Web e Mobile",
+      "peso": 2,
+      "prioridade": "baixa"
+    },
+    {
+      "id": "10-inteligencia-artificial",
+      "arquivo": "10-inteligencia-artificial.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Inteligência Artificial",
+      "peso": 2,
+      "prioridade": "media"
+    },
+    {
+      "id": "11-arquitetura-de-sistemas",
+      "arquivo": "11-arquitetura-de-sistemas.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Arquitetura de Sistemas",
+      "peso": 2,
+      "prioridade": "media"
+    },
+    {
+      "id": "12-devops-e-devsecops",
+      "arquivo": "12-devops-e-devsecops.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "DevOps e DevSecOps",
+      "peso": 2,
+      "prioridade": "baixa"
+    },
+    {
+      "id": "13-arquitetura-da-pdpj-br",
+      "arquivo": "13-arquitetura-da-pdpj-br.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Arquitetura da PDPJ-Br",
+      "peso": 2,
+      "prioridade": "alta"
+    },
+    {
+      "id": "14-sistemas-operacionais",
+      "arquivo": "14-sistemas-operacionais.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Sistemas Operacionais",
+      "peso": 2,
+      "prioridade": "alta"
+    },
+    {
+      "id": "15-redes-de-computadores",
+      "arquivo": "15-redes-de-computadores.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Redes de Computadores",
+      "peso": 2,
+      "prioridade": "alta"
+    },
+    {
+      "id": "16-servicos-e-gerencia-de-redes",
+      "arquivo": "16-servicos-e-gerencia-de-redes.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Serviços e Gerência de Redes",
+      "peso": 2,
+      "prioridade": "media"
+    },
+    {
+      "id": "17-seguranca-da-informacao",
+      "arquivo": "17-seguranca-da-informacao.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Segurança da Informação",
+      "peso": 2,
+      "prioridade": "alta"
+    },
+    {
+      "id": "18-normativos-pdpj-br-e-governanca-trt4",
+      "arquivo": "18-normativos-pdpj-br-e-governanca-trt4.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Normativos PDPJ-Br e Governança TRT4",
+      "peso": 2,
+      "prioridade": "alta"
+    },
+    {
+      "id": "19-ingles-tecnico",
+      "arquivo": "19-ingles-tecnico.json",
+      "area": "Conhecimentos Específicos",
+      "disciplina": "Inglês Técnico",
+      "peso": 2,
+      "prioridade": "baixa"
+    },
+    {
+      "id": "20-redacao",
+      "arquivo": "20-redacao.json",
+      "area": "Prova Discursiva",
+      "disciplina": "Redação",
+      "peso": null,
+      "prioridade": "alta"
+    }
+  ]
+}

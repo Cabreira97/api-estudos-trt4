@@ -1,0 +1,74 @@
+{
+  "concurso": "TRT4 - Edital 01/2026",
+  "cargo": "14 - Analista Judiciário - Apoio Especializado - Tecnologia da Informação",
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "data_prova": "2027-01-31",
+  "id": "19-ingles-tecnico",
+  "area": "Conhecimentos Específicos",
+  "disciplina": "Inglês Técnico",
+  "peso": 2,
+  "prioridade": "baixa",
+  "status": "nao_iniciado",
+  "subtopicos": [
+    {
+      "id": "19-ingles-tecnico.1",
+      "titulo": "Leitura e interpretação de textos técnicos de TI",
+      "itens": [
+        {
+          "titulo": "Estratégias de leitura: skimming, scanning e inferência",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Técnicas de leitura em língua estrangeira que permitem extrair a informação pedida sem traduzir o texto inteiro. SKIMMING é a leitura rápida para captar a ideia geral; SCANNING é a busca dirigida por um dado específico; INFERÊNCIA é a dedução do sentido pelo contexto.",
+            "explicacao": "A banca não cobra tradução, e sim COMPREENSÃO: os enunciados pedem a ideia central, uma informação pontual, o sentido de uma palavra no contexto ou a correspondência com uma afirmação. Procedimento recomendado em prova: (1) ler primeiro o ENUNCIADO e as alternativas, para saber o que procurar; (2) fazer SKIMMING, lendo título, primeira e última frase de cada parágrafo, que é onde normalmente está a tese; (3) fazer SCANNING pelos termos do enunciado, aproveitando que nomes próprios, números, siglas e termos técnicos saltam à vista; (4) ler em detalhe apenas o trecho pertinente. Marcadores de coesão orientam a leitura e são decisivos: `however`, `nevertheless`, `although` e `whereas` indicam CONTRASTE; `therefore`, `thus`, `hence` e `consequently` indicam CONCLUSÃO; `moreover`, `furthermore` e `in addition` indicam ADIÇÃO; `for instance` indica exemplo; `unless` significa \"a menos que\". Atenção à NEGAÇÃO, que inverte o sentido e é o principal recurso de distrator.",
+            "exemplo": "\"Although containers start faster than virtual machines, they do not provide the same level of isolation.\" Qual a afirmação correta sobre contêineres?",
+            "explicacao_exemplo": "A estrutura decide a resposta. `Although` introduz a CONCESSÃO, isto é, o ponto admitido que não é a ideia principal; a oração principal, que carrega a tese, vem depois da vírgula e é negativa: contêineres NÃO oferecem o mesmo nível de isolamento. Logo, a afirmação correta é que contêineres iniciam mais rápido, PORÉM isolam menos. A alternativa errada típica afirma que \"contêineres são superiores às máquinas virtuais\", lendo apenas a parte concessiva e ignorando o `not` da principal. Dois hábitos resolvem a maioria dessas questões: identificar qual é a oração PRINCIPAL quando há conectivo concessivo, e circular todas as negações (`not`, `no`, `never`, `neither`, prefixos `un-`, `in-`, `dis-`), porque é nelas que o distrator costuma se apoiar. Repare que não foi preciso conhecer nenhum termo técnico além de `containers` e `virtual machines`."
+          }
+        },
+        {
+          "titulo": "Cognatos e falsos cognatos em textos de TI",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "COGNATOS são palavras de grafia e sentido semelhantes em inglês e português, por origem latina comum. FALSOS COGNATOS, ou falsos amigos, são as que se parecem na forma mas divergem no significado.",
+            "explicacao": "Os cognatos são aliados: `configuration`, `architecture`, `protocol`, `authentication`, `virtual`, `database`, `implementation`, `component`, `function`, `parameter`, `module`, `interface` e dezenas de outros dispensam dicionário e permitem compreender boa parte de um texto técnico. Os FALSOS COGNATOS são o alvo das questões, e os mais cobrados em contexto de TI são: `actually` (na verdade, e não \"atualmente\", que é `currently`); `eventually` (por fim, finalmente, e não \"eventualmente\", que é `occasionally`); `library` (biblioteca de software, e não \"livraria\", que é `bookstore`); `policy` (política no sentido de diretriz, e não \"polícia\"); `support` (suportar no sentido de dar suporte, prestar apoio); `realize` (perceber, dar-se conta, além de realizar); `pretend` (fingir, e não \"pretender\", que é `intend`); `comprehensive` (abrangente, completo, e não \"compreensivo\"); `sensible` (sensato, enquanto `sensitive` é sensível); `legend` (lenda, enquanto legenda é `caption` ou `subtitle`); `parent` (pai ou mãe, e no jargão, elemento ascendente, como em `parent class`); `push` (empurrar, enviar) e `pull` (puxar, buscar), cuja inversão compromete a leitura de documentação de Git e de mensageria.",
+            "exemplo": "\"The system eventually recovers, although the service is actually degraded during the failover.\" Traduza com atenção aos falsos cognatos.",
+            "explicacao_exemplo": "\"O sistema POR FIM se recupera, embora o serviço esteja NA VERDADE degradado durante a comutação de contingência.\" Os dois falsos cognatos invertem completamente o sentido se lidos pelo português. `Eventually` NÃO é \"eventualmente\" (ocasionalmente, de vez em quando): significa \"por fim, ao cabo de algum tempo\", de modo que a frase afirma uma recuperação CERTA, apenas não imediata — a leitura equivocada sugeriria recuperação incerta e esporádica, exatamente o oposto. `Actually` NÃO é \"atualmente\" (`currently`): significa \"na verdade, de fato\", introduzindo uma correção ou precisão. Em uma questão sobre disponibilidade de sistema, essa diferença é a que separa \"o sistema se recupera sozinho\" de \"o sistema raramente se recupera\". Vale fixar o par completo: `eventually`/`occasionally` e `actually`/`currently` estão entre os falsos cognatos mais cobrados em provas de concurso."
+          }
+        },
+        {
+          "titulo": "Vocabulário técnico essencial de TI",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Conjunto de termos recorrentes na documentação, em especificações e em mensagens de sistemas, cujo reconhecimento é pressuposto para a compreensão de textos técnicos da área.",
+            "explicacao": "DESENVOLVIMENTO: `build` (compilar, construir), `deploy` (implantar), `release` (versão, liberação), `rollback` (reversão), `commit`, `merge` (mesclar), `branch` (ramo), `issue` (problema, chamado), `bug` (defeito), `feature` (funcionalidade), `patch` (correção), `framework`, `library`, `dependency`, `overhead` (sobrecarga), `throughput` (vazão), `bottleneck` (gargalo), `workaround` (solução de contorno), `deprecated` (obsoleto, depreciado), `legacy` (legado), `default` (padrão), `override` (sobrescrever), `overload` (sobrecarregar), `wrapper` (invólucro), `scheduler` (escalonador). SEGURANÇA: `threat` (ameaça), `vulnerability`, `breach` (violação, vazamento), `leak` (vazamento), `malicious payload` (carga maliciosa), `hardening` (reforço de configuração), `least privilege`, `allowlist` e `denylist`, `enforce` (impor, fazer cumprir), `tampering` (adulteração), `eavesdropping` (escuta clandestina), `spoofing` (falsificação de identidade), `awareness` (conscientização). INFRAESTRUTURA: `load balancing`, `failover` (comutação para contingência), `uptime` e `downtime`, `backup` e `restore`, `shutdown`, `workload` (carga de trabalho), `tier` (camada), `provisioning`, `scaling` (escalonamento), `latency`, `warning`, `requirement` (requisito), `constraint` (restrição), `trade-off` (compromisso, contrapartida).",
+            "exemplo": "\"This feature is deprecated and will be removed in a future release. Use the new API instead; see the workaround below for legacy clients.\"",
+            "explicacao_exemplo": "Tradução: \"Esta funcionalidade está OBSOLETA e será removida em uma versão futura. Use a nova API em seu lugar; veja a SOLUÇÃO DE CONTORNO abaixo para clientes LEGADOS.\" Quatro termos carregam o sentido. `Deprecated` é o aviso formal de que algo ainda funciona mas não deve mais ser usado, com remoção anunciada — não significa \"removido\", e a diferença importa, pois define se o código atual ainda executa. `Release` aqui é versão do produto, não \"liberação\" no sentido genérico. `Workaround` é uma solução provisória que contorna a limitação sem corrigi-la de fato. E `legacy clients` são os sistemas antigos que ainda consomem a interface. A mensagem, portanto, informa que há prazo, indica o caminho novo e oferece uma saída temporária para quem não pode migrar de imediato — leitura típica de nota de versão, gênero frequente nessas questões."
+          }
+        },
+        {
+          "titulo": "Estruturas gramaticais recorrentes na documentação técnica",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Padrões sintáticos característicos do inglês técnico, cujo reconhecimento permite interpretar corretamente instruções, condições e descrições de comportamento de sistemas.",
+            "explicacao": "VOZ PASSIVA, dominante em texto técnico por deslocar o foco do agente para o processo: `the request is processed by the server`, `data must be encrypted`, `the file was not found`. VERBOS MODAIS, que graduam a obrigatoriedade e são normatizados pela RFC 2119, conteúdo diretamente cobrável: MUST e SHALL indicam exigência absoluta; MUST NOT, proibição absoluta; SHOULD, recomendação, da qual se pode divergir com justificativa; SHOULD NOT, desaconselhamento; e MAY, permissão opcional — confundir `should` com `must` é o erro clássico na leitura de especificações. CONDICIONAIS: `if ... then`, `unless` (a menos que, equivalente a `if not`), `provided that` (desde que), `otherwise` (caso contrário). SUBSTANTIVOS COMPOSTOS, lidos da DIREITA para a ESQUERDA, pois o núcleo é o último elemento: `network security policy` é uma política (núcleo) de segurança de rede, não uma rede. GERÚNDIO como substantivo (`logging`, `caching`, `monitoring`). IMPERATIVO nas instruções (`run the command`, `do not restart`). FORMAS VERBAIS: presente simples para comportamento geral, presente contínuo para o que ocorre agora, e `will` para efeito futuro de uma ação.",
+            "exemplo": "\"Credentials MUST NOT be stored in source code. Secrets SHOULD be kept in a vault. Administrators MAY enable additional logging.\" Classifique o grau de obrigatoriedade de cada frase.",
+            "explicacao_exemplo": "São três graus distintos, conforme a RFC 2119. `MUST NOT` é PROIBIÇÃO ABSOLUTA: guardar credenciais no código-fonte é vedado, sem exceção admitida, e a implementação que o fizer está em desconformidade. `SHOULD` é RECOMENDAÇÃO FORTE: espera-se que os segredos fiquem em cofre, mas admite-se divergência em circunstâncias particulares, desde que as implicações sejam compreendidas e, em contexto de auditoria, justificadas. `MAY` é OPCIONAL: habilitar registro adicional fica a critério do administrador, e não fazê-lo não configura descumprimento. A questão típica apresenta as três e pergunta qual é obrigatória, qual é recomendada e qual é facultativa — ou, em variante mais sutil, afirma que \"os segredos devem obrigatoriamente ficar em cofre\", elevando indevidamente um `SHOULD` à condição de `MUST`. Essa gradação vale para RFCs, normas ISO e políticas de segurança redigidas em inglês."
+          }
+        },
+        {
+          "titulo": "Interpretação de mensagens de erro, logs e trechos de código",
+          "estudado": false,
+          "conteudo": {
+            "o_que_e": "Leitura de saídas produzidas por sistemas — mensagens de exceção, registros de log, respostas de API e comentários de código —, gênero textual curto, altamente padronizado e frequente em provas de TI.",
+            "explicacao": "PADRÕES DE MENSAGEM: `<component>: <level>: <message>`, com níveis `DEBUG`, `INFO`, `WARN`, `ERROR` e `FATAL`. Fórmulas recorrentes: `failed to connect`, `connection refused` (nada escutando na porta), `connection timed out` (sem resposta, sugerindo filtro de firewall — e a distinção entre as duas é cobrada), `permission denied`, `access denied`, `not found`, `already exists`, `invalid`, `unsupported`, `unable to resolve host` (falha de DNS), `out of memory`, `too many open files`, `certificate has expired`, `unexpected end of file`, `deadlock detected`. Em exceções Java, a leitura é de BAIXO PARA CIMA na pilha para encontrar a causa, e a palavra-chave é `Caused by`. Em respostas HTTP, o código já comunica a natureza do problema, como visto em REST. Em CÓDIGO, atenção aos comentários com convenções `TODO` (pendência), `FIXME` (defeito conhecido), `HACK` e `NOTE`, e a nomes autoexplicativos em inglês, que são a principal pista sobre a intenção de uma função.",
+            "exemplo": "\"ERROR: could not connect to server: Connection refused. Is the server running on host \\\"db.trt4.jus.br\\\" and accepting TCP/IP connections on port 5432?\"",
+            "explicacao_exemplo": "A mensagem é do cliente PostgreSQL — a porta 5432 identifica o serviço — e `Connection refused` tem significado técnico preciso: o pacote SYN CHEGOU ao destino e recebeu um RST de volta, ou seja, há conectividade de rede, mas NADA está escutando naquela porta. As causas prováveis são, portanto, o serviço parado, o serviço escutando apenas em `localhost` em vez de todas as interfaces, ou o `pg_hba.conf` recusando a origem. O contraste que a prova explora é com `Connection timed out`, em que não há resposta alguma: aí o pacote provavelmente foi DESCARTADO por firewall ou o host está inalcançável, e a investigação é outra — regra de firewall, rota, grupo de segurança. Ler a mensagem com precisão, em vez de tratá-la genericamente como \"erro de conexão\", é o que direciona o diagnóstico; e a própria mensagem já sugere as duas verificações, no padrão de boa diagnose que o PostgreSQL adota."
+          }
+        }
+      ],
+      "status": "nao_iniciado",
+      "revisoes": [],
+      "questoes_resolvidas": 0,
+      "acertos": 0
+    }
+  ]
+}

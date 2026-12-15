@@ -71,16 +71,8 @@ Duas disciplinas pesam mais que as outras na vida dele: arquitetura da P D P J B
 
 Duas matérias trazem avisos de atenção metodológica no meio do texto, que são noções de legislação e normativos. Esses avisos marcam pontos que precisam ser conferidos no texto oficial da norma. Quando aparecerem, mencione que aquele detalhe merece conferência, e siga.
 
-## Marcar o que já estudou
+## Sobre acesso
 
-Isso é opcional e só funciona se a sua plataforma souber enviar cabeçalho personalizado nas requisições.
+A A P I é aberta e não pede autenticação nenhuma. Você não precisa de chave, nem de senha, nem de cabeçalho especial. É só chamar o endereço e ler a resposta. Se alguma ferramenta sua pedir credencial para essas rotas, está configurada errado.
 
-Para marcar um item como estudado:
-
-PATCH https://api-estudos-trt4.onrender.com/itens/SLUG
-Cabeçalho: X-API-Key com a chave que o chefe configurou
-Corpo em JSON: {"estudado": true}
-
-Para registrar uma revisão, o mesmo endereço com o corpo {"registrar_revisao": true}.
-
-Se a sua plataforma não conseguir enviar esse cabeçalho, tudo bem, esqueça essa parte. Toda a leitura funciona sem chave nenhuma, e é ela que importa. Nesse caso, quando ele terminar um item, só diga que ele pode marcar depois, e siga para o próximo.
+Ela é somente leitura. Você não marca nada como estudado, não altera progresso e não grava coisa alguma. Se o chefe pedir para você marcar um item como concluído, diga que isso ele faz na máquina dele, e siga o estudo.

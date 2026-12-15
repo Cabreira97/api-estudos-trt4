@@ -124,6 +124,12 @@ Os JSONs de conteúdo **não são alterados** pelo uso normal da API. O progress
 fica em `progresso.json`, neste diretório — pequeno, fácil de apagar ou
 versionar sem risco para os 700 KB de conteúdo.
 
+As rotas que escrevem — `PATCH /itens/{slug}`, `POST /sincronizar` e
+`POST /recarregar` — só respondem a quem chama da **própria máquina**. Pela
+rede elas devolvem 403. Não há chave que as libere, e isso é deliberado: a
+leitura é o que o chatbot consome e está aberta, enquanto o progresso que
+importa é o local, onde o arquivo persiste e o tracker pode ser atualizado.
+
 ```powershell
 curl.exe -X PATCH http://127.0.0.1:8000/itens/13-docker -H "Content-Type: application/json" -d '{\"estudado\":true,\"questoes_resolvidas\":10,\"acertos\":8}'
 ```
@@ -199,35 +205,14 @@ O comando de início, se o serviço pedir à mão:
 uvicorn main:app --host 0.0.0.0 --port $PORT
 ```
 
-### Três coisas para saber antes de subir
+### Duas coisas para saber antes de subir
 
-**1. Defina `API_CHAVE`.** Sem ela, `PATCH /itens/{slug}`, `POST /sincronizar`
-e `POST /recarregar` só respondem a chamadas da própria máquina — hospedado,
-tudo que escreve devolve **403**. Com a chave definida nas variáveis de
-ambiente do serviço, essas rotas passam a exigir o cabeçalho:
+**1. Não há autenticação, e não precisa haver.** A API é somente leitura pela
+rede: as rotas de conteúdo ficam abertas, sem chave nem cabeçalho, e é só isso
+que o chatbot precisa. As rotas que escrevem respondem apenas na máquina local.
+Não há segredo para configurar no serviço nem para guardar no chatbot.
 
-```
-X-API-Key: sua-chave-aqui
-```
-
-As rotas de leitura continuam abertas, que é o que o chatbot precisa. Gere uma
-chave com:
-
-```powershell
-python -c "import secrets; print(secrets.token_urlsafe(32))"
-```
-
-Nunca versione a chave: ela vai nas variáveis de ambiente do serviço, e o
-`.env` está no `.gitignore`.
-
-**2. O progresso se perde.** Em plano gratuito o disco costuma ser efêmero:
-`progresso.json` desaparece a cada reinício ou novo deploy. Para estudo isso
-pode até bastar, se o chatbot for só ler conteúdo. Se quiser guardar progresso
-de verdade, há dois caminhos: apontar `PROGRESSO_ARQUIVO` para um volume
-persistente, quando o serviço oferecer um, ou trocar o `progresso.py` por um
-banco — Postgres gratuito do Neon ou do Supabase resolve.
-
-**3. O serviço dorme.** Os planos gratuitos suspendem a aplicação depois de uns
+**2. O serviço dorme.** Os planos gratuitos suspendem a aplicação depois de uns
 15 minutos sem acesso, e a primeira chamada seguinte demora de 30 a 60 segundos
 para responder. Vale o chatbot tratar esse primeiro tempo de espera, ou fazer
 uma chamada a `GET /` para acordar o serviço antes de começar a conversa.

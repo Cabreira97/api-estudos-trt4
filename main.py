@@ -12,7 +12,6 @@ from __future__ import annotations
 import ipaddress
 import os
 import random
-import secrets
 from pathlib import Path
 from typing import Literal
 
@@ -56,10 +55,21 @@ Formato = Literal["texto", "voz", "ambos"]
 
 
 # ---------------------------------------------------------------------------
-# Proteção das rotas de escrita
+# Escrita: apenas local
 # ---------------------------------------------------------------------------
 
-API_CHAVE = os.environ.get("API_CHAVE", "").strip()
+# Esta API é SOMENTE LEITURA pela rede, por decisão de projeto.
+#
+# O conteúdo de estudo é público e não tem o que proteger, então as rotas de
+# leitura ficam abertas — é o que o chatbot de voz consome, sem precisar de
+# chave nem cabeçalho nenhum. Já as rotas que escrevem só respondem a quem
+# chama da própria máquina.
+#
+# O motivo de não haver uma chave que libere a escrita remota: ela teria de
+# viver na configuração do chatbot, seria um segredo a mais para vazar, e
+# serviria para gravar num disco efêmero, que some a cada novo deploy. O
+# progresso de verdade é o da máquina do usuário, onde o arquivo persiste e
+# POST /sincronizar atualiza o tracker.
 
 
 def _e_local(host: str | None) -> bool:
@@ -72,22 +82,7 @@ def _e_local(host: str | None) -> bool:
 
 
 def exigir_escrita(request: Request) -> None:
-    """Libera PATCH e POST apenas para quem tem direito.
-
-    Com API_CHAVE definida, exige o cabeçalho X-API-Key. Sem ela, só aceita
-    chamadas da própria máquina. Esse é o padrão seguro: ao hospedar, as
-    requisições chegam pela rede e passam a ser recusadas até que a chave
-    seja configurada — em vez de o progresso ficar exposto a qualquer um.
-    """
-    if API_CHAVE:
-        enviada = request.headers.get("x-api-key", "")
-        if secrets.compare_digest(enviada, API_CHAVE):
-            return
-        raise HTTPException(
-            status_code=401,
-            detail="Cabeçalho X-API-Key ausente ou incorreto.",
-        )
-
+    """Deixa passar apenas quem chama da própria máquina."""
     # Um cabeçalho de encaminhamento significa que a requisição passou por um
     # proxy — ou seja, veio da rede. O uvicorn reescreve o IP do cliente a
     # partir desse cabeçalho, então, sem esta checagem, bastaria forjar
@@ -103,9 +98,9 @@ def exigir_escrita(request: Request) -> None:
     raise HTTPException(
         status_code=403,
         detail=(
-            "Escrita liberada apenas localmente. Para usar pela rede, "
-            "defina a variável de ambiente API_CHAVE no serviço e envie "
-            "o cabeçalho X-API-Key."
+            "Esta API é somente leitura pela rede. As rotas de conteúdo estão "
+            "abertas e não exigem autenticação. Para marcar progresso, rode a "
+            "API na sua própria máquina."
         ),
     )
 
@@ -169,7 +164,8 @@ def raiz() -> dict:
         "itens_estudados": len(estudados),
         "pasta_json": str(acervo.pasta),
         "documentacao": "/docs",
-        "escrita_protegida_por_chave": bool(API_CHAVE),
+        "escrita": "somente da máquina local",
+        "leitura": "aberta, sem autenticação",
         "rotas": [
             "GET  /topicos",
             "GET  /topicos/{disciplina}",
